@@ -12,6 +12,36 @@ let kategori = "alla"; // vald flik, behålls när man går tillbaka från visar
 let marke = "alla"; // vald märkesflik, behålls på samma sätt som kategori
 let galleriScroll = 0;
 let franGalleri = false; // true om vi navigerade till visaren från galleriet inne i appen
+let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ventil-id)
+
+// ---- Sparat filter (sessionStorage – gäller bara tills fliken stängs) ----
+
+const KATEGORIER = ["alla", "radiator", "regler"];
+
+function sparaTillstand() {
+  try {
+    sessionStorage.setItem("ventiler.kategori", kategori);
+    sessionStorage.setItem("ventiler.marke", marke);
+    sessionStorage.setItem("ventiler.scroll", String(Math.round(galleriScroll)));
+  } catch (err) { /* sessionStorage kan vara avstängt */ }
+}
+
+function lasTillstand() {
+  try {
+    const k = sessionStorage.getItem("ventiler.kategori");
+    if (KATEGORIER.includes(k)) kategori = k;
+    const m = sessionStorage.getItem("ventiler.marke");
+    if (m) marke = m; // ogiltigt märke faller tillbaka till "alla" i ritaMarken()
+    const s = Number(sessionStorage.getItem("ventiler.scroll"));
+    if (Number.isFinite(s) && s > 0) galleriScroll = s;
+  } catch (err) { /* sessionStorage kan vara avstängt */ }
+}
+
+// Spara galleriets scrollposition när sidan lämnas (bara om galleriet är synligt).
+window.addEventListener("pagehide", () => {
+  if (!vyGalleri.hidden) galleriScroll = window.scrollY;
+  sparaTillstand();
+});
 
 function el(tag, klass, text) {
   const e = document.createElement(tag);
@@ -74,12 +104,15 @@ function ritaGalleri() {
     kort.addEventListener("click", () => {
       galleriScroll = window.scrollY;
       franGalleri = true;
+      meddelande = "";
+      sparaTillstand();
       location.hash = `#ventil/${encodeURIComponent(v.id)}`;
     });
     galleri.append(kort);
   }
-  $("status").hidden = lista.length > 0;
-  if (!lista.length) $("status").textContent = "Inga ventiler i den här kategorin.";
+  $("status").hidden = !meddelande && lista.length > 0;
+  if (meddelande) $("status").textContent = meddelande;
+  else if (!lista.length) $("status").textContent = "Inga ventiler i den här kategorin.";
   for (const knapp of document.querySelectorAll("#flikar button")) {
     knapp.setAttribute("aria-pressed", String(knapp.dataset.kategori === kategori));
   }
@@ -89,14 +122,24 @@ $("flikar").addEventListener("click", (e) => {
   const knapp = e.target.closest("button[data-kategori]");
   if (!knapp) return;
   kategori = knapp.dataset.kategori;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
   ritaGalleri();
+  window.scrollTo(0, 0);
 });
 
 $("marken").addEventListener("click", (e) => {
   const knapp = e.target.closest("button[data-marke]");
   if (!knapp) return;
   marke = knapp.dataset.marke;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  const radScroll = $("marken").scrollLeft; // märkesraden behåller sin sidscroll
   ritaGalleri();
+  $("marken").scrollLeft = radScroll;
+  window.scrollTo(0, 0);
 });
 
 // ---- kv-sektion ----
@@ -346,6 +389,7 @@ function route() {
   const m = location.hash.match(/^#ventil\/(.+)$/);
   const v = m && ventiler.find((x) => x.id === decodeURIComponent(m[1]));
   if (v) {
+    meddelande = "";
     vyGalleri.hidden = true;
     vyVisare.hidden = false;
     window.scrollTo(0, 0);
@@ -353,6 +397,12 @@ function route() {
   } else {
     stoppPdf();
     franGalleri = false;
+    if (m) {
+      // Okänt ventil-id: visa galleriet med förklaring och ta bort den ogiltiga hashen.
+      meddelande = "Ventilen hittades inte.";
+      history.replaceState(null, "", location.pathname + location.search);
+      ritaGalleri();
+    }
     vyVisare.hidden = true;
     vyGalleri.hidden = false;
     window.scrollTo(0, galleriScroll);
@@ -360,9 +410,13 @@ function route() {
 }
 
 $("tillbaka").addEventListener("click", () => {
-  // Bara om vi kom från galleriet inne i appen går vi bak i historiken; annars (direktlänk) töm hashen.
+  // Bara om vi kom från galleriet inne i appen går vi bak i historiken; annars (direktlänk/omladdning)
+  // ersätter vi historikposten så att bakåtgesten inte hamnar på ventilen igen.
   if (franGalleri) history.back();
-  else location.hash = "";
+  else {
+    history.replaceState(null, "", location.pathname + location.search);
+    route(); // replaceState utlöser inte hashchange
+  }
 });
 
 window.addEventListener("hashchange", route);
@@ -393,6 +447,7 @@ async function start() {
     $("status").textContent = "Kunde inte läsa in ventillistan.";
     return;
   }
+  lasTillstand();
   ritaGalleri();
   route();
 }

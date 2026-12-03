@@ -56,6 +56,12 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-50 (2026-12-03):** Hattfärgerna tas fram på samma sätt som kv-granskningen i B-27/B-37. Agenter läser ut färgen ur produktblad och foton och anger en källa per ventil. En annan agent kontrollerar sedan oberoende. Bara färger som går att belägga i en källa sätts; övriga blir "okänd". Avvikelser och tolkningsfrågor tas upp med användaren en i taget. *Användarens val.*
+
+**B-49 (2026-12-03):** Hattfärgen visas på två sätt. Varje kort får en **färgprick med färgnamnet**. En **rad med färgknappar filtrerar galleriet**, i kombination med kategori- och märkesflikarna. *Användarens val (alternativ 1).*
+
+**B-48 (2026-12-03):** Efter navigeringsbuggarna tas **hattfärg på korten** fram. Det bygger vidare på B-43. Utformningen bestäms genom intervju. *Användarens val* framför sökfält och offline-läge, som ligger kvar som framtida förslag.
+
 **B-47 (2026-12-03):** Efter kv-vyn rättas **navigeringsbuggarna**. Det är användarens val.
 - **Tillbaka efter direktlänk eller omladdning:** knappen ersätter historikposten i stället för att lägga till en ny, så att telefonens bakåtgest inte hamnar på ventilen igen.
 - **Vald flik och vald märkesflik:** sparas i `sessionStorage` och finns kvar efter omladdning, även när mobilwebbläsaren har kastat sidan. De nollställs när en ny flik öppnas. Valet av `sessionStorage` framför `localStorage` är Claudes: appen ska inte öppna med ett gammalt märkesfilter nästa dag.
