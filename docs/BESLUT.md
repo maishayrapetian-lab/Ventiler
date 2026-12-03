@@ -56,6 +56,18 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-47 (2026-12-03):** Efter kv-vyn rättas **navigeringsbuggarna**. Det är användarens val.
+- **Tillbaka efter direktlänk eller omladdning:** knappen ersätter historikposten i stället för att lägga till en ny, så att telefonens bakåtgest inte hamnar på ventilen igen.
+- **Vald flik och vald märkesflik:** sparas i `sessionStorage` och finns kvar efter omladdning, även när mobilwebbläsaren har kastat sidan. De nollställs när en ny flik öppnas. Valet av `sessionStorage` framför `localStorage` är Claudes: appen ska inte öppna med ett gammalt märkesfilter nästa dag.
+- **Okänt ventil-id:** ger galleriet med texten "Ventilen hittades inte".
+- **Byte av flik:** listan börjar överst.
+
+**B-46 (2026-12-03):** Den läsbarare kv-vyn får två ändringar. Användaren valde bort fast kolumnrubrik, ihopfällda noteringar och snabblänkar.
+1. **Markera rad vid tryck.** Ett tryck på en rad i en kv-tabell färgar hela raden, inklusive den fasta första kolumnen. Ett tryck på samma rad avmarkerar den, och ett tryck på en annan rad flyttar markeringen. Varje tabell har högst en markerad rad.
+2. **Textceller radbryts.** Långa textvärden, t.ex. i verktygstabellerna, radbryts och vänsterjusteras i stället för att klippas av. Sifferceller ser ut som förut.
+
+**B-45 (2026-12-03):** En sajtgranskning i mobilvy gav fem förslag: läsbarare kv-vy, sökfält med fäst flikrad, offline-läge, hattfärg på korten och små navigeringsbuggar. Användaren valde att **börja med läsbarare kv-vy**. De andra förslagen tas upp en i taget efteråt. Granskningen fann också att textceller i kv-tabellerna inte radbryts, så att värdet klipps av i mobilen (t.ex. verktygstabellerna för MMA FV och Fluide). Det felet ingår i detta förslag.
+
 **B-44 (2026-12-03):** Ny ventil **Fluide DN10 (Epecon)** läggs in under Radiatorventiler, med id `fluide-dn10` och en egen märkesflik "Fluide". Underlaget är Epecons blad "Reservdelar och tillbehör till ventiler av fabrikat Fluide" (nov 2024). Användaren bad om det.
 - **Ett kort med en kv-tabell:** tabellen har två kolumner, *I koppel DN10* och *Lös ventil DN10* (lös ventil = monterad med böj eller nippel i radiatorn). Inställningsvärdena är 1–10 och kvs är 0,72 respektive 0,78, vid P-band 2 K. Under tabellen finns verktygstabellen: orange skyddskåpa, förinställningsverktyg art 529014.
 - **Bilder:** bladet har inget foto av själva ventilen. Huvudbilden är därför en äldre Epecon-termostat monterad på ventilen. Därefter kommer den andra äldre termostaten, linjeteckningen med verktyget (s. 3), verktyget 529014 och ventilinsatsen 529016. Texten "UTGÅTT" (som gällde termostaterna) är bortretuscherad. *Antagande att bekräfta:* ventilen på huvudbilden är en Fluide-ventil.

@@ -101,6 +101,21 @@ $("marken").addEventListener("click", (e) => {
 
 // ---- kv-sektion ----
 
+// Textkolumn: kolumn (utom första) där minst hälften av de ifyllda cellerna är längre än 14 tecken.
+const TEXT_MINLANGD = 14;
+function arTextkolumn(rader, i) {
+  const celler = rader.map((r) => r[i]).filter((c) => typeof c === "string" && c.trim() !== "");
+  if (!celler.length) return false;
+  return celler.filter((c) => c.length > TEXT_MINLANGD).length * 2 >= celler.length;
+}
+
+function vaxlaRad(tr) {
+  const tbody = tr.parentElement;
+  const redanVald = tr.classList.contains("vald");
+  for (const r of tbody.querySelectorAll("tr.vald")) r.classList.remove("vald");
+  if (!redanVald) tr.classList.add("vald");
+}
+
 function ritaKv(v) {
   const sek = $("kv-sektion");
   sek.replaceChildren();
@@ -120,31 +135,45 @@ function ritaKv(v) {
     if (t.rubrik) block.append(el("h3", "", t.rubrik));
     const ram = el("div", "tabell-ram");
     const tabell = el("table", "kv-tabell");
+    const rader = Array.isArray(t.rader) ? t.rader.filter(Array.isArray) : [];
+    const textkol = new Set();
+    const antalKol = Math.max(0, ...rader.map((r) => r.length), Array.isArray(t.kolumner) ? t.kolumner.length : 0);
+    for (let i = 1; i < antalKol; i++) if (arTextkolumn(rader, i)) textkol.add(i);
     if (Array.isArray(t.kolumner) && t.kolumner.length) {
       const thead = el("thead");
       const tr = el("tr");
-      for (const k of t.kolumner) {
-        const th = el("th", "", k);
+      t.kolumner.forEach((k, i) => {
+        const th = el("th", textkol.has(i) ? "text" : "", k);
         th.scope = "col";
         tr.append(th);
-      }
+      });
       thead.append(tr);
       tabell.append(thead);
     }
     const tbody = el("tbody");
-    for (const rad of Array.isArray(t.rader) ? t.rader : []) {
+    for (const rad of rader) {
       const tr = el("tr");
+      tr.tabIndex = 0;
       rad.forEach((cell, i) => {
         if (i === 0) {
           const th = el("th", "", cell);
           th.scope = "row";
           tr.append(th);
         } else {
-          tr.append(el("td", "", cell));
+          tr.append(el("td", textkol.has(i) ? "text" : "", cell));
         }
       });
       tbody.append(tr);
     }
+    tbody.addEventListener("click", (e) => {
+      const tr = e.target.closest("tr");
+      if (tr && tbody.contains(tr)) vaxlaRad(tr);
+    });
+    tbody.addEventListener("keydown", (e) => {
+      if ((e.key !== "Enter" && e.key !== " ") || e.target.tagName !== "TR") return;
+      e.preventDefault();
+      vaxlaRad(e.target);
+    });
     tabell.append(tbody);
     ram.append(tabell);
     block.append(ram);

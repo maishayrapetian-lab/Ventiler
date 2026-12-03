@@ -6,6 +6,7 @@
   --accent-bg: #1f6feb;
   --card: #ffffff;
   --border: #d0d0d5;
+  --vald-bg: #d6e6ff;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +18,7 @@
     --accent-bg: #1f6feb;
     --card: #232326;
     --border: #3a3a40;
+    --vald-bg: #1d3a66;
   }
 }
 
@@ -272,6 +274,26 @@ h1 {
   font-weight: 700;
   background: var(--bg);
   border-right: 1px solid var(--border);
+}
+
+.kv-tabell th.text,
+.kv-tabell td.text {
+  white-space: normal;
+  text-align: left;
+  min-width: 10rem;
+}
+
+.kv-tabell tbody tr { cursor: pointer; }
+
+.kv-tabell tbody tr:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.kv-tabell tbody tr.vald th,
+.kv-tabell tbody tr.vald td {
+  background: var(--vald-bg);
+  font-weight: 700;
 }
 
 .kv-tabell tbody tr:last-child th,
