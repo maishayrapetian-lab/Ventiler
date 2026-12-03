@@ -48,6 +48,7 @@ Alla sökvägar är relativa, så appen fungerar under underkatalogen `/Ventiler
 - `kategori` är `radiator`, `regler` eller `tryckoberoende`.
 - `bilder` är en lista och får vara tom (`[]`); då visas en platshållare "Bild saknas".
 - `produktblad` får vara `null`; då visas "Produktblad saknas" i ventilvyn.
+- `dokument` är valfritt (B-69): en lista med extra dokument, t.ex. en monteringsanvisning, `[{"titel": "Monteringsanvisning", "fil": "produktblad/<fil>.pdf"}]`. Poster utan `titel` eller `fil` (strängar) ignoreras. Ventilvyn visar en väljare ("Produktblad" + en knapp per dokument) bara när kortet har minst ett extra dokument; annars ser vyn ut som vanligt.
 - Tänk på att allt i repot blir publikt via GitHub Pages.
 
 ### kv-tabeller (`data/kv.json`)

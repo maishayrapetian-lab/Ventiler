@@ -11127,8 +11127,8 @@
     "granskad": true
   },
   "danfoss-asv-pv-dn50-100": {
-    "kalla": "produktblad/danfoss-asv-pv-dn50-100.pdf (Danfoss, 'Automatic balancing valves ASV', EN 2019.04, VD.A6.E7.02), s. 5 (Ordering), s. 6 (Fig. 8, DN50), s. 7 (Fig. 9, DN65–100)",
-    "notering": "ASV-PV DN50–100 (3:e generationen) är en differenstrycksregulator för returledning; ingen kv per läge. Δp ställs in med inställningsspindeln: vrid helt medurs (max) och sedan n varv tillbaka tills önskat Δp enligt tabellen nås (medurs ökar, moturs minskar, s. 6). Ventilen säljs i fyra Δp-områden (DN50) respektive tre (DN65–100) med fabriksinställning enligt tabell. Nyckel DN50: 5 mm, DN65–100: 13 mm (s. 6–7). Kvs för ASV-PV i tabellen; partnerventil rekommenderas MSV-F2 (kvs 3,1–200, s. 5). Δp över ventilen 10–250 kPa, PN16, –10 … 120 °C (s. 6). Tabellvärdena följer bladet (DN50: 5–25: 25 − n kPa, 20–40: 40 − n, 35–75: 75 − 2n, 60–100: 100 − 2n; DN65–100: 20–40: 40 − n, 35–75: 75 − n, 60–100: 100 − n; verifierade mot sidbilderna). Det här bladet är äldre (2019.04) än övriga Danfoss-blad. Tomma celler (–) = värde saknas i bladet.",
+    "kalla": "produktblad/danfoss-asv-pv-dn50-100.pdf (Danfoss, 'Automatic balancing valves ASV', 553559171883en-010103, utgåva 2026.03), s. 5 (Ordering), s. 6 (Technical data), s. 12 (DN50 varv→kPa), s. 13 (Factory presetting, DN50, nyckel 5 mm), s. 14 (DN65–100 varv→kPa, fabriksinställning, nyckel 13 mm)",
+    "notering": "ASV-PV DN50–100 (3:e generationen) är en differenstrycksregulator för returledning; ingen kv per läge. Δp ställs in med inställningsspindeln: vrid helt medurs (max) och sedan n varv tillbaka tills önskat Δp enligt tabellen nås (medurs ökar, moturs minskar, s. 13). Ventilen säljs i fyra Δp-områden (DN50) respektive tre (DN65–100) med fabriksinställning enligt tabell. Nyckel DN50: 5 mm, DN65–100: 13 mm (s. 13 och s. 14). Kvs för ASV-PV i tabellen; partnerventil rekommenderas MSV-F2 (kvs 3,1–200, s. 5). Δp över ventilen 10–250 kPa, PN16, –10 … 120 °C (s. 6). Tabellvärdena följer bladet (DN50: 5–25: 25 − n kPa, 20–40: 40 − n, 35–75: 75 − 2n, 60–100: 100 − 2n; DN65–100: 20–40: 40 − n, 35–75: 75 − n, 60–100: 100 − n; verifierade mot sidbilderna). Det här bladet är utgåva 2026.03. Tomma celler (–) = värde saknas i bladet. Monteringsanvisning DN65–100 (svenska s. 4) finns som eget dokument på kortet; dess tabell varv→kPa är identisk.",
     "tabeller": [
       {
         "rubrik": "Kvs och Δp-områden (s. 5)",
@@ -11166,7 +11166,7 @@
         ]
       },
       {
-        "rubrik": "Fabriksinställning per Δp-område (s. 6–7)",
+        "rubrik": "Fabriksinställning per Δp-område (s. 13–14)",
         "kolumner": [
           "Δp-inställningsområde (kPa)",
           "Fabriksinställning (kPa)"
@@ -11191,7 +11191,7 @@
         ]
       },
       {
-        "rubrik": "DN50: varv → Δp (kPa) (s. 6, Fig. 8)",
+        "rubrik": "DN50: varv → Δp (kPa) (s. 12)",
         "kolumner": [
           "Varv n",
           "5–25 kPa",
@@ -11350,7 +11350,7 @@
         ]
       },
       {
-        "rubrik": "DN65–100: varv → Δp (kPa) (s. 7, Fig. 9)",
+        "rubrik": "DN65–100: varv → Δp (kPa) (s. 14)",
         "kolumner": [
           "Varv n",
           "20–40 kPa",

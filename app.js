@@ -676,22 +676,49 @@ function vidResize() {
 window.addEventListener("resize", vidResize);
 window.addEventListener("orientationchange", vidResize);
 
-async function visaPdf(v) {
+// Giltiga extra dokument för ett kort (B-69): poster med titel och fil som strängar.
+function extraDokument(v) {
+  if (!Array.isArray(v.dokument)) return [];
+  return v.dokument.filter((d) => d && typeof d.titel === "string" && d.titel && typeof d.fil === "string" && d.fil);
+}
+
+function ritaDokumentvaljare(v) {
+  const val = $("dok-valjare");
+  val.replaceChildren();
+  const extra = extraDokument(v);
+  val.hidden = extra.length === 0;
+  if (!extra.length) return;
+  const poster = [{ titel: "Produktblad", fil: v.produktblad, namn: "produktbladet" }]
+    .concat(extra.map((d) => ({ titel: d.titel, fil: d.fil, namn: d.titel.charAt(0).toLowerCase() + d.titel.slice(1) })));
+  const knappar = poster.map((p, i) => {
+    const b = el("button", "", p.titel);
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(i === 0));
+    b.addEventListener("click", () => {
+      knappar.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      visaPdf(p.fil, p.namn);
+    });
+    return b;
+  });
+  val.append(...knappar);
+}
+
+async function visaPdf(fil, namn) {
   stoppPdf();
   const sidor = $("sidor");
   const status = $("visare-status");
   sidor.replaceChildren();
   status.className = "";
-  if (!v.produktblad) {
+  if (!fil) {
     status.textContent = "Produktblad saknas";
     status.className = "saknas";
     status.hidden = false;
     $("pdf-lank").parentElement.hidden = true;
     return;
   }
-  $("pdf-lank").href = v.produktblad;
+  $("pdf-lank").href = fil;
   $("pdf-lank").parentElement.hidden = false;
-  status.textContent = "Laddar produktblad…";
+  status.textContent = `Laddar ${namn}…`;
   status.hidden = false;
 
   const s = { pdf: null, gen: 0, sidor: [], obs: null, bredd: sidor.clientWidth, kö: Promise.resolve(), task: null, forhall: "1 / 1.414" };
@@ -699,7 +726,7 @@ async function visaPdf(v) {
   try {
     if (!window.pdfjsLib) throw new Error("PDF.js kunde inte laddas");
     pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
-    const pdf = await pdfjsLib.getDocument(v.produktblad).promise;
+    const pdf = await pdfjsLib.getDocument(fil).promise;
     if (pdfState !== s) { pdf.destroy().catch(() => {}); return; }
     s.pdf = pdf;
     const f = await pdf.getPage(1);
@@ -718,7 +745,7 @@ async function visaPdf(v) {
     if (pdfState !== s) return;
     console.error(err);
     status.className = "fel";
-    status.textContent = "Det gick inte att visa produktbladet. Försök igen eller öppna PDF:en i en ny flik.";
+    status.textContent = `Det gick inte att visa ${namn}. Försök igen eller öppna PDF:en i en ny flik.`;
     status.hidden = false;
   }
 }
@@ -728,7 +755,8 @@ function visaVentil(v) {
   ritaHatt(v);
   ritaKv(v);
   ritaFoton(v);
-  visaPdf(v);
+  ritaDokumentvaljare(v);
+  visaPdf(v.produktblad, "produktbladet");
 }
 
 // ---- Routing via URL-hash ----

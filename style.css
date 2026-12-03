@@ -79,6 +79,16 @@ h1 {
   border-color: var(--accent-bg);
 }
 
+/* Dokumentväljare i ventilvyn: radbryts på smal skärm */
+#dok-valjare {
+  flex-wrap: wrap;
+  margin: 0 0 0.75rem;
+}
+
+#dok-valjare button {
+  flex: 1 1 auto;
+}
+
 /* Kategorirad: radbryts på smal skärm så att alla fyra flikar syns */
 #flikar {
   flex-wrap: wrap;

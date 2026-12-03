@@ -56,6 +56,13 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-70 (2026-12-03):** Dokumentväljaren (B-69) är byggd och testad i mobilvy. Den syns bara på kort som har extra dokument, och när ett kort öppnas är Produktblad alltid förvalt. På ASV-PV DN50–100 har följande gjorts:
+- Monteringsanvisningen ligger som eget dokument.
+- Det gamla databladet (VD.A6.E7.02, 2019.04) är ersatt med det nya (553559171883en-010103, 2026.03), sedan en oberoende kontroll visat att appens fyra tabeller är identiska med det nya bladet (0 avvikelser).
+- Sidhänvisningarna är uppdaterade och tabellen är fortsatt `granskad: true`. Monteringsanvisningens tabell varv→kPa för DN65–100 är också identisk.
+
+*Claudes genomförande.*
+
 **B-69 (2026-12-03):** Användaren skickade två Danfoss-dokument för ASV-PV:
 - ett nytt datablad för ASV-PV DN50–100 (3:e gen.), 553559171883en-010103, utgåva 2026.03, 21 s.;
 - en monteringsanvisning för ASV-PV DN65–100 (VI.A6.A3.1T, flerspråkig med svenskt avsnitt).
