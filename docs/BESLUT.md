@@ -56,6 +56,19 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-55 (2026-12-03):** Hattfärgerna är granskade och inlagda i `data/hattfarg.json`. 50 av 77 ventiler har en belagd färg, 33 ur bladens text och 17 ur foton. 27 är okända.
+- **Granskning:** en oberoende agent kontrollerade alla 44 färger i utkastet. 40 bekräftades, ingen var fel och 4 var tolkningsfall. Dessutom gjordes stickprov på 18 okända.
+- **Konflikt mellan text och foto ger båda färgerna**, så att ventilen aldrig döljs i filtret. Det är användarens val för Lindab TTR/TTV (text orange, bladets foton röda). Claude har tillämpat samma princip på Herz TS-90-V (text "black screw cap", foto röd hatt), som därför får svart och röd.
+- **IMI Heimeier 4340** blir vit. Användaren bekräftar att den vita hatten på det egna fotot satt på 4340-insatsen.
+- **Handrattar (B-53):** RVO-1 blir vit, Ventim 5950 röd och Radiett/Renovett vit, grå och svart (äldre rattar enligt bladet s. 13–20).
+- **Nyanser (B-54):** Flamingo (laxrosa) blir röd, Honeywell V2000VS (beige) vit, FVRe (turkos på foto) grön och VHS-UN (gulorange) gul.
+- **Flowrett/Tworett/TA-UNI** behåller svart och röd. RVO med vit handratt har ett eget kort och räknas inte där.
+- **Danfoss RA-U** har fått textkälla: bladet s. 1, "den gule beskyttelseshætte".
+
+**B-54 (2026-12-03):** En hatt i en nyans utanför färgorden får **närmaste grundfärg**, och den verkliga nyansen står i kommentaren: laxrosa/korall blir röd, beige blir vit, turkos blir grön och gulorange blir gul. Det håller färgraden kort. *Användarens val.*
+
+**B-53 (2026-12-03):** Ventiler som har en fast **handratt** (vred) i stället för skyddshatt får rattens färg som hattfärg. Det gäller t.ex. IMI TA RVO-1, Radiett/Renovett och Ventim 5950. Kommentaren anger att det är en handratt. Finns flera utföranden med olika rattfärg listas alla belagda färger. *Användarens val.*
+
 **B-52 (2026-12-03):** Hattfärgen visas också **överst i ventilvyn**, som "Skyddshatt: Orange" med prick, och med källan i liten text. *Användarens val.* Datamodellen är Claudes val och följer B-25: färgerna ligger i en egen fil, `data/hattfarg.json`. Nyckeln är ventil-id och värdet har `farger` (lista av vit/grå/svart/röd/orange/gul/grön/blå/brun), `sakerhet` (text/foto), `kalla` och `kommentar`. Saknas id eller är listan tom räknas färgen som okänd. Filen är valfri, precis som kv.json. Det valda färgfiltret sparas i `sessionStorage` som de andra flikarna (B-47).
 
 **B-51 (2026-12-03):** När galleriet filtreras på en hattfärg visas först ventilerna med den färgen. Därefter, under rubriken "Färg okänd – kan också vara rätt", visas ventiler utan belagd färg. Ventiler med en annan, känd färg döljs. Så missar man aldrig rätt ventil bara för att dess färg saknas. *Användarens val.*
