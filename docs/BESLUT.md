@@ -56,6 +56,10 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-52 (2026-12-03):** Hattfärgen visas också **överst i ventilvyn**, som "Skyddshatt: Orange" med prick, och med källan i liten text. *Användarens val.* Datamodellen är Claudes val och följer B-25: färgerna ligger i en egen fil, `data/hattfarg.json`. Nyckeln är ventil-id och värdet har `farger` (lista av vit/grå/svart/röd/orange/gul/grön/blå/brun), `sakerhet` (text/foto), `kalla` och `kommentar`. Saknas id eller är listan tom räknas färgen som okänd. Filen är valfri, precis som kv.json. Det valda färgfiltret sparas i `sessionStorage` som de andra flikarna (B-47).
+
+**B-51 (2026-12-03):** När galleriet filtreras på en hattfärg visas först ventilerna med den färgen. Därefter, under rubriken "Färg okänd – kan också vara rätt", visas ventiler utan belagd färg. Ventiler med en annan, känd färg döljs. Så missar man aldrig rätt ventil bara för att dess färg saknas. *Användarens val.*
+
 **B-50 (2026-12-03):** Hattfärgerna tas fram på samma sätt som kv-granskningen i B-27/B-37. Agenter läser ut färgen ur produktblad och foton och anger en källa per ventil. En annan agent kontrollerar sedan oberoende. Bara färger som går att belägga i en källa sätts; övriga blir "okänd". Avvikelser och tolkningsfrågor tas upp med användaren en i taget. *Användarens val.*
 
 **B-49 (2026-12-03):** Hattfärgen visas på två sätt. Varje kort får en **färgprick med färgnamnet**. En **rad med färgknappar filtrerar galleriet**, i kombination med kategori- och märkesflikarna. *Användarens val (alternativ 1).*

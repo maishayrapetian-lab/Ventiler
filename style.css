@@ -99,6 +99,10 @@ h1 {
   white-space: nowrap;
 }
 
+.flikar.marken button .hatt-farg {
+  gap: 0.4em;
+}
+
 /* ---- Galleri ---- */
 .galleri {
   display: grid;
@@ -135,9 +139,59 @@ h1 {
   background: #fff;
 }
 
-.kort span {
+.kort > span {
   padding: 0.5rem;
   font-size: 0.95rem;
+}
+
+/* ---- Hattfärg ---- */
+.hatt-rad {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.15rem 0.75rem;
+  padding: 0 0.5rem 0.5rem;
+  margin-top: -0.25rem;
+  font-size: 0.9rem;
+}
+
+.hatt-farg {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+
+.prick {
+  flex: none;
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  border: 1px solid var(--muted);
+}
+
+.prick.stark {
+  border: 1.5px solid var(--fg);
+}
+
+.hatt-vy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+}
+
+#hatt-sektion { margin-bottom: 1.25rem; }
+#hatt-sektion:empty { margin: 0; }
+
+.galleri-rubrik {
+  grid-column: 1 / -1;
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  color: var(--muted);
 }
 
 .kort:active { border-color: var(--accent); }

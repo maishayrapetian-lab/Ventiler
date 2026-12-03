@@ -10,6 +10,8 @@ let ventiler = [];
 let kv = {}; // { <id>: { granskad, kalla, notering, tabeller: [...] } }
 let kategori = "alla"; // vald flik, behålls när man går tillbaka från visaren
 let marke = "alla"; // vald märkesflik, behålls på samma sätt som kategori
+let farg = "alla"; // vald hattfärg, behålls på samma sätt som märke
+let hattfarg = {}; // { <id>: { farger: [...], sakerhet, kalla, kommentar } }
 let galleriScroll = 0;
 let franGalleri = false; // true om vi navigerade till visaren från galleriet inne i appen
 let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ventil-id)
@@ -18,10 +20,24 @@ let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ven
 
 const KATEGORIER = ["alla", "radiator", "regler"];
 
+// Hattfärger: ordning = ordningen i färgraden. Namnet visas alltid bredvid pricken.
+const FARGER = {
+  vit: "#ffffff",
+  grå: "#9a9aa0",
+  svart: "#1d1d1f",
+  röd: "#d1242f",
+  orange: "#f08c00",
+  gul: "#ffd43b",
+  grön: "#2f9e44",
+  blå: "#1f6feb",
+  brun: "#8b5a2b",
+};
+
 function sparaTillstand() {
   try {
     sessionStorage.setItem("ventiler.kategori", kategori);
     sessionStorage.setItem("ventiler.marke", marke);
+    sessionStorage.setItem("ventiler.farg", farg);
     sessionStorage.setItem("ventiler.scroll", String(Math.round(galleriScroll)));
   } catch (err) { /* sessionStorage kan vara avstängt */ }
 }
@@ -32,6 +48,8 @@ function lasTillstand() {
     if (KATEGORIER.includes(k)) kategori = k;
     const m = sessionStorage.getItem("ventiler.marke");
     if (m) marke = m; // ogiltigt märke faller tillbaka till "alla" i ritaMarken()
+    const f = sessionStorage.getItem("ventiler.farg");
+    if (f) farg = f; // ogiltig färg faller tillbaka till "alla" i ritaFarger()
     const s = Number(sessionStorage.getItem("ventiler.scroll"));
     if (Number.isFinite(s) && s > 0) galleriScroll = s;
   } catch (err) { /* sessionStorage kan vara avstängt */ }
@@ -80,39 +98,105 @@ function ritaMarken() {
   }
 }
 
-function ritaGalleri() {
-  ritaMarken();
-  const lista = ventiler.filter((v) =>
+// Kända hattfärger för en ventil (bara färgord vi har en kod för); tom lista = okänd.
+function hattfarger(v) {
+  const d = hattfarg[v.id];
+  if (!d || !Array.isArray(d.farger)) return [];
+  return d.farger.filter((f) => Object.prototype.hasOwnProperty.call(FARGER, f));
+}
+
+function versal(ord) {
+  return ord.charAt(0).toUpperCase() + ord.slice(1);
+}
+
+// Prick + namn; färgen är aldrig enda informationsbäraren.
+function fargEtikett(f) {
+  const e = el("span", "hatt-farg");
+  const prick = el("span", `prick${f === "vit" || f === "svart" ? " stark" : ""}`);
+  prick.style.background = FARGER[f];
+  prick.setAttribute("aria-hidden", "true");
+  e.append(prick, versal(f));
+  return e;
+}
+
+function urval() {
+  return ventiler.filter((v) =>
     (kategori === "alla" || v.kategori === kategori) &&
     (marke === "alla" || markesgrupp(v.fabrikat) === marke));
+}
+
+function ritaFarger() {
+  const forekommer = new Set(urval().flatMap(hattfarger));
+  if (farg !== "alla" && !forekommer.has(farg)) {
+    farg = "alla";
+    sparaTillstand();
+  }
+  const nav = $("farger");
+  nav.replaceChildren();
+  nav.hidden = forekommer.size === 0;
+  if (nav.hidden) return;
+  for (const f of ["alla", ...Object.keys(FARGER).filter((k) => forekommer.has(k))]) {
+    const knapp = el("button");
+    knapp.type = "button";
+    knapp.dataset.farg = f;
+    knapp.setAttribute("aria-pressed", String(f === farg));
+    if (f === "alla") knapp.textContent = "Alla färger";
+    else knapp.append(fargEtikett(f));
+    nav.append(knapp);
+  }
+}
+
+function skapaKort(v) {
+  const kort = el("button", "kort");
+  kort.type = "button";
+  const forsta = v.bilder && v.bilder[0];
+  if (forsta) {
+    const bild = el("img");
+    bild.src = forsta;
+    bild.alt = titel(v);
+    bild.loading = "lazy";
+    kort.append(bild);
+  } else {
+    kort.append(el("div", "bildplats", "Bild saknas"));
+  }
+  kort.append(el("span", "", titel(v)));
+  const farger = hattfarger(v);
+  if (farger.length) {
+    const rad = el("div", "hatt-rad");
+    for (const f of farger) rad.append(fargEtikett(f));
+    kort.append(rad);
+  }
+  kort.addEventListener("click", () => {
+    galleriScroll = window.scrollY;
+    franGalleri = true;
+    meddelande = "";
+    sparaTillstand();
+    location.hash = `#ventil/${encodeURIComponent(v.id)}`;
+  });
+  return kort;
+}
+
+function ritaGalleri() {
+  ritaMarken();
+  ritaFarger();
+  const lista = urval();
+  let kanda = lista;
+  let okanda = [];
+  if (farg !== "alla") {
+    kanda = lista.filter((v) => hattfarger(v).includes(farg));
+    okanda = lista.filter((v) => hattfarger(v).length === 0);
+  }
   const galleri = $("galleri");
   galleri.replaceChildren();
-  for (const v of lista) {
-    const kort = el("button", "kort");
-    kort.type = "button";
-    const forsta = v.bilder && v.bilder[0];
-    if (forsta) {
-      const bild = el("img");
-      bild.src = forsta;
-      bild.alt = titel(v);
-      bild.loading = "lazy";
-      kort.append(bild);
-    } else {
-      kort.append(el("div", "bildplats", "Bild saknas"));
-    }
-    kort.append(el("span", "", titel(v)));
-    kort.addEventListener("click", () => {
-      galleriScroll = window.scrollY;
-      franGalleri = true;
-      meddelande = "";
-      sparaTillstand();
-      location.hash = `#ventil/${encodeURIComponent(v.id)}`;
-    });
-    galleri.append(kort);
+  for (const v of kanda) galleri.append(skapaKort(v));
+  if (okanda.length) {
+    galleri.append(el("h2", "galleri-rubrik", "Färg okänd – kan också vara rätt"));
+    for (const v of okanda) galleri.append(skapaKort(v));
   }
-  $("status").hidden = !meddelande && lista.length > 0;
+  const antal = kanda.length + okanda.length;
+  $("status").hidden = !meddelande && antal > 0;
   if (meddelande) $("status").textContent = meddelande;
-  else if (!lista.length) $("status").textContent = "Inga ventiler i den här kategorin.";
+  else if (!antal) $("status").textContent = "Inga ventiler i den här kategorin.";
   for (const knapp of document.querySelectorAll("#flikar button")) {
     knapp.setAttribute("aria-pressed", String(knapp.dataset.kategori === kategori));
   }
@@ -137,10 +221,42 @@ $("marken").addEventListener("click", (e) => {
   galleriScroll = 0;
   sparaTillstand();
   const radScroll = $("marken").scrollLeft; // märkesraden behåller sin sidscroll
+  const fargScroll = $("farger").scrollLeft;
   ritaGalleri();
   $("marken").scrollLeft = radScroll;
+  $("farger").scrollLeft = fargScroll;
   window.scrollTo(0, 0);
 });
+
+$("farger").addEventListener("click", (e) => {
+  const knapp = e.target.closest("button[data-farg]");
+  if (!knapp) return;
+  farg = knapp.dataset.farg;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  const radScroll = $("marken").scrollLeft;
+  const fargScroll = $("farger").scrollLeft; // färgraden behåller sin sidscroll
+  ritaGalleri();
+  $("marken").scrollLeft = radScroll;
+  $("farger").scrollLeft = fargScroll;
+  window.scrollTo(0, 0);
+});
+
+// ---- Hattfärg i ventilvyn ----
+
+function ritaHatt(v) {
+  const sek = $("hatt-sektion");
+  sek.replaceChildren();
+  const farger = hattfarger(v);
+  if (!farger.length) return;
+  const rad = el("p", "hatt-vy", "Skyddshatt: ");
+  for (const f of farger) rad.append(fargEtikett(f));
+  sek.append(rad);
+  const d = hattfarg[v.id];
+  if (d.kalla) sek.append(el("p", "liten", `Källa: ${d.kalla}`));
+  if (d.kommentar) sek.append(el("p", "liten", d.kommentar));
+}
 
 // ---- kv-sektion ----
 
@@ -378,6 +494,7 @@ async function visaPdf(v) {
 
 function visaVentil(v) {
   $("visare-titel").textContent = titel(v);
+  ritaHatt(v);
   ritaKv(v);
   ritaFoton(v);
   visaPdf(v);
@@ -435,12 +552,14 @@ async function hamtaJson(url, krav) {
 
 async function start() {
   try {
-    const [lista, kvData] = await Promise.all([
+    const [lista, kvData, hattData] = await Promise.all([
       hamtaJson("data/ventiler.json", true),
       hamtaJson("data/kv.json", false),
+      hamtaJson("data/hattfarg.json", false),
     ]);
     ventiler = lista;
     kv = kvData && typeof kvData === "object" ? kvData : {};
+    hattfarg = hattData && typeof hattData === "object" ? hattData : {};
   } catch (err) {
     console.error(err);
     $("status").className = "fel";
