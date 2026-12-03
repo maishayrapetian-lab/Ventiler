@@ -717,10 +717,12 @@
     "kommentar": "Texten talar om en blå ratt/knopp överst (kan tas bort för lägre bygghöjd). Fotot i bladet är i gråskala, så färgen kan inte avgöras ur bilden – ratten ser grå ut i svartvitt men är troligen den blå. Svart ring under skalan (låsring) syns också i fotot men färgen är osäker och räknas inte. Osäker – bör kontrolleras mot färgfoto."
   },
   "danfoss-asv-pv-dn50-100": {
-    "farger": [],
-    "sakerhet": "okänd",
-    "kalla": "Omslagsfoton s. 1 är svartvita (gråskala); texten anger ingen färg.",
-    "kommentar": "Ratt/knopp överst och svart-/mörkgrå gjutjärnskropp syns bara i gråskala – färgen på ratten kan inte avgöras. (Ratten ser mellangrå ut i fotot men det kan vara blå som hos 4:e generationen.) Bör kontrolleras mot färgfoto."
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "fält",
+    "kalla": "Användarens iakttagelse i fält (B-68): ratten är blå, som på ASV-PV DN15–50. Bladets omslagsfoton s. 1 är svartvita och texten anger ingen färg.",
+    "kommentar": "Blå inställningsratt överst, samma färg som 4:e generationens ASV-PV (DN15–50, 'blue knob' i bladet s. 27)."
   },
   "danfoss-avpq": {
     "farger": [

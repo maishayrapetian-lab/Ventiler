@@ -56,6 +56,8 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-68 (2026-12-03):** **ASV-PV DN50–100** har blå ratt, precis som ASV-PV DN15–50. Bladets foton är svartvita, så färgen bygger på användarens egen iakttagelse i fält. Ett nytt värde för `sakerhet` införs för detta: `fält`, som betyder användarens egen iakttagelse på plats. Det är dokumenterat i README, och appen påverkas inte. *Användarens val.*
+
 **B-67 (2026-12-03):** Användaren har sett ventilerna i fält och bekräftar att färgerna i appen stämmer, även de som bara bygger på bladens foton. *Användarens bekräftelse.*
 
 **B-66 (2026-12-03):** Resultat från den oberoende granskningen (B-27/B-37/B-50): **alla 21 kort är exakta**. Totalt rör det sig om cirka 2 550 celler i 57 tabeller, fördelade så här:
