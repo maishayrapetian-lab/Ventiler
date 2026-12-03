@@ -56,6 +56,10 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-71 (2026-12-03):** Två beslut:
+- **AB-PM:** bladets tabell över min. Δp per varvinställning läggs inte in. *Användarens val.*
+- **TBV-C/TBV-CM:** användaren bekräftar från fält att ringen på mätuttaget är **vit vid lågflöde (LF)** och **svart vid normalflöde (NF)**. Det stämmer med bladens text. Ringen syns inte på bladens foton, men nu finns belägg både i text och i fält. Det förs in i `kalla`/`kommentar` för båda korten.
+
 **B-70 (2026-12-03):** Dokumentväljaren (B-69) är byggd och testad i mobilvy. Den syns bara på kort som har extra dokument, och när ett kort öppnas är Produktblad alltid förvalt. På ASV-PV DN50–100 har följande gjorts:
 - Monteringsanvisningen ligger som eget dokument.
 - Det gamla databladet (VD.A6.E7.02, 2019.04) är ersatt med det nya (553559171883en-010103, 2026.03), sedan en oberoende kontroll visat att appens fyra tabeller är identiska med det nya bladet (0 avvikelser).
