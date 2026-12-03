@@ -58,7 +58,7 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 
 **B-65 (2026-12-03):** De 21 korten är inlagda med bilder, produktblad, tabeller och färger. Samtliga tabeller är ej granskade. Fynd vid inläggningen:
 - **TBV-C/TBV-CM** har kv-tabeller per position 1–10 under diagrammen, så inga kurvor behövde läsas av.
-- **TOV-bladet** har flödestabeller (s. 9–10). Av 146 flödesvärden är 145 identiska med Frese-bladets. Det skiljer bara vid DN40 inställning 2,6, där TOV anger 5381 l/h och Frese 5380 l/h.
+- **TOV-bladet** har flödestabeller (s. 9–10). Av 145 jämförbara flödesvärden är 144 identiska med Frese-bladets. Det skiljer bara vid DN40 inställning 2,6, där TOV anger 5381 l/h och Frese 5380 l/h.
 - **AB-QM:** det engelska bladet 2026.01 används, eftersom det svenska 2025-04 har andra Qnom-värden. DN15 har till exempel 650 l/h i det svenska och 700 l/h i det engelska.
 - **Blå skyddshatt:** enligt bladet sitter den på AB-QM 4.0 (DN15–32). På DN40–50 syns den bara på foto.
 - **ASV-PV:** färgen "blå ratt" bygger på en textrad i bladet, eftersom omslagsfotot är svartvitt.
