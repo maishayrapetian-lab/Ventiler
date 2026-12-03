@@ -56,6 +56,8 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-67 (2026-12-03):** Användaren har sett ventilerna i fält och bekräftar att färgerna i appen stämmer, även de som bara bygger på bladens foton. *Användarens bekräftelse.*
+
 **B-66 (2026-12-03):** Resultat från den oberoende granskningen (B-27/B-37/B-50): **alla 21 kort är exakta**. Totalt rör det sig om cirka 2 550 celler i 57 tabeller, fördelade så här:
 - IMI: 25 tabeller, cirka 780 celler.
 - Danfoss: 23 tabeller, cirka 1 170 celler.
