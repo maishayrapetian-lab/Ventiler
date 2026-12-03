@@ -56,6 +56,21 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-66 (2026-12-03):** Resultat från den oberoende granskningen (B-27/B-37/B-50): **alla 21 kort är exakta**. Totalt rör det sig om cirka 2 550 celler i 57 tabeller, fördelade så här:
+- IMI: 25 tabeller, cirka 780 celler.
+- Danfoss: 23 tabeller, cirka 1 170 celler.
+- MMA TOV/Frese: 9 tabeller, cirka 600 celler.
+
+Inga cellvärden avvek. Fem sidhänvisningar och en fotohänvisning i `kalla`/`notering` var fel och är rättade. Sidhänvisningarna gällde TBV-C, TBV-CM, TA-Modulator, TA-PILOT-R och ASV-PV, och fotohänvisningen AB-QM 4.0. Även alla färger stämde mot källorna. Samtliga 21 kort är därför satta till `granskad: true`, och nu är alla 90 kv-tabeller granskade.
+
+Tolkningsfrågor som ligger kvar:
+- På TBV-C/TBV-CM syns inte den vita/svarta ringen på bladens foton. Den är bara belagd i text.
+- ASV-PV DN50–100 har okänd färg, eftersom alla foton är svartvita.
+- AB-PM-bladets tabell över min. Δp per varvinställning är inte inlagd.
+- TOV- och Frese-bladen anger olika max Δp (400 mot 800 kPa) och olika min. temperatur.
+
+*Claudes genomförande enligt B-27.*
+
 **B-65 (2026-12-03):** De 21 korten är inlagda med bilder, produktblad, tabeller och färger. Samtliga tabeller är ej granskade. Fynd vid inläggningen:
 - **TBV-C/TBV-CM** har kv-tabeller per position 1–10 under diagrammen, så inga kurvor behövde läsas av.
 - **TOV-bladet** har flödestabeller (s. 9–10). Av 145 jämförbara flödesvärden är 144 identiska med Frese-bladets. Det skiljer bara vid DN40 inställning 2,6, där TOV anger 5381 l/h och Frese 5380 l/h.

@@ -579,7 +579,7 @@
       "svart"
     ],
     "sakerhet": "text",
-    "kalla": "produktblad/imi-ta-tbv-c.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 7 ('levereras med röd skyddsratt, Artikelnr 52 143-100'); bilder/imi-ta-tbv-c.jpg visar röd skyddsratt",
+    "kalla": "produktblad/imi-ta-tbv-c.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 3 ('levereras med röd skyddsratt, Artikelnr 52 143-100'); bilder/imi-ta-tbv-c.jpg visar röd skyddsratt",
     "kommentar": "Röd skyddsratt (levereras med ventilen). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
   },
   "imi-ta-tbv-cm": {
@@ -589,7 +589,7 @@
       "svart"
     ],
     "sakerhet": "text",
-    "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 3 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt",
+    "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 4 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt",
     "kommentar": "Röd skyddsratt (levereras med ventilen; mörkröd på fotot). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
   },
   "imi-ta-modulator": {
@@ -600,7 +600,7 @@
       "orange"
     ],
     "sakerhet": "foto",
-    "kalla": "bilder/imi-ta-modulator.jpg (bladets s. 2). Ingen färg anges i texten; tillbehör orange handgrepp 52 164-950 och röd skyddsratt 52 143-100 (s. 8) är inte standardfärg",
+    "kalla": "bilder/imi-ta-modulator.jpg (bladets s. 2). Ingen färg anges i texten; tillbehör orange handgrepp 52 164-950 och röd skyddsratt 52 143-100 (s. 15) är inte standardfärg",
     "kommentar": "Foto: DN10–32 har mörkgrå inställningsratt, DN40–50 röd ratt/ring kring insatsen, flänsad DN65–200 har orange ratt/lock på insatsen (ställdon ej monterat). Färgerna gäller olika storlekar. Röda/blå mätuttag räknas inte. Den mörka ratten på DN10–32 kan uppfattas som grå eller svart – båda anges (B-55)."
   },
   "imi-ta-compact-p": {
@@ -689,7 +689,7 @@
       "blå"
     ],
     "sakerhet": "text",
-    "kalla": "s. 10, Presetting DN 15–32, steg 1: 'Remove the blue protective cap or the mounted actuator'; foto: AB-QM 4.0 med blå hatt i bild på omslaget till produktblad/danfoss-ab-qm-4-flexo_en.pdf (som även används som bild 2).",
+    "kalla": "s. 10, Presetting DN 15–32, steg 1: 'Remove the blue protective cap or the mounted actuator'; foto: omslagsfotot s. 1 visar blå hatt på DN40–50-ventilen, inte på 4.0; den blå hatten på AB-QM 4.0 syns i bilder/danfoss-ab-qm-4-2.jpg (utsnitt ur Danfoss AB-QM 4.0 Flexo-bladet, som inte finns i repot).",
     "kommentar": "Blå skyddshatt över inställningspekaren (tas av vid injustering). Huvudbilden (119×145 px, ur bladet) visar ventilen utan hatt med vit/grå skalring; hatten syns på bild 2. Ställdon räknas inte."
   },
   "danfoss-ab-qm": {

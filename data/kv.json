@@ -8119,7 +8119,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-tbv-cm": {
     "kalla": "produktblad/imi-ta-tbv-cm.pdf (IMI, SE ed.2 03.2016), s. 6–9 (tabell 'Position/Kvmax' under varje diagram) och s. 10 (artikeltabell, Kvs)",
@@ -8322,7 +8322,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-modulator": {
     "kalla": "produktblad/imi-ta-modulator.pdf (IMI, SE ed.14 04.2025), s. 6 (tabell 'qmax-värden')",
@@ -8950,7 +8950,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-compact-p": {
     "kalla": "produktblad/imi-ta-compact-p.pdf (IMI, SE ed.10 11.2024), s. 4 (tabell 'qmax-värden') och s. 2",
@@ -9061,7 +9061,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-nano": {
     "kalla": "produktblad/imi-ta-nano.pdf (IMI, EN ed.4 10.2026), s. 5 (tabell 'qmax values') och s. 2–3",
@@ -9183,7 +9183,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-ktm-512": {
     "kalla": "produktblad/imi-ta-ktm-512.pdf (IMI, SE ed.6 01.2025), s. 2 (flödesområden, ΔHmin) och s. 5 (inställning)",
@@ -9348,7 +9348,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-smart": {
     "kalla": "produktblad/imi-ta-smart.pdf (IMI, SE ed.8 11.2024), s. 2 (flödesområden)",
@@ -9415,7 +9415,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-smart-dp": {
     "kalla": "produktblad/imi-ta-smart-dp.pdf (IMI, SE ed.5 11.2024), s. 2 (Dp-sensor, flödesområden)",
@@ -9505,7 +9505,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-smart-fail-safe": {
     "kalla": "produktblad/imi-ta-smart-fail-safe.pdf (IMI, SE ed.3 11.2024), s. 2 (flödesområden)",
@@ -9572,7 +9572,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-stap": {
     "kalla": "produktblad/imi-ta-stap.pdf (IMI, SE ed.8 03.2024), s. 2 (inställningsområde), s. 5 (arbetsområde) och s. 9 (artiklar)",
@@ -9670,7 +9670,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-stap-dn65-100": {
     "kalla": "produktblad/imi-ta-stap-dn65-100.pdf (IMI, SE ed.4 02.2022), s. 2 (inställningsområde), s. 5 (arbetsområde)",
@@ -9730,10 +9730,10 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "imi-ta-pilot-r": {
-    "kalla": "produktblad/imi-ta-pilot-r.pdf (IMI, SE ed.8 10.2023), s. 7 (inställningstabell, kPa/varv) och s. 8 (artiklar)",
+    "kalla": "produktblad/imi-ta-pilot-r.pdf (IMI, SE ed.8 10.2023), s. 7 (inställningstabell, kPa/varv), s. 3 (Kvm/qmax-tabell) och s. 8 (artiklar)",
     "notering": "Pilotstyrd differenstrycksregulator för retur. Önskat ΔpL ställs in med insexnyckel 5 mm på pilotdelen (vrid medsols för att öka); leveransinställning = MIN (10, 30 resp. 80 kPa). Pilotområdet (10–50, 30–150, 80–400 kPa) anges på etikett och med färgkod på pilotens topp. Max ΔpV 1200 kPa. Min. tryckfall ΔpVmin över ventilen finns bara som diagram (s. 4). Kvm = m³/h vid 1 bar och största öppning; samma för alla tre pilotområden.",
     "tabeller": [
       {
@@ -9843,7 +9843,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-ab-qm-4": {
     "kalla": "produktblad/danfoss-ab-qm.pdf (Danfoss, EN 2026.01, AI309581732428en), s. 4 (Technical data), s. 10 (Presetting)",
@@ -9942,7 +9942,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-ab-qm": {
     "kalla": "produktblad/danfoss-ab-qm.pdf (Danfoss, EN 2026.01, AI309581732428en), s. 4–5 (Technical data), s. 10 (Presetting)",
@@ -10134,7 +10134,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-ab-pm": {
     "kalla": "produktblad/danfoss-ab-pm.pdf (Danfoss, EN 2026.05, AI557828912007en), s. 8–9 (Settings, Technical data) och s. 11–15 (tabeller per DN); 5 tabeller + tekniska data",
@@ -11053,11 +11053,11 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-asv-pv": {
-    "kalla": "produktblad/danfoss-asv-pv.pdf (Danfoss, EN 2026.07, ASV-PV 4 gen, AI555352865887en), s. 5 (Ordering), s. 13 (Settings, Technical data)",
-    "notering": "ASV-PV 4:e generationen är en differenstrycksregulator för returledning (ingen kv per läge): du ställer in önskat Δp direkt i kPa på skalan på ventilen – skalan är linjär och kan ställas utan verktyg (lås upp inställningen, vrid skalan till önskat värde, lås igen, s. 13). Bladet har ingen tabell varv → kPa. Två fjäderområden: 5–25 kPa (fabriksinställning 10 kPa) och 20–60 kPa (fabriksinställning 30 kPa); DN50 kan även få uppgraderingssats 20–80 kPa (tillbehör s. 8). Inställningen = Δp över stigaren; med partnerventil inne i regleringsslingan (ASV-BD/ASV-M, rött mätuttag öppet) gäller ASV-PV-inställning = Δpstigare + Δppartner (s. 3). Min. differenstryck över ASV-PV 10 kPa oberoende av Δp-inställningen (s. 28, tendertext); Δp över ventilen 10–250 kPa, PN16 (s. 13). Kvs i tabellen är för ASV-PV; partnerventilernas kvs (ASV-BD/ASV-M/ASV-D) står på s. 6–7. Maxflöde vid Δpv 10 kPa i diagram s. 14 (läses ej av). Bladet nämner även ASV-PV PURE (blyfri) DN15–25, Δp-område 5–25 kPa (s. 5).",
+    "kalla": "produktblad/danfoss-asv-pv.pdf (Danfoss, EN 2026.07, ASV-PV 4 gen, AI555352865887en), s. 5 (Ordering), s. 13 (Settings, Technical data), s. 29 (tendertext min. Δp 10 kPa)",
+    "notering": "ASV-PV 4:e generationen är en differenstrycksregulator för returledning (ingen kv per läge): du ställer in önskat Δp direkt i kPa på skalan på ventilen – skalan är linjär och kan ställas utan verktyg (lås upp inställningen, vrid skalan till önskat värde, lås igen, s. 13). Bladet har ingen tabell varv → kPa. Två fjäderområden: 5–25 kPa (fabriksinställning 10 kPa) och 20–60 kPa (fabriksinställning 30 kPa); DN50 kan även få uppgraderingssats 20–80 kPa (tillbehör s. 8). Inställningen = Δp över stigaren; med partnerventil inne i regleringsslingan (ASV-BD/ASV-M, rött mätuttag öppet) gäller ASV-PV-inställning = Δpstigare + Δppartner (s. 3). Min. differenstryck över ASV-PV 10 kPa oberoende av Δp-inställningen (s. 29, tendertext); Δp över ventilen 10–250 kPa, PN16 (s. 13). Kvs i tabellen är för ASV-PV; partnerventilernas kvs (ASV-BD/ASV-M/ASV-D) står på s. 6–7. Maxflöde vid Δpv 10 kPa i diagram s. 14 (läses ej av). Bladet nämner även ASV-PV PURE (blyfri) DN15–25, Δp-område 5–25 kPa (s. 5).",
     "tabeller": [
       {
         "rubrik": "Δp-inställningsområden och fabriksinställning (s. 13)",
@@ -11124,7 +11124,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-asv-pv-dn50-100": {
     "kalla": "produktblad/danfoss-asv-pv-dn50-100.pdf (Danfoss, 'Automatic balancing valves ASV', EN 2019.04, VD.A6.E7.02), s. 5 (Ordering), s. 6 (Fig. 8, DN50), s. 7 (Fig. 9, DN65–100)",
@@ -11607,7 +11607,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-avpq": {
     "kalla": "produktblad/danfoss-avpq.pdf (Danfoss, EN 2026.03, AI556239652698en), s. 2 (Ordering), s. 7 (Adjustment diagram, General data), s. 9 (flödesdiagram)",
@@ -11713,7 +11713,7 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "danfoss-afpq": {
     "kalla": "produktblad/danfoss-afpq.pdf (Danfoss, EN 2026.02, AI550053230502en, AFPQ 2(4) / VFQ 2 / VFQ 22(1)), s. 3–4 (Ordering), s. 8 (Product details)",
@@ -11872,10 +11872,10 @@
         ]
       }
     ],
-    "granskad": false
+    "granskad": true
   },
   "mma-tov": {
-    "granskad": false,
+    "granskad": true,
     "kalla": "produktblad/mma-tov.pdf (MMA, svenska, TOV DN 15-50, nov 2017 rev.0, hämtat från rskdatabasen.se PROD_133_4907014), s. 9–10 (flödestabell), s. 11 (beställningsbeteckningar), s. 4 (inställning). Diagram per variant: s. 3 och 5–8.",
     "notering": "Samma ventil som Frese OPTIMA Compact: Frese tillverkar den, MMA/Purmo säljer den under namnet TOV (sökord: Optima Compact, Frese). Belägg: MMA TOV art.nr 4907014 (DN15, 2,5 mm, 30–200 l/h) har samma flödesområde som Frese OPTIMA Compact DN15 Low 2,5 mm (Frese 53-1302, 30–200 l/h), och MMA TOV DN40 (4907033, 1370–9500 l/h) har samma flödesområde som Frese DN40 (1370–9500 l/h). Bladets märkning LOW/HIGH och ställdonsgänga M30x1,5 stämmer också med Frese. Jämförelse av värdena: flödestabellerna s. 9–10 har jämförts rad för rad med Frese-bladet (maj 2025, s. 7–8) för de varianter som finns i båda: 145 jämförda flödesvärden (l/h per förinställning) är identiska utom ett (DN40, förinställning 2,6: TOV 5381 l/h, Frese 5380 l/h). TOV-bladets DN25 (600–3609 l/h) motsvarar Fresebladets DN25L High 5,5 mm. MMA säljer bara en delmängd av Frese-programmet (t.ex. inte DN10, inte DN15 High 5,0/5,5 mm och inte DN25 Low). TOV är en tryckoberoende ventil (PIBCV): förinställningen ger ett max-flöde i l/h som inte överskrids oavsett differenstryck, så tabellerna visar flöde (l/h) i stället för kv. Förinställning 0–4 (steglös, delsteg om 0,2), ställs på ventilens skala före ställdonsmontage; ställdon monteras efter förinställningen (s. 4). Ventilen fungerar när differenstrycket över den är minst min. Δp (enligt Frese-bladet ca 14–40 kPa för DN15–DN32 och 10–36 kPa för DN40–DN50, beroende på typ och inställning) och högst 400 kPa. Min. Δp per inställning finns här bara som diagram på s. 5–8 (utan avläsbara tabeller) och är inte avskrivet; motsvarande tabell med min. Δp (kPa) per förinställning finns på kortet för Frese OPTIMA Compact (visa den för samma typer). Diagrammen på s. 5–8 visar även Kv (m³/h) mot förinställning men bara som axeletiketter, inte som tabell. Märkningen LOW/HIGH på ventilen avser flödesområdet (s. 4 anger LOW = 2,5 mm och HIGH = 5 mm slaglängd, men tabellerna har både Low och High med 2,5 och 5,0 mm; typen avgörs av flödesområdet, kontrollera mot art.nr). Typbeteckningarna Low/High i tabellerna är hämtade från rubrikerna s. 9; beställningstabellen s. 11 anger bara slag och flöde, så Low/High i första tabellen är utläst från flödesområdet. DN20 Low 2,5 mm anges i flödestabellen (delad kolumn med DN15) men saknas i beställningstabellen. Slaglängd för DN40–50 anges inte i bladet (ställdon ingår). Ventilen har blå skyddshuv.",
     "tabeller": [
@@ -12240,7 +12240,7 @@
     ]
   },
   "frese-optima-compact": {
-    "granskad": false,
+    "granskad": true,
     "kalla": "produktblad/frese-optima-compact.pdf (Frese, engelska, 'EN OPTIMA Compact DN10-DN50 MAY 25'), s. 6 (produktprogram), s. 7–8 (tabellerna 'Setting and Flow': pre-set, flow l/h, min. Δp kPa; l/s och gpm är utelämnade), s. 2–4 (funktion och tekniska data).",
     "notering": "Samma ventil som MMA TOV: Frese tillverkar den, MMA/Purmo säljer den som TOV (sökord: TOV, MMA). Belägg: MMA TOV art.nr 4907014 (DN15, 2,5 mm, 30–200 l/h) har samma flödesområde som Frese 53-1302 (DN15 Low 2,5 mm, 30–200 l/h), och MMA TOV DN40 (4907033, 1370–9500 l/h) har samma flödesområde som Frese DN40 (1370–9500 l/h). Flödestabellerna i MMA-bladet (nov 2017, s. 9–10) har jämförts med denna tabell: 145 jämförda flödesvärden är identiska utom ett (DN40, förinställning 2,6: Frese 5380 l/h, MMA 5381 l/h). MMA säljer bara en delmängd av Frese-programmet (t.ex. inte DN10, DN15 High 5,0/5,5 mm eller DN25 Low); MMA:s DN25 motsvarar Frese DN25L High 5,5 mm. På TOV-kortet finns flödestabellerna men min. Δp bara som diagram – här finns den som tabell. OPTIMA Compact är en tryckoberoende ventil (PIBCV, 3-i-1: förinställning, differenstrycksregulator och reglerventil). Förinställningen (skala 0–4, steglös, externt justerbar) ger ett max-flöde i l/h som inte överskrids oavsett differenstryck upp till 800 kPa; därför visar tabellerna flöde (l/h) i stället för kv. Min. Δp (kPa) är lägsta differenstryck över ventilen för att inställt flöde ska uppnås. Förinställningsskalan går inte att nå när ställdonet är monterat (s. 2): ställ in flödet först, montera sedan ställdonet. Ställdon: M30x1,5, minst 100 N (DN10–32), 400 N för DN40–50. Mätuttag (P/T-pluggar) finns som tillval. Max differenstryck 800 kPa, PN25, -10 till 120 °C. Typbeteckningarna (Low/High, slaglängd i mm) är de som står på urtavlan, t.ex. 'Low 2,5 mm'. Bladets tabellrubriker slår ihop typer: 'Low 2.5 – DN10/DN15' och 'High 5.5 – DN15/DN20', och tabellerna här är ihopslagna två och två som i bladet. Observera att produktprogrammet s. 6 inte listar DN20 Low 2,5 mm, trots att MMA-bladet anger Low 2,5 mm för DN15 och DN20. Förinställning 0,5 finns bara för Low 2,5 mm. Art.nr i produktprogrammet är avskrivna som de står (DN20 Low 5,0 F/F: 53-1341 och F/F med P/T 53-1340 står i den ordningen i bladet).",
     "tabeller": [

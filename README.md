@@ -92,6 +92,8 @@ Skyddshattens färg ligger separat i `data/hattfarg.json`, nycklad på ventilens
 
 - `farger` är en lista med ord ur: vit, grå, svart, röd, orange, gul, grön, blå, brun (flera färger är tillåtna).
 - `sakerhet` anger hur färgen belagts (`text` eller `foto`). `kalla` och `kommentar` visas som liten text i ventilvyn.
+- Det här räknas som färg: alla synliga färgdetaljer på ventilen, det vill säga skyddshatt, handratt eller inställningsratt, färgad insats, identifieringsring (t.ex. vit/svart på TBV-C), färgkodad pilot-topp och synlig färgkodad fjäder. Även kåpan på ett ställdon som sitter fast i ventilen räknas (TA-Smart). Lösa ställdon räknas inte, inte heller husets material eller de vanliga röda/blå hattarna på mätuttag (B-53, B-63, B-64). `kommentar` säger vilken del som har vilken färg.
+
 ## Testa lokalt
 
 Att öppna `index.html` direkt (file://) fungerar **inte**, eftersom webbläsaren blockerar `fetch()` av JSON-filen. Starta i stället en lokal server i projektmappen:
