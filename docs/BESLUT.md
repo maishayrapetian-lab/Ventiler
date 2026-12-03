@@ -56,6 +56,22 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-58 (2026-12-03):** Överst i galleriet ligger en **kompakt fast rad med sökfältet och knappen "Filter (n)"**, där n är antalet valda filter. När man är högst upp syns flikraderna som förut. När man har scrollat ned fäller knappen ut kategori-, märkes- och färgraderna under den fasta raden. *Användarens val (alternativ 1).*
+
+Claude har valt följande detaljer:
+- **Sökningen och filtren:** sökningen gäller inom valda filter. Ger den inga träffar där men träffar utan filter, visas en knapp som visar dem och nollställer filtren.
+- **Matchning:**
+  - Skiftläge, mellanslag, bindestreck och punkter ignoreras, så "ran" hittar "RA-N" och "ts90" hittar "TS-90".
+  - Flera ord måste alla matcha.
+- **Sortering och märkning:**
+  - Med färgfilter gäller först färggrupperingen (B-51) och därefter träfftypen (B-57).
+  - Kort som bara träffas via noteringen märks "Träff i notering".
+- **Sparat tillstånd:** söktexten sparas i `sessionStorage` som filtren (B-47).
+
+**B-57 (2026-12-03):** Sökfältet söker i fabrikat och modell, och dessutom i källa och notering från kv-tabellen och hattfärgen. Där står bland annat art.nr, RSK-nummer och alternativa namn. Träffar i fabrikat och modell visas före träffar i noteringarna. *Användarens val.*
+
+**B-56 (2026-12-03):** Nästa förslag är **sökfält och fäst flikrad**. Utformningen bestäms genom intervju. Offline-läget ligger kvar som framtida förslag. *Användarens val.*
+
 **B-55 (2026-12-03):** Hattfärgerna är granskade och inlagda i `data/hattfarg.json`. 50 av 77 ventiler har en belagd färg, 33 ur bladens text och 17 ur foton. 27 är okända.
 - **Granskning:** en oberoende agent kontrollerade alla 44 färger i utkastet. 40 bekräftades, ingen var fel och 4 var tolkningsfall. Dessutom gjordes stickprov på 18 okända.
 - **Konflikt mellan text och foto ger båda färgerna**, så att ventilen aldrig döljs i filtret. Det är användarens val för Lindab TTR/TTV (text orange, bladets foton röda). Claude har tillämpat samma princip på Herz TS-90-V (text "black screw cap", foto röd hatt), som därför får svart och röd.
