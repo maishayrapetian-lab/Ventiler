@@ -12,6 +12,8 @@ let kategori = "alla"; // vald flik, behålls när man går tillbaka från visar
 let marke = "alla"; // vald märkesflik, behålls på samma sätt som kategori
 let farg = "alla"; // vald hattfärg, behålls på samma sätt som märke
 let hattfarg = {}; // { <id>: { farger: [...], sakerhet, kalla, kommentar } }
+let sok = ""; // söktext, sparas i sessionStorage som filtren
+let sokindex = {}; // { <id>: { prim: [...], sek: [...] } } normaliserade söktexter, byggs vid start
 let galleriScroll = 0;
 let franGalleri = false; // true om vi navigerade till visaren från galleriet inne i appen
 let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ventil-id)
@@ -38,6 +40,7 @@ function sparaTillstand() {
     sessionStorage.setItem("ventiler.kategori", kategori);
     sessionStorage.setItem("ventiler.marke", marke);
     sessionStorage.setItem("ventiler.farg", farg);
+    sessionStorage.setItem("ventiler.sok", sok);
     sessionStorage.setItem("ventiler.scroll", String(Math.round(galleriScroll)));
   } catch (err) { /* sessionStorage kan vara avstängt */ }
 }
@@ -50,6 +53,8 @@ function lasTillstand() {
     if (m) marke = m; // ogiltigt märke faller tillbaka till "alla" i ritaMarken()
     const f = sessionStorage.getItem("ventiler.farg");
     if (f) farg = f; // ogiltig färg faller tillbaka till "alla" i ritaFarger()
+    const t = sessionStorage.getItem("ventiler.sok");
+    if (t) sok = t;
     const s = Number(sessionStorage.getItem("ventiler.scroll"));
     if (Number.isFinite(s) && s > 0) galleriScroll = s;
   } catch (err) { /* sessionStorage kan vara avstängt */ }
@@ -146,7 +151,78 @@ function ritaFarger() {
   }
 }
 
-function skapaKort(v) {
+// ---- Sök (B-57) ----
+
+// Gemener och bara bokstäver/siffror kvar (å, ä, ö behålls): "RA-N" blir "ran", "V-exact" blir "vexact".
+function normalisera(text) {
+  return String(text === undefined || text === null ? "" : text)
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, "");
+}
+
+// Primärtext = fabrikat + modell (+ id). Sekundärtext = källa/notering/rubriker i kv.json och hattfarg.json.
+function byggSokindex() {
+  sokindex = {};
+  for (const v of ventiler) {
+    const sek = [];
+    const celler = [];
+    const k = kv[v.id];
+    if (k) {
+      sek.push(k.kalla, k.notering);
+      for (const t of Array.isArray(k.tabeller) ? k.tabeller : []) {
+        sek.push(t.rubrik);
+        if (Array.isArray(t.kolumner)) sek.push(...t.kolumner);
+        // Celler räknas bara för långa sökord (regel b, t.ex. RSK-nummer) så korta tal inte ger brus.
+        for (const r of Array.isArray(t.rader) ? t.rader : []) {
+          if (Array.isArray(r)) celler.push(...r);
+        }
+      }
+    }
+    const h = hattfarg[v.id];
+    if (h) sek.push(h.kalla, h.kommentar);
+    // Sekundärtext: ord delas på blanksteg och , ; : ( ) / ' " ” (inte på - eller .) och normaliseras;
+    // hela fälten sparas också normaliserade för långa sökord (t.ex. RSK-nummer skrivna med mellanslag).
+    const sekOrd = [];
+    const sekHela = [];
+    for (const t of sek) {
+      if (!t) continue;
+      for (const o of String(t).split(/[\s,;:()\/'"”]+/)) {
+        const n = normalisera(o);
+        if (n) sekOrd.push(n);
+      }
+      const h = normalisera(t);
+      if (h) sekHela.push(h);
+    }
+    for (const c of celler) {
+      const h = normalisera(c);
+      if (h) sekHela.push(h);
+    }
+    sokindex[v.id] = {
+      prim: [normalisera(`${v.fabrikat} ${v.modell}`), normalisera(v.id)],
+      sekOrd,
+      sekHela,
+    };
+  }
+}
+
+// Söktexten som lista av normaliserade ord; tom lista = ingen sökning.
+function sokord() {
+  return sok.split(/\s+/).map(normalisera).filter(Boolean);
+}
+
+// 0 = ingen träff, 1 = primärträff (fabrikat/modell), 2 = noteringsträff.
+function traffTyp(v, ord) {
+  const idx = sokindex[v.id];
+  if (!idx) return 0;
+  const iPrim = (o) => idx.prim.some((t) => t.includes(o));
+  if (ord.every(iPrim)) return 1;
+  const iSek = (o) => idx.sekOrd.some((w) => w.startsWith(o)) ||
+    (o.length >= 6 && idx.sekHela.some((t) => t.includes(o)));
+  const iNagon = (o) => iPrim(o) || iSek(o);
+  return ord.every(iNagon) ? 2 : 0;
+}
+
+function skapaKort(v, notering) {
   const kort = el("button", "kort");
   kort.type = "button";
   const forsta = v.bilder && v.bilder[0];
@@ -166,6 +242,7 @@ function skapaKort(v) {
     for (const f of farger) rad.append(fargEtikett(f));
     kort.append(rad);
   }
+  if (notering) kort.append(el("div", "liten traff", "Träff i notering"));
   kort.addEventListener("click", () => {
     galleriScroll = window.scrollY;
     franGalleri = true;
@@ -179,28 +256,179 @@ function skapaKort(v) {
 function ritaGalleri() {
   ritaMarken();
   ritaFarger();
-  const lista = urval();
+  const ord = sokord();
+  const traff = {};
+  let lista = urval();
+  if (ord.length) {
+    lista = lista.filter((v) => {
+      traff[v.id] = traffTyp(v, ord);
+      return traff[v.id] > 0;
+    });
+  }
+  // Primärträffar före noteringsträffar; övrig ordning = ventiler.json.
+  const sortera = (arr) => (ord.length
+    ? arr.filter((v) => traff[v.id] === 1).concat(arr.filter((v) => traff[v.id] === 2))
+    : arr);
   let kanda = lista;
   let okanda = [];
   if (farg !== "alla") {
     kanda = lista.filter((v) => hattfarger(v).includes(farg));
     okanda = lista.filter((v) => hattfarger(v).length === 0);
   }
+  kanda = sortera(kanda);
+  okanda = sortera(okanda);
   const galleri = $("galleri");
   galleri.replaceChildren();
-  for (const v of kanda) galleri.append(skapaKort(v));
+  for (const v of kanda) galleri.append(skapaKort(v, traff[v.id] === 2));
   if (okanda.length) {
     galleri.append(el("h2", "galleri-rubrik", "Färg okänd – kan också vara rätt"));
-    for (const v of okanda) galleri.append(skapaKort(v));
+    for (const v of okanda) galleri.append(skapaKort(v, traff[v.id] === 2));
   }
   const antal = kanda.length + okanda.length;
-  $("status").hidden = !meddelande && antal > 0;
-  if (meddelande) $("status").textContent = meddelande;
-  else if (!antal) $("status").textContent = "Inga ventiler i den här kategorin.";
+  const status = $("status");
+  status.hidden = !meddelande && antal > 0;
+  if (meddelande) status.textContent = meddelande;
+  else if (!antal && ord.length) {
+    const iAlla = ventiler.filter((v) => traffTyp(v, ord) > 0).length;
+    if (iAlla) {
+      status.textContent = "Inga träffar med valda filter.";
+      const knapp = el("button", "", `Visa ${iAlla} ${iAlla === 1 ? "träff" : "träffar"} i alla`);
+      knapp.type = "button";
+      knapp.addEventListener("click", () => {
+        kategori = "alla";
+        marke = "alla";
+        farg = "alla";
+        galleriScroll = 0;
+        sparaTillstand();
+        ritaGalleri();
+        skrollaTillGalleri();
+      });
+      status.append(knapp);
+    } else {
+      status.textContent = `Inga ventiler matchar ”${sok.trim()}”.`;
+    }
+  } else if (!antal) status.textContent = "Inga ventiler i den här kategorin.";
   for (const knapp of document.querySelectorAll("#flikar button")) {
     knapp.setAttribute("aria-pressed", String(knapp.dataset.kategori === kategori));
   }
+  uppdateraFilterknapp();
 }
+
+// ---- Sökfält och fast huvud (B-58) ----
+
+const sokFalt = $("sok");
+const filterKnapp = $("filterknapp");
+const filterPanel = $("filterpanel");
+const filterBlock = $("filterblock");
+let panelOppen = false;
+
+// Antal filter (kategori/märke/färg) som inte är "alla".
+function uppdateraFilterknapp() {
+  const n = [kategori, marke, farg].filter((x) => x !== "alla").length;
+  filterKnapp.textContent = n ? `Filter (${n})` : "Filter";
+  $("sok-rensa").hidden = sok === "";
+}
+
+// Flyttar de tre flikraderna mellan sin vanliga plats och panelen; sidscrollen i raderna bevaras.
+function flyttaRader(till) {
+  const rader = [$("flikar"), $("marken"), $("farger")];
+  const scroll = rader.map((r) => r.scrollLeft);
+  till.append(...rader);
+  rader.forEach((r, i) => { r.scrollLeft = scroll[i]; });
+}
+
+function oppnaPanel() {
+  if (panelOppen) return;
+  panelOppen = true;
+  filterBlock.style.minHeight = `${filterBlock.offsetHeight}px`; // håller platsen så att sidan inte hoppar
+  flyttaRader(filterPanel);
+  filterPanel.hidden = false;
+  filterKnapp.setAttribute("aria-expanded", "true");
+}
+
+function stangPanel() {
+  if (!panelOppen) return;
+  panelOppen = false;
+  flyttaRader(filterBlock);
+  filterBlock.style.minHeight = "";
+  filterPanel.hidden = true;
+  filterKnapp.setAttribute("aria-expanded", "false");
+}
+
+filterKnapp.addEventListener("click", () => {
+  if (panelOppen) stangPanel();
+  else oppnaPanel();
+});
+
+document.addEventListener("click", (e) => {
+  if (!panelOppen) return;
+  if (e.target.closest && e.target.closest("#filterpanel, #filterknapp")) return;
+  stangPanel();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && panelOppen) {
+    stangPanel();
+    filterKnapp.focus();
+  }
+});
+
+// Visa knappen "Filter" först när flikraderna har scrollat ut under den fasta raden.
+let filterObs = null;
+function observeraFilterblock() {
+  if (!("IntersectionObserver" in window)) {
+    filterKnapp.hidden = false; // utan IntersectionObserver: knappen alltid synlig
+    return;
+  }
+  if (filterObs) filterObs.disconnect();
+  const hojd = $("sokrad").offsetHeight;
+  filterObs = new IntersectionObserver((poster) => {
+    const synlig = poster[poster.length - 1].isIntersecting;
+    filterKnapp.hidden = synlig;
+    if (synlig) stangPanel(); // tillbaka vid toppen: raderna visas på sin vanliga plats
+  }, { rootMargin: `-${hojd}px 0px 0px 0px` });
+  filterObs.observe(filterBlock);
+}
+window.addEventListener("resize", observeraFilterblock);
+
+// Lätt skugga/kantlinje när den fasta raden har "fastnat".
+window.addEventListener("scroll", () => {
+  $("fast").classList.toggle("fastnat", !vyGalleri.hidden && $("fast").getBoundingClientRect().top < 1);
+}, { passive: true });
+
+// Om galleriet är nedscrollat förbi sin början: scrolla så att träfflistan börjar precis under fasta raden.
+function skrollaTillGalleri() {
+  const mal = document.querySelector("#vy-galleri main").getBoundingClientRect().top + window.scrollY - $("sokrad").offsetHeight;
+  if (window.scrollY > mal) window.scrollTo(0, Math.max(0, mal));
+}
+
+function andraSok(text) {
+  sok = text;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  ritaGalleri();
+  skrollaTillGalleri();
+}
+
+sokFalt.addEventListener("input", () => {
+  stangPanel();
+  andraSok(sokFalt.value);
+});
+sokFalt.addEventListener("focus", stangPanel);
+sokFalt.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && sokFalt.value) {
+    sokFalt.value = "";
+    andraSok("");
+  } else if (e.key === "Enter") {
+    sokFalt.blur(); // stänger tangentbordet
+  }
+});
+$("sok-rensa").addEventListener("click", () => {
+  sokFalt.value = "";
+  andraSok("");
+  sokFalt.focus();
+});
 
 $("flikar").addEventListener("click", (e) => {
   const knapp = e.target.closest("button[data-kategori]");
@@ -209,6 +437,7 @@ $("flikar").addEventListener("click", (e) => {
   meddelande = "";
   galleriScroll = 0;
   sparaTillstand();
+  stangPanel();
   ritaGalleri();
   window.scrollTo(0, 0);
 });
@@ -222,6 +451,7 @@ $("marken").addEventListener("click", (e) => {
   sparaTillstand();
   const radScroll = $("marken").scrollLeft; // märkesraden behåller sin sidscroll
   const fargScroll = $("farger").scrollLeft;
+  stangPanel();
   ritaGalleri();
   $("marken").scrollLeft = radScroll;
   $("farger").scrollLeft = fargScroll;
@@ -237,6 +467,7 @@ $("farger").addEventListener("click", (e) => {
   sparaTillstand();
   const radScroll = $("marken").scrollLeft;
   const fargScroll = $("farger").scrollLeft; // färgraden behåller sin sidscroll
+  stangPanel();
   ritaGalleri();
   $("marken").scrollLeft = radScroll;
   $("farger").scrollLeft = fargScroll;
@@ -507,6 +738,7 @@ function route() {
   const v = m && ventiler.find((x) => x.id === decodeURIComponent(m[1]));
   if (v) {
     meddelande = "";
+    stangPanel();
     vyGalleri.hidden = true;
     vyVisare.hidden = false;
     window.scrollTo(0, 0);
@@ -567,7 +799,10 @@ async function start() {
     return;
   }
   lasTillstand();
+  byggSokindex();
+  sokFalt.value = sok;
   ritaGalleri();
+  observeraFilterblock();
   route();
 }
 

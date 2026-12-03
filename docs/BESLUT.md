@@ -56,6 +56,12 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-59 (2026-12-03):** Sökfältet och det kompakta fasta huvudet är byggda och testade i mobilvy. Claude skärpte matchningen i noteringarna, eftersom delsträngar gav brus ("ran" gav 55 kort, nu 7).
+- **Fabrikat och modell:** matchar som delsträng, som förut.
+- **Noteringar och källor:** sökordet måste vara början av ett ord. Orden delas på blanksteg och skiljetecken men inte på bindestreck eller punkt, så "RA-N" blir ett ord.
+- **Sökord på minst 6 tecken:** matchar även som delsträng i hela noteringen och i tabellcellerna. Därför hittar "4806103" RSK 480 61 03.
+- **Exempel:** "ts90" ger 4 Herz-kort, "529014" ger Fluide, "henrad" ger 4360/4361 och "fv5" ger MMA FV-korten.
+
 **B-58 (2026-12-03):** Överst i galleriet ligger en **kompakt fast rad med sökfältet och knappen "Filter (n)"**, där n är antalet valda filter. När man är högst upp syns flikraderna som förut. När man har scrollat ned fäller knappen ut kategori-, märkes- och färgraderna under den fasta raden. *Användarens val (alternativ 1).*
 
 Claude har valt följande detaljer:
