@@ -7917,5 +7917,5171 @@
         ]
       }
     ]
+  },
+  "imi-ta-tbv-c": {
+    "kalla": "produktblad/imi-ta-tbv-c.pdf (IMI, SE ed.5 03.2025), s. 5–8 (tabell 'Position/Kv' under varje diagram) och s. 9 (artikeltabell, Kvs)",
+    "notering": "Kv (m³/h vid Δp 1 bar) per position 1–10 enligt tabellen under respektive diagram. Rekommenderat område: position 3–10. Förinställning med inställningsratt (injustering); ventilen är inte tryckoberoende. Kvs = fullt öppen ventil. LF = små flöden (vit ring på mätuttaget), NF = normala flöden (svart ring).",
+    "tabeller": [
+      {
+        "rubrik": "TBV-C LF DN15 (Kvs 0,90)",
+        "kolumner": [
+          "Position",
+          "Kv (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,05"
+          ],
+          [
+            "2",
+            "0,15"
+          ],
+          [
+            "3",
+            "0,22"
+          ],
+          [
+            "4",
+            "0,26"
+          ],
+          [
+            "5",
+            "0,31"
+          ],
+          [
+            "6",
+            "0,41"
+          ],
+          [
+            "7",
+            "0,53"
+          ],
+          [
+            "8",
+            "0,68"
+          ],
+          [
+            "9",
+            "0,74"
+          ],
+          [
+            "10",
+            "0,90"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-C NF DN15 (Kvs 1,8)",
+        "kolumner": [
+          "Position",
+          "Kv (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,22"
+          ],
+          [
+            "2",
+            "0,33"
+          ],
+          [
+            "3",
+            "0,45"
+          ],
+          [
+            "4",
+            "0,50"
+          ],
+          [
+            "5",
+            "0,60"
+          ],
+          [
+            "6",
+            "0,82"
+          ],
+          [
+            "7",
+            "0,99"
+          ],
+          [
+            "8",
+            "1,1"
+          ],
+          [
+            "9",
+            "1,4"
+          ],
+          [
+            "10",
+            "1,8"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-C NF DN20 (Kvs 3,4)",
+        "kolumner": [
+          "Position",
+          "Kv (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,40"
+          ],
+          [
+            "2",
+            "0,53"
+          ],
+          [
+            "3",
+            "0,67"
+          ],
+          [
+            "4",
+            "0,82"
+          ],
+          [
+            "5",
+            "1,0"
+          ],
+          [
+            "6",
+            "1,3"
+          ],
+          [
+            "7",
+            "1,7"
+          ],
+          [
+            "8",
+            "2,4"
+          ],
+          [
+            "9",
+            "3,0"
+          ],
+          [
+            "10",
+            "3,4"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-C NF DN25 (Kvs 7,2)",
+        "kolumner": [
+          "Position",
+          "Kv (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,80"
+          ],
+          [
+            "2",
+            "1,0"
+          ],
+          [
+            "3",
+            "1,3"
+          ],
+          [
+            "4",
+            "1,7"
+          ],
+          [
+            "5",
+            "2,2"
+          ],
+          [
+            "6",
+            "2,8"
+          ],
+          [
+            "7",
+            "3,5"
+          ],
+          [
+            "8",
+            "4,8"
+          ],
+          [
+            "9",
+            "6,1"
+          ],
+          [
+            "10",
+            "7,2"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-tbv-cm": {
+    "kalla": "produktblad/imi-ta-tbv-cm.pdf (IMI, SE ed.2 03.2016), s. 6–9 (tabell 'Position/Kvmax' under varje diagram) och s. 10 (artikeltabell, Kvs)",
+    "notering": "Kvmax (m³/h vid Δp 1 bar) per position 1–10, fullt öppen ventilkägla, enligt tabellen under respektive diagram. TBV-CM är anpassad för ställdon EMO TM (lyfthöjd 4 mm). Ventilen är inte tryckoberoende. LF = lågflöde (vit ring på mätuttaget), NF = normalflöde (svart ring). Svenska bladet är ed.2 03.2016; något nyare svenskt blad hittades inte.",
+    "tabeller": [
+      {
+        "rubrik": "TBV-CM LF DN15 (Kvs 0,40)",
+        "kolumner": [
+          "Position",
+          "Kvmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,05"
+          ],
+          [
+            "2",
+            "0,16"
+          ],
+          [
+            "3",
+            "0,21"
+          ],
+          [
+            "4",
+            "0,23"
+          ],
+          [
+            "5",
+            "0,25"
+          ],
+          [
+            "6",
+            "0,29"
+          ],
+          [
+            "7",
+            "0,31"
+          ],
+          [
+            "8",
+            "0,33"
+          ],
+          [
+            "9",
+            "0,35"
+          ],
+          [
+            "10",
+            "0,40"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-CM NF DN15 (Kvs 1,0)",
+        "kolumner": [
+          "Position",
+          "Kvmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,23"
+          ],
+          [
+            "2",
+            "0,32"
+          ],
+          [
+            "3",
+            "0,42"
+          ],
+          [
+            "4",
+            "0,45"
+          ],
+          [
+            "5",
+            "0,55"
+          ],
+          [
+            "6",
+            "0,63"
+          ],
+          [
+            "7",
+            "0,72"
+          ],
+          [
+            "8",
+            "0,78"
+          ],
+          [
+            "9",
+            "0,89"
+          ],
+          [
+            "10",
+            "1,0"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-CM NF DN20 (Kvs 2,0)",
+        "kolumner": [
+          "Position",
+          "Kvmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,38"
+          ],
+          [
+            "2",
+            "0,47"
+          ],
+          [
+            "3",
+            "0,63"
+          ],
+          [
+            "4",
+            "0,75"
+          ],
+          [
+            "5",
+            "0,93"
+          ],
+          [
+            "6",
+            "1,1"
+          ],
+          [
+            "7",
+            "1,2"
+          ],
+          [
+            "8",
+            "1,5"
+          ],
+          [
+            "9",
+            "1,9"
+          ],
+          [
+            "10",
+            "2,0"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TBV-CM NF DN25 (Kvs 4,0)",
+        "kolumner": [
+          "Position",
+          "Kvmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,80"
+          ],
+          [
+            "2",
+            "1,1"
+          ],
+          [
+            "3",
+            "1,4"
+          ],
+          [
+            "4",
+            "1,7"
+          ],
+          [
+            "5",
+            "2,1"
+          ],
+          [
+            "6",
+            "2,5"
+          ],
+          [
+            "7",
+            "2,8"
+          ],
+          [
+            "8",
+            "3,2"
+          ],
+          [
+            "9",
+            "3,7"
+          ],
+          [
+            "10",
+            "4,0"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-modulator": {
+    "kalla": "produktblad/imi-ta-modulator.pdf (IMI, SE ed.14 04.2025), s. 6 (tabell 'qmax-värden')",
+    "notering": "Tryckoberoende injusterings- och styrventil (EQM; DN65–200 HF linjär). Tabellen visar max flöde qmax (l/h) vid respektive position på inställningsratten och fullt öppen ventilkägla; den inbyggda Δp-regulatorn håller flödet oberoende av Δp inom arbetsområdet. Min. Δp (ΔpVmin, vid max inställning): DN10–20 15 kPa, DN25–32 23 kPa, DN40–200 30 kPa, DN65–80 HF 45 kPa, DN100–125 HF 55 kPa, DN150–200 HF 60 kPa; max ΔpV 400–800 kPa beroende på DN. Ställ in rattens position enligt tabellen; max position 10 för DN10–32 (rattläget får vara högst 10 för korrekt ställdonskalibrering). Positioner större än 10 gäller DN150/200. '–' = värde saknas i bladet.",
+    "tabeller": [
+      {
+        "rubrik": "TA-Modulator DN10–32 (position 1–10)",
+        "kolumner": [
+          "Position",
+          "qmax DN10 (l/h)",
+          "qmax DN15 LF (l/h)",
+          "qmax DN15 (l/h)",
+          "qmax DN20 (l/h)",
+          "qmax DN25 (l/h)",
+          "qmax DN32 (l/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "17",
+            "38",
+            "92",
+            "200",
+            "340",
+            "720"
+          ],
+          [
+            "2",
+            "27",
+            "53",
+            "114",
+            "260",
+            "440",
+            "960"
+          ],
+          [
+            "3",
+            "39",
+            "68",
+            "140",
+            "360",
+            "600",
+            "1350"
+          ],
+          [
+            "4",
+            "51",
+            "85",
+            "170",
+            "460",
+            "810",
+            "1750"
+          ],
+          [
+            "5",
+            "62",
+            "104",
+            "210",
+            "565",
+            "1010",
+            "2150"
+          ],
+          [
+            "6",
+            "76",
+            "125",
+            "265",
+            "670",
+            "1200",
+            "2530"
+          ],
+          [
+            "7",
+            "89",
+            "146",
+            "325",
+            "770",
+            "1350",
+            "2850"
+          ],
+          [
+            "8",
+            "101",
+            "168",
+            "390",
+            "850",
+            "1520",
+            "3130"
+          ],
+          [
+            "9",
+            "111",
+            "197",
+            "445",
+            "920",
+            "1640",
+            "3380"
+          ],
+          [
+            "10",
+            "120",
+            "230",
+            "480",
+            "975",
+            "1750",
+            "3600"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-Modulator DN40–50",
+        "kolumner": [
+          "Position",
+          "qmax DN40 (l/h)",
+          "qmax DN50 (l/h)"
+        ],
+        "rader": [
+          [
+            "0,8",
+            "1000",
+            "2150"
+          ],
+          [
+            "0,9",
+            "1240",
+            "2640"
+          ],
+          [
+            "1,0",
+            "1530",
+            "3220"
+          ],
+          [
+            "1,1",
+            "1840",
+            "3790"
+          ],
+          [
+            "1,2",
+            "2200",
+            "4430"
+          ],
+          [
+            "1,3",
+            "2570",
+            "5150"
+          ],
+          [
+            "1,4",
+            "3020",
+            "5990"
+          ],
+          [
+            "1,5",
+            "3450",
+            "6870"
+          ],
+          [
+            "1,6",
+            "3960",
+            "7800"
+          ],
+          [
+            "1,7",
+            "4550",
+            "8790"
+          ],
+          [
+            "1,8",
+            "5200",
+            "9740"
+          ],
+          [
+            "1,9",
+            "5800",
+            "10600"
+          ],
+          [
+            "2,0",
+            "6500",
+            "11200"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-Modulator DN65–125 (NF)",
+        "kolumner": [
+          "Position",
+          "qmax DN65 (l/h)",
+          "qmax DN80 (l/h)",
+          "qmax DN100 (l/h)",
+          "qmax DN125 (l/h)"
+        ],
+        "rader": [
+          [
+            "2,00",
+            "–",
+            "–",
+            "11700",
+            "15000"
+          ],
+          [
+            "2,25",
+            "–",
+            "–",
+            "14100",
+            "18800"
+          ],
+          [
+            "2,50",
+            "4150",
+            "5850",
+            "16800",
+            "22800"
+          ],
+          [
+            "2,75",
+            "5100",
+            "7300",
+            "19700",
+            "27400"
+          ],
+          [
+            "3,00",
+            "6230",
+            "9180",
+            "22900",
+            "32100"
+          ],
+          [
+            "3,25",
+            "7700",
+            "12200",
+            "26400",
+            "37100"
+          ],
+          [
+            "3,50",
+            "9450",
+            "15500",
+            "30200",
+            "42400"
+          ],
+          [
+            "3,75",
+            "11500",
+            "19100",
+            "34200",
+            "47700"
+          ],
+          [
+            "4,00",
+            "13500",
+            "22800",
+            "38300",
+            "53400"
+          ],
+          [
+            "4,25",
+            "16100",
+            "26300",
+            "42400",
+            "59100"
+          ],
+          [
+            "4,50",
+            "19000",
+            "30000",
+            "46300",
+            "64700"
+          ],
+          [
+            "4,75",
+            "21800",
+            "33600",
+            "49500",
+            "71000"
+          ],
+          [
+            "5,00",
+            "24100",
+            "37300",
+            "51700",
+            "77300"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-Modulator DN65–125 HF",
+        "kolumner": [
+          "Position",
+          "qmax DN65 HF (l/h)",
+          "qmax DN80 HF (l/h)",
+          "qmax DN100 HF (l/h)",
+          "qmax DN125 HF (l/h)"
+        ],
+        "rader": [
+          [
+            "1,25",
+            "7460",
+            "9520",
+            "18000",
+            "23300"
+          ],
+          [
+            "1,50",
+            "9580",
+            "12080",
+            "22600",
+            "30000"
+          ],
+          [
+            "1,75",
+            "11590",
+            "14600",
+            "27000",
+            "36500"
+          ],
+          [
+            "2,00",
+            "13550",
+            "17050",
+            "31200",
+            "43200"
+          ],
+          [
+            "2,25",
+            "15490",
+            "19520",
+            "35300",
+            "49600"
+          ],
+          [
+            "2,50",
+            "17540",
+            "21970",
+            "39300",
+            "55800"
+          ],
+          [
+            "2,75",
+            "19620",
+            "24390",
+            "43400",
+            "62700"
+          ],
+          [
+            "3,00",
+            "21760",
+            "26860",
+            "47500",
+            "69700"
+          ],
+          [
+            "3,25",
+            "23860",
+            "29420",
+            "51600",
+            "76500"
+          ],
+          [
+            "3,50",
+            "25610",
+            "32280",
+            "55700",
+            "83500"
+          ],
+          [
+            "3,75",
+            "27950",
+            "34700",
+            "59700",
+            "90900"
+          ],
+          [
+            "4,00",
+            "29840",
+            "37260",
+            "63600",
+            "98900"
+          ],
+          [
+            "4,25",
+            "31250",
+            "40260",
+            "67300",
+            "105000"
+          ],
+          [
+            "4,50",
+            "33300",
+            "42860",
+            "70700",
+            "112000"
+          ],
+          [
+            "4,75",
+            "34750",
+            "44970",
+            "73600",
+            "119000"
+          ],
+          [
+            "5,00",
+            "36500",
+            "49000",
+            "75900",
+            "127000"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-Modulator DN150 och DN200 (NF)",
+        "kolumner": [
+          "Position",
+          "qmax DN150 (l/h)",
+          "qmax DN200 (l/h)"
+        ],
+        "rader": [
+          [
+            "5,0",
+            "26100",
+            "35000"
+          ],
+          [
+            "5,5",
+            "30900",
+            "43800"
+          ],
+          [
+            "6,0",
+            "36100",
+            "54000"
+          ],
+          [
+            "6,5",
+            "41500",
+            "64900"
+          ],
+          [
+            "7,0",
+            "48400",
+            "77700"
+          ],
+          [
+            "7,5",
+            "54300",
+            "90700"
+          ],
+          [
+            "8,0",
+            "61700",
+            "106000"
+          ],
+          [
+            "8,5",
+            "69300",
+            "119000"
+          ],
+          [
+            "9,0",
+            "76500",
+            "132000"
+          ],
+          [
+            "9,5",
+            "86000",
+            "145000"
+          ],
+          [
+            "10,0",
+            "95000",
+            "158000"
+          ],
+          [
+            "10,5",
+            "103000",
+            "170000"
+          ],
+          [
+            "11,0",
+            "112000",
+            "183000"
+          ],
+          [
+            "11,5",
+            "120000",
+            "191000"
+          ],
+          [
+            "12,0",
+            "126000",
+            "200000"
+          ],
+          [
+            "12,5",
+            "–",
+            "204000"
+          ],
+          [
+            "13,0",
+            "–",
+            "209000"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-Modulator DN150 HF och DN200 HF",
+        "kolumner": [
+          "Position",
+          "qmax DN150 HF (l/h)",
+          "qmax DN200 HF (l/h)"
+        ],
+        "rader": [
+          [
+            "2,5",
+            "38800",
+            "–"
+          ],
+          [
+            "3,0",
+            "47400",
+            "–"
+          ],
+          [
+            "3,5",
+            "54500",
+            "73200"
+          ],
+          [
+            "4,0",
+            "62500",
+            "89000"
+          ],
+          [
+            "4,5",
+            "70700",
+            "105000"
+          ],
+          [
+            "5,0",
+            "78700",
+            "120000"
+          ],
+          [
+            "5,5",
+            "86400",
+            "136000"
+          ],
+          [
+            "6,0",
+            "94000",
+            "152000"
+          ],
+          [
+            "6,5",
+            "102000",
+            "168000"
+          ],
+          [
+            "7,0",
+            "109000",
+            "184000"
+          ],
+          [
+            "7,5",
+            "117000",
+            "201000"
+          ],
+          [
+            "8,0",
+            "123000",
+            "217000"
+          ],
+          [
+            "8,5",
+            "131000",
+            "233000"
+          ],
+          [
+            "9,0",
+            "139000",
+            "250000"
+          ],
+          [
+            "9,5",
+            "146000",
+            "265000"
+          ],
+          [
+            "10,0",
+            "154000",
+            "276000"
+          ],
+          [
+            "10,5",
+            "162000",
+            "286000"
+          ],
+          [
+            "11,0",
+            "171000",
+            "295000"
+          ],
+          [
+            "11,5",
+            "179000",
+            "301000"
+          ],
+          [
+            "12,0",
+            "190000",
+            "310000"
+          ],
+          [
+            "12,5",
+            "–",
+            "318000"
+          ],
+          [
+            "13,0",
+            "–",
+            "329000"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-compact-p": {
+    "kalla": "produktblad/imi-ta-compact-p.pdf (IMI, SE ed.10 11.2024), s. 4 (tabell 'qmax-värden') och s. 2",
+    "notering": "Tryckoberoende injusterings- och styrventil. Tabellen visar max flöde qmax (l/h) per position på inställningsratten, fullt öppen ventilkägla; flödet begränsas oberoende av Δp inom arbetsområdet. Min. Δp (position 10): DN10–20 15 kPa, DN25–32 23 kPa; max 400 kPa. Ställ in önskad position på rattan (t.ex. 5,0). Position 3 är min. förinställning om ställdon EMO TM används. LF = små flöden.",
+    "tabeller": [
+      {
+        "rubrik": "TA-COMPACT-P (position 1–10)",
+        "kolumner": [
+          "Position",
+          "qmax DN10 (l/h)",
+          "qmax DN15 LF (l/h)",
+          "qmax DN15 (l/h)",
+          "qmax DN20 (l/h)",
+          "qmax DN25 (l/h)",
+          "qmax DN32 (l/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "21,5",
+            "44,0",
+            "88,0",
+            "210",
+            "370",
+            "800"
+          ],
+          [
+            "2",
+            "39,5",
+            "71,0",
+            "150",
+            "335",
+            "610",
+            "1220"
+          ],
+          [
+            "3",
+            "54,0",
+            "97,0",
+            "200",
+            "460",
+            "830",
+            "1620"
+          ],
+          [
+            "4",
+            "68,5",
+            "123",
+            "248",
+            "575",
+            "1050",
+            "2060"
+          ],
+          [
+            "5",
+            "80,0",
+            "148",
+            "295",
+            "680",
+            "1270",
+            "2450"
+          ],
+          [
+            "6",
+            "91,0",
+            "170",
+            "340",
+            "780",
+            "1490",
+            "2790"
+          ],
+          [
+            "7",
+            "99,0",
+            "190",
+            "380",
+            "890",
+            "1720",
+            "3080"
+          ],
+          [
+            "8",
+            "107",
+            "210",
+            "420",
+            "990",
+            "1870",
+            "3350"
+          ],
+          [
+            "9",
+            "113",
+            "227",
+            "450",
+            "1080",
+            "2050",
+            "3550"
+          ],
+          [
+            "10",
+            "120",
+            "245",
+            "470",
+            "1150",
+            "2150",
+            "3700"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-nano": {
+    "kalla": "produktblad/imi-ta-nano.pdf (IMI, EN ed.4 10.2026), s. 5 (tabell 'qmax values') och s. 2–3",
+    "notering": "Tryckoberoende injusterings- och styrventil (Nano Plus har dessutom mätuttag). Tabellen visar max flöde qmax (l/h) per position 1–10, fullt öppen ventilkägla; flödet begränsas oberoende av Δp inom arbetsområdet. Min. Δp (position 10): DN10/15 LF/15 15 kPa, DN15 HF/20 18 kPa, DN20 HF 30 kPa, DN25 25 kPa; max 600 kPa. LF = lågflöde, HF = högflöde. Bladet finns bara på engelska (inget svenskt blad hittades).",
+    "tabeller": [
+      {
+        "rubrik": "TA-Nano / TA-Nano Plus (position 1–10)",
+        "kolumner": [
+          "Position",
+          "qmax DN10 (l/h)",
+          "qmax DN15 LF (l/h)",
+          "qmax DN15 (l/h)",
+          "qmax DN15 HF (l/h)",
+          "qmax DN20 (l/h)",
+          "qmax DN20 HF (l/h)",
+          "qmax DN25 (l/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "19,5",
+            "30,6",
+            "47,1",
+            "146",
+            "197",
+            "202",
+            "210"
+          ],
+          [
+            "2",
+            "37,4",
+            "60,6",
+            "121",
+            "260",
+            "320",
+            "353",
+            "415"
+          ],
+          [
+            "3",
+            "59,2",
+            "91,7",
+            "190",
+            "369",
+            "428",
+            "494",
+            "592"
+          ],
+          [
+            "4",
+            "78,2",
+            "122",
+            "240",
+            "478",
+            "538",
+            "628",
+            "766"
+          ],
+          [
+            "5",
+            "97,9",
+            "154",
+            "299",
+            "587",
+            "655",
+            "781",
+            "939"
+          ],
+          [
+            "6",
+            "119",
+            "185",
+            "359",
+            "707",
+            "771",
+            "954",
+            "1140"
+          ],
+          [
+            "7",
+            "140",
+            "217",
+            "404",
+            "821",
+            "896",
+            "1110",
+            "1370"
+          ],
+          [
+            "8",
+            "160",
+            "247",
+            "451",
+            "934",
+            "1010",
+            "1320",
+            "1660"
+          ],
+          [
+            "9",
+            "181",
+            "278",
+            "505",
+            "1040",
+            "1120",
+            "1510",
+            "2000"
+          ],
+          [
+            "10",
+            "200",
+            "310",
+            "560",
+            "1130",
+            "1210",
+            "1680",
+            "2400"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-ktm-512": {
+    "kalla": "produktblad/imi-ta-ktm-512.pdf (IMI, SE ed.6 01.2025), s. 2 (flödesområden, ΔHmin) och s. 5 (inställning)",
+    "notering": "Differenstrycksoberoende injusterings- och styrventil för höga differenstryck (fjärrvärme), max ΔH 1600 kPa. Bladet har ingen tabell över antal varv mot flöde: ställskruven (start 0,0 varv, vrids moturs) ställs in på det antal varv som anges i flödesschemat/tabellen som levereras med varje ventil. Tabellen visar bara inställbart flödesområde qmax per DN och utförande (LF/NF/HF), fullt öppen ventilkägla. ΔHmin gäller fullt öppen ventil; vid andra inställningar behövs lägre Δp (kontrollera i HySelect).",
+    "tabeller": [
+      {
+        "rubrik": "KTM 512 flödesområde qmax per DN och utförande",
+        "kolumner": [
+          "DN",
+          "Utförande",
+          "qmax min (l/h)",
+          "qmax max (l/h)"
+        ],
+        "rader": [
+          [
+            "15/20",
+            "LF",
+            "120",
+            "800"
+          ],
+          [
+            "15/20",
+            "NF",
+            "150",
+            "1000"
+          ],
+          [
+            "15/20",
+            "HF",
+            "210",
+            "1400"
+          ],
+          [
+            "25/32",
+            "LF",
+            "480",
+            "3200"
+          ],
+          [
+            "25/32",
+            "NF",
+            "570",
+            "3800"
+          ],
+          [
+            "25/32",
+            "HF",
+            "810",
+            "5400"
+          ],
+          [
+            "40/50",
+            "LF",
+            "1140",
+            "7600"
+          ],
+          [
+            "40/50",
+            "NF",
+            "1400",
+            "9500"
+          ],
+          [
+            "40/50",
+            "HF",
+            "1900",
+            "12600"
+          ],
+          [
+            "65",
+            "LF",
+            "2300",
+            "15400"
+          ],
+          [
+            "65",
+            "NF",
+            "3240",
+            "21600"
+          ],
+          [
+            "65",
+            "HF",
+            "4440",
+            "29600"
+          ],
+          [
+            "80",
+            "LF",
+            "2500",
+            "16700"
+          ],
+          [
+            "80",
+            "NF",
+            "3400",
+            "22700"
+          ],
+          [
+            "80",
+            "HF",
+            "4900",
+            "32500"
+          ],
+          [
+            "100",
+            "LF",
+            "4000",
+            "26600"
+          ],
+          [
+            "100",
+            "NF",
+            "6200",
+            "41200"
+          ],
+          [
+            "100",
+            "HF",
+            "7500",
+            "50600"
+          ],
+          [
+            "125",
+            "LF",
+            "5350",
+            "35600"
+          ],
+          [
+            "125",
+            "NF",
+            "8200",
+            "54900"
+          ],
+          [
+            "125",
+            "HF",
+            "10000",
+            "66800"
+          ]
+        ]
+      },
+      {
+        "rubrik": "KTM 512 min. differenstryck ΔHmin",
+        "kolumner": [
+          "Utförande",
+          "ΔHmin (kPa)"
+        ],
+        "rader": [
+          [
+            "LF",
+            "24"
+          ],
+          [
+            "NF",
+            "40"
+          ],
+          [
+            "HF",
+            "80"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-smart": {
+    "kalla": "produktblad/imi-ta-smart.pdf (IMI, SE ed.8 11.2024), s. 2 (flödesområden)",
+    "notering": "Elektronisk tryckoberoende ventil med ultraljudsflödesmätning. Det finns ingen inställningstabell: flöde (max/min), effekt m.m. ställs in via Bluetooth/HyTune-appen. Tabellen visar inställbart flödesområde (qsetmin = min inställbart flöde, qnom = max inställbart flöde) per DN. Max Δp 400 kPa (stängtryck 600 kPa). Min. reglerbart flöde DN15 0,33 % av qnom, DN20–125 0,5 % av qnom.",
+    "tabeller": [
+      {
+        "rubrik": "Flödesområde per DN",
+        "kolumner": [
+          "DN",
+          "qsetmin (l/h)",
+          "qnom (l/h)"
+        ],
+        "rader": [
+          [
+            "15",
+            "160",
+            "1200"
+          ],
+          [
+            "20",
+            "380",
+            "1900"
+          ],
+          [
+            "25",
+            "540",
+            "2700"
+          ],
+          [
+            "32",
+            "920",
+            "4600"
+          ],
+          [
+            "40",
+            "1560",
+            "7800"
+          ],
+          [
+            "50",
+            "2680",
+            "13400"
+          ],
+          [
+            "65",
+            "5800",
+            "29000"
+          ],
+          [
+            "80",
+            "8640",
+            "43200"
+          ],
+          [
+            "100",
+            "14200",
+            "71000"
+          ],
+          [
+            "125",
+            "22400",
+            "112000"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-smart-dp": {
+    "kalla": "produktblad/imi-ta-smart-dp.pdf (IMI, SE ed.5 11.2024), s. 2 (Dp-sensor, flödesområden)",
+    "notering": "Elektronisk differenstrycksregulator (Δp över lasten ΔpL) med extern Dp-sensor. Det finns ingen inställningstabell: ΔpL och övriga parametrar ställs in via Bluetooth/HyTune-appen inom sensorns område. Tabellerna visar sensorns inställningsområde och inställbart flödesområde per DN (qsetmin–qnom). Max Δp över ventilen 400 kPa (stängtryck 600 kPa).",
+    "tabeller": [
+      {
+        "rubrik": "Dp-sensor (inställningsområde ΔpL)",
+        "kolumner": [
+          "Sensor",
+          "Inställningsområde ΔpL (kPa)",
+          "Max Δp, Δpburst (kPa)",
+          "Noggrannhet (kPa)"
+        ],
+        "rader": [
+          [
+            "10–100 kPa",
+            "10–100",
+            "500",
+            "<2,5"
+          ],
+          [
+            "40–400 kPa",
+            "40–400",
+            "1200",
+            "<10"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Flödesområde per DN",
+        "kolumner": [
+          "DN",
+          "qsetmin (l/h)",
+          "qnom (l/h)"
+        ],
+        "rader": [
+          [
+            "15",
+            "160",
+            "1200"
+          ],
+          [
+            "20",
+            "380",
+            "1900"
+          ],
+          [
+            "25",
+            "540",
+            "2700"
+          ],
+          [
+            "32",
+            "920",
+            "4600"
+          ],
+          [
+            "40",
+            "1560",
+            "7800"
+          ],
+          [
+            "50",
+            "2680",
+            "13400"
+          ],
+          [
+            "65",
+            "5800",
+            "29000"
+          ],
+          [
+            "80",
+            "8640",
+            "43200"
+          ],
+          [
+            "100",
+            "14200",
+            "71000"
+          ],
+          [
+            "125",
+            "22400",
+            "112000"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-smart-fail-safe": {
+    "kalla": "produktblad/imi-ta-smart-fail-safe.pdf (IMI, SE ed.3 11.2024), s. 2 (flödesområden)",
+    "notering": "Som TA-Smart men med elektrisk felsäker funktion vid strömavbrott (konfigurerbar öppningsgrad/flöde/effekt). Det finns ingen inställningstabell: flöde m.m. ställs in via Bluetooth/HyTune-appen. Tabellen visar inställbart flödesområde (qsetmin–qnom) per DN. Max Δp 400 kPa (stängtryck 600 kPa).",
+    "tabeller": [
+      {
+        "rubrik": "Flödesområde per DN",
+        "kolumner": [
+          "DN",
+          "qsetmin (l/h)",
+          "qnom (l/h)"
+        ],
+        "rader": [
+          [
+            "15",
+            "160",
+            "1200"
+          ],
+          [
+            "20",
+            "380",
+            "1900"
+          ],
+          [
+            "25",
+            "540",
+            "2700"
+          ],
+          [
+            "32",
+            "920",
+            "4600"
+          ],
+          [
+            "40",
+            "1560",
+            "7800"
+          ],
+          [
+            "50",
+            "2680",
+            "13400"
+          ],
+          [
+            "65",
+            "5800",
+            "29000"
+          ],
+          [
+            "80",
+            "8640",
+            "43200"
+          ],
+          [
+            "100",
+            "14200",
+            "71000"
+          ],
+          [
+            "125",
+            "22400",
+            "112000"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-stap": {
+    "kalla": "produktblad/imi-ta-stap.pdf (IMI, SE ed.8 03.2024), s. 2 (inställningsområde), s. 5 (arbetsområde) och s. 9 (artiklar)",
+    "notering": "Differenstrycksregulator (ej kv-ventil): önskat Δp över lasten (ΔpL) ställs in direkt i kPa med insexnyckel 3 mm på överstycket (märkt med ΔpL-området). Bladet har ingen tabell varv mot Δp. Inställningsområdet beror på utförande (överstycke): 5–25, 10–40, 10–60 eller 20–80 kPa. Leveransinställning = lägsta värdet i området. Max ΔpV 250 kPa. Min. tryckfall ΔpVmin över ventilen vid olika flöden finns bara som diagram (s. 4). Kv-värden: Kvmin/Kvnom/Kvm = m³/h vid 1 bar vid minsta, mellersta resp. största öppning inom p-bandet; qmax i m³/h.",
+    "tabeller": [
+      {
+        "rubrik": "STAP DN15–50 inställningsområde ΔpL (kPa)",
+        "kolumner": [
+          "DN",
+          "Inställningsområde ΔpL (kPa)",
+          "Leveransinställning (kPa)"
+        ],
+        "rader": [
+          [
+            "15 LF, 15, 20",
+            "5–25",
+            "5"
+          ],
+          [
+            "32, 40",
+            "10–40",
+            "10"
+          ],
+          [
+            "15 LF, 15, 20, 25",
+            "10–60",
+            "10"
+          ],
+          [
+            "32, 40, 50",
+            "20–80",
+            "20"
+          ]
+        ]
+      },
+      {
+        "rubrik": "STAP DN15–50 arbetsområde",
+        "kolumner": [
+          "DN",
+          "Kvmin (m³/h)",
+          "Kvnom (m³/h)",
+          "Kvm (m³/h)",
+          "qmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "15 LF",
+            "0,05",
+            "0,17",
+            "0,7",
+            "0,5"
+          ],
+          [
+            "15",
+            "0,07",
+            "1,0",
+            "1,4",
+            "1,0"
+          ],
+          [
+            "20",
+            "0,16",
+            "2,2",
+            "3,1",
+            "2,2"
+          ],
+          [
+            "25",
+            "0,28",
+            "3,8",
+            "5,5",
+            "3,9"
+          ],
+          [
+            "32",
+            "0,42",
+            "6,0",
+            "8,5",
+            "6,0"
+          ],
+          [
+            "40",
+            "0,64",
+            "9,0",
+            "12,8",
+            "9,1"
+          ],
+          [
+            "50",
+            "1,2",
+            "17,0",
+            "24,4",
+            "17,3"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-stap-dn65-100": {
+    "kalla": "produktblad/imi-ta-stap-dn65-100.pdf (IMI, SE ed.4 02.2022), s. 2 (inställningsområde), s. 5 (arbetsområde)",
+    "notering": "Flänsad differenstrycksregulator (ej kv-ventil): önskat Δp över lasten (ΔpL) ställs in direkt i kPa med insexnyckel 5 mm på överstycket. Bladet har ingen tabell varv mot Δp. Överstycke och ratt märks med etikett med ΔpL-området (20–80 resp. 40–160 kPa). Leveransinställning = lägsta värdet. Max ΔpV 350 kPa. Min. tryckfall ΔpVmin vid olika flöden finns bara som diagram (s. 4). Kvmin/Kvnom/Kvm = m³/h vid 1 bar vid minsta, mellersta resp. största öppning inom p-bandet.",
+    "tabeller": [
+      {
+        "rubrik": "STAP DN65–100 inställningsområde ΔpL (kPa)",
+        "kolumner": [
+          "Utförande",
+          "Inställningsområde ΔpL (kPa)",
+          "Leveransinställning (kPa)"
+        ],
+        "rader": [
+          [
+            "20–80 kPa",
+            "20–80",
+            "20"
+          ],
+          [
+            "40–160 kPa",
+            "40–160",
+            "40"
+          ]
+        ]
+      },
+      {
+        "rubrik": "STAP DN65–100 arbetsområde",
+        "kolumner": [
+          "DN",
+          "Kvmin (m³/h)",
+          "Kvnom (m³/h)",
+          "Kvm (m³/h)",
+          "qmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "65",
+            "1,4",
+            "25",
+            "36",
+            "25,5"
+          ],
+          [
+            "80",
+            "2,2",
+            "38",
+            "55",
+            "38,9"
+          ],
+          [
+            "100",
+            "4,4",
+            "77",
+            "110",
+            "77,8"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "imi-ta-pilot-r": {
+    "kalla": "produktblad/imi-ta-pilot-r.pdf (IMI, SE ed.8 10.2023), s. 7 (inställningstabell, kPa/varv), s. 3 (Kvm/qmax-tabell) och s. 8 (artiklar)",
+    "notering": "Pilotstyrd differenstrycksregulator för retur. Önskat ΔpL ställs in med insexnyckel 5 mm på pilotdelen (vrid medsols för att öka); leveransinställning = MIN (10, 30 resp. 80 kPa). Pilotområdet (10–50, 30–150, 80–400 kPa) anges på etikett och med färgkod på pilotens topp. Max ΔpV 1200 kPa. Min. tryckfall ΔpVmin över ventilen finns bara som diagram (s. 4). Kvm = m³/h vid 1 bar och största öppning; samma för alla tre pilotområden.",
+    "tabeller": [
+      {
+        "rubrik": "TA-PILOT-R inställningstabell (kPa)",
+        "kolumner": [
+          "Inställning (varv)",
+          "10–50 kPa",
+          "30–150 kPa",
+          "80–400 kPa"
+        ],
+        "rader": [
+          [
+            "0 (MIN)",
+            "10",
+            "30",
+            "80"
+          ],
+          [
+            "2,5",
+            "20",
+            "60",
+            "160"
+          ],
+          [
+            "5",
+            "30",
+            "90",
+            "240"
+          ],
+          [
+            "7,5",
+            "40",
+            "120",
+            "320"
+          ],
+          [
+            "10 (MAX)",
+            "50",
+            "150",
+            "400"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-PILOT-R kPa per varv",
+        "kolumner": [
+          "Pilotområde",
+          "kPa/varv",
+          "Färg på pilotens topp"
+        ],
+        "rader": [
+          [
+            "10–50 kPa",
+            "4",
+            "blå"
+          ],
+          [
+            "30–150 kPa",
+            "12",
+            "orange"
+          ],
+          [
+            "80–400 kPa",
+            "32",
+            "grå"
+          ]
+        ]
+      },
+      {
+        "rubrik": "TA-PILOT-R Kvm och qmax per DN (alla pilotområden)",
+        "kolumner": [
+          "DN",
+          "Kvm (m³/h)",
+          "qmax (m³/h)"
+        ],
+        "rader": [
+          [
+            "65",
+            "75",
+            "53"
+          ],
+          [
+            "80",
+            "110",
+            "78"
+          ],
+          [
+            "100",
+            "180",
+            "127"
+          ],
+          [
+            "125",
+            "270",
+            "191"
+          ],
+          [
+            "150",
+            "400",
+            "283"
+          ],
+          [
+            "200",
+            "600",
+            "424"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-ab-qm-4": {
+    "kalla": "produktblad/danfoss-ab-qm.pdf (Danfoss, EN 2026.01, AI309581732428en), s. 4 (Technical data), s. 10 (Presetting)",
+    "notering": "OBS: AB-QM är tryckoberoende (PIBCV) och har INGEN kv-tabell. Inställningen anges i % av Qnom (maxflödet vid 100 %): flöde = inställning (%) × Qnom. Ventilen begränsar flödet oberoende av differenstrycket så länge Δp över ventilen ligger mellan Δpmin och Δpmax (Δpmin enligt tabellen, Δpmax 600 kPa; vid Δpmin når ventilen minst 90 % av nominellt flöde, s. 4 not 3). Inställningsområde 10–100 %, fabriksinställning 100 % (s. 4 not 1; s. 10). Inställning DN15–32 (s. 10): skala 0–10 på pekaren, 0 = 0 %, 10 = 100 % (fabriksinställning 10 = 100 %). Ta bort den blå skyddshatten (eller monterat ställdon), vrid pekaren (medurs minskar flödet, moturs ökar det). Ventilen kan reglera under 1 % av inställt flöde (s. 4 not 2); modulering under 3 % av Qnom rekommenderas inte (s. 10). Mätpluggar finns för flödesverifiering (s. 11, kvCv-värden i separat 'AB-QM flow checker'). Tabellen har tagits från det engelska bladet (2026.01). Det svenska bladet (2025-04, AI309581732428sv) skiljer sig för DN15: Qnom 650 l/h (sv) mot 700 l/h (en); övriga värden för 4.0 är lika. Det engelska är nyare och används därför.",
+    "tabeller": [
+      {
+        "rubrik": "AB-QM 4.0 (gängad) DN15–32: Qnom, Δp och inställningsområde",
+        "kolumner": [
+          "DN / variant",
+          "Qnom 100 % (l/h)",
+          "Δpmin (kPa)",
+          "Δpmax (kPa)",
+          "Inställningsområde (%)"
+        ],
+        "rader": [
+          [
+            "15 LF",
+            "200",
+            "16",
+            "600",
+            "10–100"
+          ],
+          [
+            "15",
+            "700",
+            "16",
+            "600",
+            "10–100"
+          ],
+          [
+            "15 HF",
+            "1200",
+            "25",
+            "600",
+            "10–100"
+          ],
+          [
+            "20",
+            "1100",
+            "16",
+            "600",
+            "10–100"
+          ],
+          [
+            "20 HF",
+            "1900",
+            "25",
+            "600",
+            "10–100"
+          ],
+          [
+            "25",
+            "2200",
+            "20",
+            "600",
+            "10–100"
+          ],
+          [
+            "25 HF",
+            "3800",
+            "30",
+            "600",
+            "10–100"
+          ],
+          [
+            "32",
+            "3600",
+            "20",
+            "600",
+            "10–100"
+          ],
+          [
+            "32 HF",
+            "5000",
+            "30",
+            "600",
+            "10–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Inställning pekare DN15–32 (s. 10)",
+        "kolumner": [
+          "Pekare (skala)",
+          "Inställning (% av Qnom)"
+        ],
+        "rader": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "10",
+            "100"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-ab-qm": {
+    "kalla": "produktblad/danfoss-ab-qm.pdf (Danfoss, EN 2026.01, AI309581732428en), s. 4–5 (Technical data), s. 10 (Presetting)",
+    "notering": "OBS: AB-QM är tryckoberoende (PIBCV) och har INGEN kv-tabell. Inställningen anges i % av Qnom: flöde = inställning (%) × Qnom (Qnom = flödet vid 100 %). Ventilen håller flödet oberoende av differenstrycket när Δp över ventilen ligger mellan Δpmin och Δpmax (Δpmin per DN enligt tabellerna; Δpmax 600 kPa för DN40–100, 800 kPa för DN125–250). Inställningsområde 40–100 %, fabriksinställning 100 % (s. 4–5 not 1). Inställning (s. 10): DN40–100: 1 varv = 10 % (vrid inställningsratten/spindeln med verktyg, max 25 Nm, skala 40–100 %). DN125–250: skala 0–100 % på sidan av ventilen och varv enligt tabellen nedan. Ventilen kan reglera under 1 % av inställt flöde; modulering under 3 % av Qnom rekommenderas inte (s. 10). Test-pluggar för flödesverifiering (s. 11); kvCv-värden finns i separat 'AB-QM flow checker DN 40–250'. Tabellerna är från det engelska bladet (2026.01). Det svenska bladet (2025-04) har för DN125–250 andra Δpmin-värden (anger t.ex. '40 (60)' och '45 (65)' för DN200–250); det engelska är nyare och används. DN40–50 gängad har blå skyddshatt längst ned (foto).",
+    "tabeller": [
+      {
+        "rubrik": "AB-QM gängad DN40–50",
+        "kolumner": [
+          "DN",
+          "Qnom 100 % (l/h)",
+          "Δpmin (kPa)",
+          "Δpmax (kPa)",
+          "Inställningsområde (%)"
+        ],
+        "rader": [
+          [
+            "40",
+            "7500",
+            "30",
+            "600",
+            "40–100"
+          ],
+          [
+            "50",
+            "12500",
+            "30",
+            "600",
+            "40–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-QM flänsad DN50–100",
+        "kolumner": [
+          "DN / variant",
+          "Qnom 100 % (l/h)",
+          "Δpmin (kPa)",
+          "Δpmax (kPa)",
+          "Inställningsområde (%)"
+        ],
+        "rader": [
+          [
+            "50",
+            "12500",
+            "30",
+            "600",
+            "40–100"
+          ],
+          [
+            "65",
+            "20000",
+            "30",
+            "600",
+            "40–100"
+          ],
+          [
+            "65 HF",
+            "25000",
+            "60",
+            "600",
+            "40–100"
+          ],
+          [
+            "80",
+            "28000",
+            "30",
+            "600",
+            "40–100"
+          ],
+          [
+            "80 HF",
+            "40000",
+            "60",
+            "600",
+            "40–100"
+          ],
+          [
+            "100",
+            "38000",
+            "30",
+            "600",
+            "40–100"
+          ],
+          [
+            "100 HF",
+            "59000",
+            "60",
+            "600",
+            "40–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-QM flänsad DN125–250",
+        "kolumner": [
+          "DN / variant",
+          "Qnom 100 % (l/h)",
+          "Δpmin (kPa)",
+          "Δpmax (kPa)",
+          "Inställningsområde (%)"
+        ],
+        "rader": [
+          [
+            "125",
+            "115000",
+            "40",
+            "800",
+            "40–100"
+          ],
+          [
+            "125 HF",
+            "140000",
+            "60",
+            "800",
+            "40–100"
+          ],
+          [
+            "150",
+            "155000",
+            "40",
+            "800",
+            "40–100"
+          ],
+          [
+            "150 HF",
+            "200000",
+            "60",
+            "800",
+            "40–100"
+          ],
+          [
+            "200",
+            "320000",
+            "40",
+            "800",
+            "40–100"
+          ],
+          [
+            "200 HF",
+            "410000",
+            "60",
+            "800",
+            "40–100"
+          ],
+          [
+            "250",
+            "380000",
+            "40",
+            "800",
+            "40–100"
+          ],
+          [
+            "250 HF",
+            "500000",
+            "60",
+            "800",
+            "40–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Varv på inställningen DN125–250 (s. 10)",
+        "kolumner": [
+          "DN",
+          "Varv",
+          "Ändring av inställning (%)"
+        ],
+        "rader": [
+          [
+            "125–150",
+            "1,5",
+            "8"
+          ],
+          [
+            "125–150",
+            "3",
+            "16"
+          ],
+          [
+            "200–250",
+            "3",
+            "12,5"
+          ],
+          [
+            "200–250",
+            "6",
+            "25"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-ab-pm": {
+    "kalla": "produktblad/danfoss-ab-pm.pdf (Danfoss, EN 2026.05, AI557828912007en), s. 8–9 (Settings, Technical data) och s. 11–15 (tabeller per DN); 5 tabeller + tekniska data",
+    "notering": "AB-PM är en kombinerad Δp-regulator med flödesbegränsare (kan fungera som PIBCV); ingen kv-tabell. Två inställningar: (1) flödesbegränsning 40–100 % (fabrik 100 %, 1 varv = 10 %, skala på ventilen, s. 8) och (2) Δp-inställning i varv på inställningsspindeln: 0–20 varv (DN40–50) respektive 0–40 varv (DN65–100), fabriksinställning = 0 varv = min. Δp (s. 8, 9, 16). Vrid spindeln helt medurs (max) och sedan tillbaka n varv om inställningen är okänd; vrid inte mer än 20 resp. 40 varv. Tabellerna (s. 11–15) anger flödet Q (l/h) vid olika Δpr (kPa, Δpr = p0 − p1): kolumnerna 40–90 % = flödesbegränsning vid Δp-fabriksinställning (0 varv); kolumnen 100 %/0 varv = fabriksinställning; kolumnerna 5/10/15/20 varv (DN40–50) resp. 10/20/30/40 varv (DN65–100) = flöde vid 100 % och Δp-inställning höjd det antalet varv. Tomma celler (–) saknar värde i bladet. Min. differenstryck Δpa vid fabriksinställning: s. 9 anger 42 kPa (DN40–50) / 60 kPa (DN65–100), tendertexten s. 23 anger 45 kPa för DN40–50 – avvikelse i bladet. Diagrammen (Q mot Δpr med kurvor) på s. 11–15 har inte lästs av.",
+    "tabeller": [
+      {
+        "rubrik": "Tekniska data DN40–100",
+        "kolumner": [
+          "DN",
+          "Qnom fabriksinst. vid Δpr 25 kPa (l/h)",
+          "Min. Δp (Δpa) fabriksinst. (kPa)",
+          "Δp-inställning (varv)",
+          "Flödesinställning (%)"
+        ],
+        "rader": [
+          [
+            "40",
+            "5000",
+            "42",
+            "0–20",
+            "40–100"
+          ],
+          [
+            "50",
+            "6500",
+            "42",
+            "0–20",
+            "40–100"
+          ],
+          [
+            "65",
+            "16800",
+            "60",
+            "0–40",
+            "40–100"
+          ],
+          [
+            "80",
+            "19600",
+            "60",
+            "0–40",
+            "40–100"
+          ],
+          [
+            "100",
+            "21000",
+            "60",
+            "0–40",
+            "40–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-PM DN40: flöde Q (l/h) vid givet Δpr (s. 11)",
+        "kolumner": [
+          "Δpr (kPa)",
+          "40 % (l/h)",
+          "50 %",
+          "60 %",
+          "70 %",
+          "80 %",
+          "90 %",
+          "100 % / 0 varv (fabriksinst.)",
+          "5 varv",
+          "10 varv",
+          "15 varv",
+          "20 varv"
+        ],
+        "rader": [
+          [
+            "10",
+            "4600",
+            "5520",
+            "6348",
+            "7084",
+            "7728",
+            "8280",
+            "9200",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "15",
+            "4000",
+            "4800",
+            "5520",
+            "6160",
+            "6720",
+            "7200",
+            "8000",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "20",
+            "3300",
+            "3960",
+            "4554",
+            "5082",
+            "5544",
+            "5940",
+            "6600",
+            "9200",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "25",
+            "2500",
+            "3000",
+            "3450",
+            "3850",
+            "4200",
+            "4500",
+            "5000",
+            "8000",
+            "10200",
+            "–",
+            "–"
+          ],
+          [
+            "30",
+            "–",
+            "–",
+            "2070",
+            "2310",
+            "2520",
+            "2700",
+            "3000",
+            "6600",
+            "9200",
+            "11100",
+            "–"
+          ],
+          [
+            "35",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "5000",
+            "8000",
+            "10200",
+            "11900"
+          ],
+          [
+            "40",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "3000",
+            "6600",
+            "9200",
+            "11100"
+          ],
+          [
+            "45",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "5000",
+            "8000",
+            "10200"
+          ],
+          [
+            "50",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "3150",
+            "6600",
+            "9200"
+          ],
+          [
+            "55",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "5000",
+            "8000"
+          ],
+          [
+            "60",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "3150",
+            "6600"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-PM DN50: flöde Q (l/h) vid givet Δpr (s. 12)",
+        "kolumner": [
+          "Δpr (kPa)",
+          "40 % (l/h)",
+          "50 %",
+          "60 %",
+          "70 %",
+          "80 %",
+          "90 %",
+          "100 % / 0 varv (fabriksinst.)",
+          "5 varv",
+          "10 varv",
+          "15 varv",
+          "20 varv"
+        ],
+        "rader": [
+          [
+            "10",
+            "5520",
+            "6750",
+            "7920",
+            "9030",
+            "10080",
+            "11070",
+            "12000",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "15",
+            "4784",
+            "5850",
+            "6864",
+            "7826",
+            "8736",
+            "9594",
+            "10400",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "20",
+            "3910",
+            "4781",
+            "5610",
+            "6396",
+            "7140",
+            "7841",
+            "8500",
+            "12000",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "25",
+            "–",
+            "3656",
+            "4290",
+            "4891",
+            "5460",
+            "5996",
+            "6500",
+            "10400",
+            "13095",
+            "–",
+            "–"
+          ],
+          [
+            "30",
+            "–",
+            "–",
+            "–",
+            "3085",
+            "3444",
+            "3782",
+            "4100",
+            "8500",
+            "11640",
+            "14155",
+            "–"
+          ],
+          [
+            "35",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "6500",
+            "10088",
+            "12825",
+            "15390"
+          ],
+          [
+            "40",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "4100",
+            "8245",
+            "11400",
+            "14155"
+          ],
+          [
+            "45",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "6305",
+            "9880",
+            "12825"
+          ],
+          [
+            "50",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "3977",
+            "8075",
+            "11400"
+          ],
+          [
+            "55",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "6175",
+            "9880"
+          ],
+          [
+            "60",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "3895",
+            "8075"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-PM DN65: flöde Q (l/h) vid givet Δpr (s. 13)",
+        "kolumner": [
+          "Δpr (kPa)",
+          "40 % (l/h)",
+          "50 %",
+          "60 %",
+          "70 %",
+          "80 %",
+          "90 %",
+          "100 % / 0 varv (fabriksinst.)",
+          "10 varv",
+          "20 varv",
+          "30 varv",
+          "40 varv"
+        ],
+        "rader": [
+          [
+            "10",
+            "8432",
+            "11160",
+            "14136",
+            "17360",
+            "19840",
+            "22320",
+            "24800",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "15",
+            "7616",
+            "10080",
+            "12768",
+            "15680",
+            "17920",
+            "20160",
+            "22400",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "20",
+            "6732",
+            "8910",
+            "11286",
+            "13860",
+            "15840",
+            "17820",
+            "19800",
+            "24800",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "25",
+            "–",
+            "7560",
+            "9576",
+            "11760",
+            "13440",
+            "15120",
+            "16800",
+            "22400",
+            "25840",
+            "–",
+            "–"
+          ],
+          [
+            "30",
+            "–",
+            "6075",
+            "7695",
+            "9450",
+            "10800",
+            "12150",
+            "13500",
+            "19800",
+            "23560",
+            "27740",
+            "–"
+          ],
+          [
+            "35",
+            "–",
+            "–",
+            "–",
+            "6650",
+            "7600",
+            "8550",
+            "9500",
+            "16800",
+            "21280",
+            "25840",
+            "29450"
+          ],
+          [
+            "40",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "13500",
+            "18810",
+            "23560",
+            "27740"
+          ],
+          [
+            "45",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "9500",
+            "15960",
+            "21280",
+            "25840"
+          ],
+          [
+            "50",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "12825",
+            "18810",
+            "23560"
+          ],
+          [
+            "55",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "9025",
+            "15960",
+            "21280"
+          ],
+          [
+            "60",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "12825",
+            "18810"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-PM DN80: flöde Q (l/h) vid givet Δpr (s. 14)",
+        "kolumner": [
+          "Δpr (kPa)",
+          "40 % (l/h)",
+          "50 %",
+          "60 %",
+          "70 %",
+          "80 %",
+          "90 %",
+          "100 % / 0 varv (fabriksinst.)",
+          "10 varv",
+          "20 varv",
+          "30 varv",
+          "40 varv"
+        ],
+        "rader": [
+          [
+            "10",
+            "15120",
+            "18113",
+            "20790",
+            "23373",
+            "25956",
+            "28350",
+            "31500",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "15",
+            "13536",
+            "16215",
+            "18612",
+            "20924",
+            "23237",
+            "25380",
+            "28200",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "20",
+            "11616",
+            "13915",
+            "15972",
+            "17956",
+            "19941",
+            "21780",
+            "24200",
+            "31500",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "25",
+            "9408",
+            "11270",
+            "12936",
+            "14543",
+            "16150",
+            "17640",
+            "19600",
+            "28200",
+            "35000",
+            "–",
+            "–"
+          ],
+          [
+            "30",
+            "–",
+            "–",
+            "9504",
+            "10685",
+            "11866",
+            "12960",
+            "14400",
+            "24200",
+            "31500",
+            "37600",
+            "–"
+          ],
+          [
+            "35",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "19600",
+            "28200",
+            "35000",
+            "40000"
+          ],
+          [
+            "40",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14400",
+            "24200",
+            "31500",
+            "37600"
+          ],
+          [
+            "45",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "19600",
+            "28200",
+            "35000"
+          ],
+          [
+            "50",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14400",
+            "24200",
+            "31500"
+          ],
+          [
+            "55",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "19600",
+            "28200"
+          ],
+          [
+            "60",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14400",
+            "24200"
+          ]
+        ]
+      },
+      {
+        "rubrik": "AB-PM DN100: flöde Q (l/h) vid givet Δpr (s. 15)",
+        "kolumner": [
+          "Δpr (kPa)",
+          "40 % (l/h)",
+          "50 %",
+          "60 %",
+          "70 %",
+          "80 %",
+          "90 %",
+          "100 % / 0 varv (fabriksinst.)",
+          "10 varv",
+          "20 varv",
+          "30 varv",
+          "40 varv"
+        ],
+        "rader": [
+          [
+            "10",
+            "16470",
+            "20130",
+            "23607",
+            "26901",
+            "30012",
+            "32940",
+            "36600",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "15",
+            "14490",
+            "17710",
+            "20769",
+            "23667",
+            "26404",
+            "28980",
+            "32200",
+            "–",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "20",
+            "12150",
+            "14850",
+            "17415",
+            "19845",
+            "22140",
+            "24300",
+            "27000",
+            "36600",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "25",
+            "–",
+            "–",
+            "13545",
+            "15435",
+            "17220",
+            "18900",
+            "21000",
+            "32200",
+            "40600",
+            "–",
+            "–"
+          ],
+          [
+            "30",
+            "–",
+            "–",
+            "–",
+            "–",
+            "11480",
+            "12600",
+            "14000",
+            "27000",
+            "36600",
+            "44400",
+            "–"
+          ],
+          [
+            "35",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "21000",
+            "32200",
+            "40600",
+            "48000"
+          ],
+          [
+            "40",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14000",
+            "27000",
+            "36600",
+            "44400"
+          ],
+          [
+            "45",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "21000",
+            "32200",
+            "40600"
+          ],
+          [
+            "50",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14000",
+            "27000",
+            "36600"
+          ],
+          [
+            "55",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "21000",
+            "32200"
+          ],
+          [
+            "60",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "–",
+            "14000",
+            "27000"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-asv-pv": {
+    "kalla": "produktblad/danfoss-asv-pv.pdf (Danfoss, EN 2026.07, ASV-PV 4 gen, AI555352865887en), s. 5 (Ordering), s. 13 (Settings, Technical data), s. 29 (tendertext min. Δp 10 kPa)",
+    "notering": "ASV-PV 4:e generationen är en differenstrycksregulator för returledning (ingen kv per läge): du ställer in önskat Δp direkt i kPa på skalan på ventilen – skalan är linjär och kan ställas utan verktyg (lås upp inställningen, vrid skalan till önskat värde, lås igen, s. 13). Bladet har ingen tabell varv → kPa. Två fjäderområden: 5–25 kPa (fabriksinställning 10 kPa) och 20–60 kPa (fabriksinställning 30 kPa); DN50 kan även få uppgraderingssats 20–80 kPa (tillbehör s. 8). Inställningen = Δp över stigaren; med partnerventil inne i regleringsslingan (ASV-BD/ASV-M, rött mätuttag öppet) gäller ASV-PV-inställning = Δpstigare + Δppartner (s. 3). Min. differenstryck över ASV-PV 10 kPa oberoende av Δp-inställningen (s. 29, tendertext); Δp över ventilen 10–250 kPa, PN16 (s. 13). Kvs i tabellen är för ASV-PV; partnerventilernas kvs (ASV-BD/ASV-M/ASV-D) står på s. 6–7. Maxflöde vid Δpv 10 kPa i diagram s. 14 (läses ej av). Bladet nämner även ASV-PV PURE (blyfri) DN15–25, Δp-område 5–25 kPa (s. 5).",
+    "tabeller": [
+      {
+        "rubrik": "Δp-inställningsområden och fabriksinställning (s. 13)",
+        "kolumner": [
+          "Δp-inställningsområde (kPa)",
+          "Fabriksinställning (kPa)"
+        ],
+        "rader": [
+          [
+            "5–25",
+            "10"
+          ],
+          [
+            "20–60",
+            "30"
+          ]
+        ]
+      },
+      {
+        "rubrik": "kvs per DN (s. 5)",
+        "kolumner": [
+          "DN",
+          "kvs (m³/h)",
+          "Invändig gänga (ISO 7/1)",
+          "Utvändig gänga (ISO 228/1)"
+        ],
+        "rader": [
+          [
+            "15",
+            "1,6",
+            "Rp ½",
+            "G ¾ A"
+          ],
+          [
+            "20",
+            "2,5",
+            "Rp ¾",
+            "G 1 A"
+          ],
+          [
+            "25",
+            "4,0",
+            "Rp 1",
+            "G 1¼ A"
+          ],
+          [
+            "32",
+            "6,3",
+            "Rp 1¼",
+            "G 1½ A"
+          ],
+          [
+            "40",
+            "10,0",
+            "Rp 1½",
+            "G 1¾ A"
+          ],
+          [
+            "50",
+            "16,0",
+            "Rp 2",
+            "G 2¼ A"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-asv-pv-dn50-100": {
+    "kalla": "produktblad/danfoss-asv-pv-dn50-100.pdf (Danfoss, 'Automatic balancing valves ASV', 553559171883en-010103, utgåva 2026.03), s. 5 (Ordering), s. 6 (Technical data), s. 12 (DN50 varv→kPa), s. 13 (Factory presetting, DN50, nyckel 5 mm), s. 14 (DN65–100 varv→kPa, fabriksinställning, nyckel 13 mm)",
+    "notering": "ASV-PV DN50–100 (3:e generationen) är en differenstrycksregulator för returledning; ingen kv per läge. Δp ställs in med inställningsspindeln: vrid helt medurs (max) och sedan n varv tillbaka tills önskat Δp enligt tabellen nås (medurs ökar, moturs minskar, s. 13). Ventilen säljs i fyra Δp-områden (DN50) respektive tre (DN65–100) med fabriksinställning enligt tabell. Nyckel DN50: 5 mm, DN65–100: 13 mm (s. 13 och s. 14). Kvs för ASV-PV i tabellen; partnerventil rekommenderas MSV-F2 (kvs 3,1–200, s. 5). Δp över ventilen 10–250 kPa, PN16, –10 … 120 °C (s. 6). Tabellvärdena följer bladet (DN50: 5–25: 25 − n kPa, 20–40: 40 − n, 35–75: 75 − 2n, 60–100: 100 − 2n; DN65–100: 20–40: 40 − n, 35–75: 75 − n, 60–100: 100 − n; verifierade mot sidbilderna). Det här bladet är utgåva 2026.03. Tomma celler (–) = värde saknas i bladet. Monteringsanvisning DN65–100 (svenska s. 4) finns som eget dokument på kortet; dess tabell varv→kPa är identisk.",
+    "tabeller": [
+      {
+        "rubrik": "Kvs och Δp-områden (s. 5)",
+        "kolumner": [
+          "DN",
+          "kvs (m³/h)",
+          "Anslutning",
+          "Δp-inställningsområden (kPa)"
+        ],
+        "rader": [
+          [
+            "50",
+            "20",
+            "Utvändig gänga G 2½ (ISO 228/1)",
+            "5–25, 20–40, 35–75, 60–100"
+          ],
+          [
+            "65",
+            "48",
+            "Fläns (EN 1092-2)",
+            "20–40, 35–75, 60–100"
+          ],
+          [
+            "80",
+            "63",
+            "Fläns (EN 1092-2)",
+            "20–40, 35–75, 60–100"
+          ],
+          [
+            "100",
+            "76,0",
+            "Fläns (EN 1092-2)",
+            "20–40, 35–75, 60–100"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Fabriksinställning per Δp-område (s. 13–14)",
+        "kolumner": [
+          "Δp-inställningsområde (kPa)",
+          "Fabriksinställning (kPa)"
+        ],
+        "rader": [
+          [
+            "5–25",
+            "10"
+          ],
+          [
+            "20–40",
+            "30"
+          ],
+          [
+            "35–75",
+            "60"
+          ],
+          [
+            "60–100",
+            "80"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN50: varv → Δp (kPa) (s. 12)",
+        "kolumner": [
+          "Varv n",
+          "5–25 kPa",
+          "20–40 kPa",
+          "35–75 kPa",
+          "60–100 kPa"
+        ],
+        "rader": [
+          [
+            "0",
+            "25",
+            "40",
+            "75",
+            "100"
+          ],
+          [
+            "1",
+            "24",
+            "39",
+            "73",
+            "98"
+          ],
+          [
+            "2",
+            "23",
+            "38",
+            "71",
+            "96"
+          ],
+          [
+            "3",
+            "22",
+            "37",
+            "69",
+            "94"
+          ],
+          [
+            "4",
+            "21",
+            "36",
+            "67",
+            "92"
+          ],
+          [
+            "5",
+            "20",
+            "35",
+            "65",
+            "90"
+          ],
+          [
+            "6",
+            "19",
+            "34",
+            "63",
+            "88"
+          ],
+          [
+            "7",
+            "18",
+            "33",
+            "61",
+            "86"
+          ],
+          [
+            "8",
+            "17",
+            "32",
+            "59",
+            "84"
+          ],
+          [
+            "9",
+            "16",
+            "31",
+            "57",
+            "82"
+          ],
+          [
+            "10",
+            "15",
+            "30",
+            "55",
+            "80"
+          ],
+          [
+            "11",
+            "14",
+            "29",
+            "53",
+            "78"
+          ],
+          [
+            "12",
+            "13",
+            "28",
+            "51",
+            "76"
+          ],
+          [
+            "13",
+            "12",
+            "27",
+            "49",
+            "74"
+          ],
+          [
+            "14",
+            "11",
+            "26",
+            "47",
+            "72"
+          ],
+          [
+            "15",
+            "10",
+            "25",
+            "45",
+            "70"
+          ],
+          [
+            "16",
+            "9",
+            "24",
+            "43",
+            "68"
+          ],
+          [
+            "17",
+            "8",
+            "23",
+            "41",
+            "66"
+          ],
+          [
+            "18",
+            "7",
+            "22",
+            "39",
+            "64"
+          ],
+          [
+            "19",
+            "6",
+            "21",
+            "37",
+            "62"
+          ],
+          [
+            "20",
+            "5",
+            "20",
+            "35",
+            "60"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN65–100: varv → Δp (kPa) (s. 14)",
+        "kolumner": [
+          "Varv n",
+          "20–40 kPa",
+          "35–75 kPa",
+          "60–100 kPa"
+        ],
+        "rader": [
+          [
+            "0",
+            "40",
+            "75",
+            "100"
+          ],
+          [
+            "1",
+            "39",
+            "74",
+            "99"
+          ],
+          [
+            "2",
+            "38",
+            "73",
+            "98"
+          ],
+          [
+            "3",
+            "37",
+            "72",
+            "97"
+          ],
+          [
+            "4",
+            "36",
+            "71",
+            "96"
+          ],
+          [
+            "5",
+            "35",
+            "70",
+            "95"
+          ],
+          [
+            "6",
+            "34",
+            "69",
+            "94"
+          ],
+          [
+            "7",
+            "33",
+            "68",
+            "93"
+          ],
+          [
+            "8",
+            "32",
+            "67",
+            "92"
+          ],
+          [
+            "9",
+            "31",
+            "66",
+            "91"
+          ],
+          [
+            "10",
+            "30",
+            "65",
+            "90"
+          ],
+          [
+            "11",
+            "29",
+            "64",
+            "89"
+          ],
+          [
+            "12",
+            "28",
+            "63",
+            "88"
+          ],
+          [
+            "13",
+            "27",
+            "62",
+            "87"
+          ],
+          [
+            "14",
+            "26",
+            "61",
+            "86"
+          ],
+          [
+            "15",
+            "25",
+            "60",
+            "85"
+          ],
+          [
+            "16",
+            "24",
+            "59",
+            "84"
+          ],
+          [
+            "17",
+            "23",
+            "58",
+            "83"
+          ],
+          [
+            "18",
+            "22",
+            "57",
+            "82"
+          ],
+          [
+            "19",
+            "21",
+            "56",
+            "81"
+          ],
+          [
+            "20",
+            "20",
+            "55",
+            "80"
+          ],
+          [
+            "21",
+            "–",
+            "54",
+            "79"
+          ],
+          [
+            "22",
+            "–",
+            "53",
+            "78"
+          ],
+          [
+            "23",
+            "–",
+            "52",
+            "77"
+          ],
+          [
+            "24",
+            "–",
+            "51",
+            "76"
+          ],
+          [
+            "25",
+            "–",
+            "50",
+            "75"
+          ],
+          [
+            "26",
+            "–",
+            "49",
+            "74"
+          ],
+          [
+            "27",
+            "–",
+            "48",
+            "73"
+          ],
+          [
+            "28",
+            "–",
+            "47",
+            "72"
+          ],
+          [
+            "29",
+            "–",
+            "46",
+            "71"
+          ],
+          [
+            "30",
+            "–",
+            "45",
+            "70"
+          ],
+          [
+            "31",
+            "–",
+            "44",
+            "69"
+          ],
+          [
+            "32",
+            "–",
+            "43",
+            "68"
+          ],
+          [
+            "33",
+            "–",
+            "42",
+            "67"
+          ],
+          [
+            "34",
+            "–",
+            "41",
+            "66"
+          ],
+          [
+            "35",
+            "–",
+            "40",
+            "65"
+          ],
+          [
+            "36",
+            "–",
+            "39",
+            "64"
+          ],
+          [
+            "37",
+            "–",
+            "38",
+            "63"
+          ],
+          [
+            "38",
+            "–",
+            "37",
+            "62"
+          ],
+          [
+            "39",
+            "–",
+            "36",
+            "61"
+          ],
+          [
+            "40",
+            "–",
+            "35",
+            "60"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-avpq": {
+    "kalla": "produktblad/danfoss-avpq.pdf (Danfoss, EN 2026.03, AI556239652698en), s. 2 (Ordering), s. 7 (Adjustment diagram, General data), s. 9 (flödesdiagram)",
+    "notering": "AVPQ är en självverkande Δp- och flödesregulator för fjärrvärme (monteras i returledning). Två separata inställningar: (1) Δp-inställning med handtag på ställdonet, skala med skalstreck I–IIIII (tabell nedan; värden ungefärliga enligt bladet s. 7), fjäderområde 0,1–0,5 bar (grå fjäder) eller 0,2–1,0 bar (svart fjäder); (2) max flöde med den justerbara flödesbegränsaren (varv på begränsarskruven; flödesbegränsarens Δpb = 0,2 bar). Sambandet flöde ↔ antal varv på flödesbegränsaren finns BARA som diagram på s. 9 (en kurva per kvs, 1 varv = 360°, vid Δpb 0,2 bar) och är inte avläst; för exakt inställning hänvisar bladet till diagrammen i instruktionen eller värmemätare. Min. differenstryck över regulatorn: för Qset = Qmax Δpmin ≥ 0,5 bar; för Qset < Qmax Δpmin = (Q/kvs)² + Δpb (s. 7). Max Δp 12 bar. Ventilen PN25 / ställdon PN16 (s. 7); medium 2…150 °C.",
+    "tabeller": [
+      {
+        "rubrik": "kvs och inställbart maxflöde vid Δpb = 0,2 bar (s. 7)",
+        "kolumner": [
+          "DN",
+          "kvs (m³/h)",
+          "Max flöde, från (m³/h)",
+          "Max flöde, till (m³/h)"
+        ],
+        "rader": [
+          [
+            "15",
+            "1,6",
+            "0,03",
+            "1,4"
+          ],
+          [
+            "15",
+            "2,5",
+            "0,08",
+            "1,8"
+          ],
+          [
+            "15",
+            "4,0",
+            "0,09",
+            "2,7"
+          ],
+          [
+            "20",
+            "6,3",
+            "0,1",
+            "4,5"
+          ],
+          [
+            "25",
+            "8,0",
+            "0,1",
+            "6,0"
+          ],
+          [
+            "32",
+            "10",
+            "0,15",
+            "7,3"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Δp-områden och fjäderfärg (s. 7)",
+        "kolumner": [
+          "Δp-område (bar)",
+          "Fjäderfärg"
+        ],
+        "rader": [
+          [
+            "0,1–0,5",
+            "grå"
+          ],
+          [
+            "0,2–1,0",
+            "svart"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Skalstreck på handtaget → Δp (ungefärliga värden, s. 7)",
+        "kolumner": [
+          "Skalstreck",
+          "Fjäder 0,1–0,5 bar: Δp (kPa)",
+          "Fjäder 0,2–1,0 bar: Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "I",
+            "10",
+            "20"
+          ],
+          [
+            "II",
+            "20",
+            "40"
+          ],
+          [
+            "III",
+            "30",
+            "60"
+          ],
+          [
+            "IIII",
+            "40",
+            "80"
+          ],
+          [
+            "IIIII",
+            "50",
+            "100"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "danfoss-afpq": {
+    "kalla": "produktblad/danfoss-afpq.pdf (Danfoss, EN 2026.02, AI550053230502en, AFPQ 2(4) / VFQ 2 / VFQ 22(1)), s. 3–4 (Ordering), s. 8 (Product details)",
+    "notering": "AFPQ 2 (retur) / AFPQ 24 (framledning) med ventil VFQ 2 / VFQ 22 / VFQ 221 är en självverkande Δp- och flödesregulator för fjärrvärme. Δp ställs in genom att vrida inställningsmuttern på fjäderns Δp-regulator (kontrolleras med tryckindikatorer, s. 10); max flöde ställs in på flödesbegränsaren (Δpb 0,2 eller 0,5 bar, valt vid beställning). Sambandet flödesinställning (varv) ↔ flöde finns BARA som diagram i separat instruktion – inte i bladet – och är inte avläst; tabellen nedan anger det inställbara flödesområdet per DN. Min. differenstryck för flöden under Qmax: Δpmin = (Q/kvs)² + Δpb (s. 8 not 2). Spiralfjädern är synlig och färgkodad efter Δp-område och ställdonsstorlek (s. 8): 160 cm² (ventil DN65–125 enligt s. 8; s. 4 anger ställdon 160 cm² för DN15–125) och 320 cm² (DN150–250). Max Δp för PN16: 16 bar (DN15–80), 15 (DN100–125), 12 (DN150), 10 (DN200–250); för PN25/40: 20 bar (DN15–80), därefter som PN16 (s. 8). Siffran för DN65 (Δpb 0,2: från 3 till 3 m³/h) står så i bladet – troligen tryckfel.",
+    "tabeller": [
+      {
+        "rubrik": "VFQ 22(1): kvs och inställbart maxflöde (m³/h) (s. 8)",
+        "kolumner": [
+          "DN",
+          "kvs (m³/h)",
+          "Δpb 0,2 bar: från",
+          "Δpb 0,2 bar: till",
+          "Δpb 0,5 bar: från",
+          "Δpb 0,5 bar: till"
+        ],
+        "rader": [
+          [
+            "15",
+            "4,0",
+            "0,1",
+            "2",
+            "0,2",
+            "3"
+          ],
+          [
+            "20",
+            "6,3",
+            "0,2",
+            "3",
+            "0,3",
+            "4,5"
+          ],
+          [
+            "25",
+            "8,0",
+            "0,2",
+            "4",
+            "0,3",
+            "6"
+          ],
+          [
+            "32",
+            "16",
+            "0,4",
+            "7",
+            "0,5",
+            "10"
+          ],
+          [
+            "40",
+            "20",
+            "0,6",
+            "11",
+            "0,8",
+            "16"
+          ],
+          [
+            "50",
+            "32",
+            "0,8",
+            "16",
+            "1,2",
+            "24"
+          ],
+          [
+            "65",
+            "60",
+            "3",
+            "3",
+            "3",
+            "42"
+          ],
+          [
+            "80",
+            "80",
+            "4",
+            "40",
+            "6",
+            "60"
+          ],
+          [
+            "100",
+            "160",
+            "8",
+            "63",
+            "11",
+            "95"
+          ],
+          [
+            "125",
+            "250",
+            "12",
+            "100",
+            "18",
+            "150"
+          ],
+          [
+            "150",
+            "380",
+            "19",
+            "160",
+            "24",
+            "240"
+          ],
+          [
+            "200",
+            "650",
+            "27",
+            "270",
+            "31",
+            "340"
+          ],
+          [
+            "250",
+            "800",
+            "36",
+            "360",
+            "45",
+            "500"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Ställdon AFPQ 2(4): Δp-område och fjäderfärg (s. 8)",
+        "kolumner": [
+          "Ställdonsstorlek (cm²)",
+          "Δp-område (bar)",
+          "Fjäderfärg",
+          "För ventil DN"
+        ],
+        "rader": [
+          [
+            "160",
+            "0,2–1",
+            "blå",
+            "65–125"
+          ],
+          [
+            "160",
+            "0,5–1,5",
+            "gul",
+            "65–125"
+          ],
+          [
+            "320",
+            "0,2–1",
+            "orange",
+            "150–250"
+          ],
+          [
+            "320",
+            "0,5–1,5",
+            "röd",
+            "150–250"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
+  "mma-tov": {
+    "granskad": true,
+    "kalla": "produktblad/mma-tov.pdf (MMA, svenska, TOV DN 15-50, nov 2017 rev.0, hämtat från rskdatabasen.se PROD_133_4907014), s. 9–10 (flödestabell), s. 11 (beställningsbeteckningar), s. 4 (inställning). Diagram per variant: s. 3 och 5–8.",
+    "notering": "Samma ventil som Frese OPTIMA Compact: Frese tillverkar den, MMA/Purmo säljer den under namnet TOV (sökord: Optima Compact, Frese). Belägg: MMA TOV art.nr 4907014 (DN15, 2,5 mm, 30–200 l/h) har samma flödesområde som Frese OPTIMA Compact DN15 Low 2,5 mm (Frese 53-1302, 30–200 l/h), och MMA TOV DN40 (4907033, 1370–9500 l/h) har samma flödesområde som Frese DN40 (1370–9500 l/h). Bladets märkning LOW/HIGH och ställdonsgänga M30x1,5 stämmer också med Frese. Jämförelse av värdena: flödestabellerna s. 9–10 har jämförts rad för rad med Frese-bladet (maj 2025, s. 7–8) för de varianter som finns i båda: 145 jämförda flödesvärden (l/h per förinställning) är identiska utom ett (DN40, förinställning 2,6: TOV 5381 l/h, Frese 5380 l/h). TOV-bladets DN25 (600–3609 l/h) motsvarar Fresebladets DN25L High 5,5 mm. MMA säljer bara en delmängd av Frese-programmet (t.ex. inte DN10, inte DN15 High 5,0/5,5 mm och inte DN25 Low). TOV är en tryckoberoende ventil (PIBCV): förinställningen ger ett max-flöde i l/h som inte överskrids oavsett differenstryck, så tabellerna visar flöde (l/h) i stället för kv. Förinställning 0–4 (steglös, delsteg om 0,2), ställs på ventilens skala före ställdonsmontage; ställdon monteras efter förinställningen (s. 4). Ventilen fungerar när differenstrycket över den är minst min. Δp (enligt Frese-bladet ca 14–40 kPa för DN15–DN32 och 10–36 kPa för DN40–DN50, beroende på typ och inställning) och högst 400 kPa. Min. Δp per inställning finns här bara som diagram på s. 5–8 (utan avläsbara tabeller) och är inte avskrivet; motsvarande tabell med min. Δp (kPa) per förinställning finns på kortet för Frese OPTIMA Compact (visa den för samma typer). Diagrammen på s. 5–8 visar även Kv (m³/h) mot förinställning men bara som axeletiketter, inte som tabell. Märkningen LOW/HIGH på ventilen avser flödesområdet (s. 4 anger LOW = 2,5 mm och HIGH = 5 mm slaglängd, men tabellerna har både Low och High med 2,5 och 5,0 mm; typen avgörs av flödesområdet, kontrollera mot art.nr). Typbeteckningarna Low/High i tabellerna är hämtade från rubrikerna s. 9; beställningstabellen s. 11 anger bara slag och flöde, så Low/High i första tabellen är utläst från flödesområdet. DN20 Low 2,5 mm anges i flödestabellen (delad kolumn med DN15) men saknas i beställningstabellen. Slaglängd för DN40–50 anges inte i bladet (ställdon ingår). Ventilen har blå skyddshuv.",
+    "tabeller": [
+      {
+        "rubrik": "Varianter (typ, slaglängd, flödesområde, RSK-nr och artikelnr enligt s. 11)",
+        "kolumner": [
+          "Typ",
+          "Slaglängd (mm)",
+          "Flöde (l/h)",
+          "RSK-nr",
+          "Art.nr"
+        ],
+        "rader": [
+          [
+            "DN15 Low 2,5 mm",
+            "2,5",
+            "30–200",
+            "4907014",
+            "9001253"
+          ],
+          [
+            "DN15 Low 5,0 mm",
+            "5,0",
+            "65–370",
+            "4906970",
+            "9001153"
+          ],
+          [
+            "DN15 High 2,5 mm",
+            "2,5",
+            "100–575",
+            "4907015",
+            "9001254"
+          ],
+          [
+            "DN20 High 2,5 mm",
+            "2,5",
+            "100–575",
+            "4907016",
+            "9001255"
+          ],
+          [
+            "DN20 High 5,0 mm",
+            "5,0",
+            "220–1330",
+            "4906969",
+            "9001154"
+          ],
+          [
+            "DN25",
+            "5,5",
+            "600–3609",
+            "4907017",
+            "9001256"
+          ],
+          [
+            "DN32",
+            "5,5",
+            "550–4001",
+            "4907018",
+            "9001257"
+          ],
+          [
+            "DN40",
+            "–",
+            "1370–9500",
+            "4907033",
+            "9001258"
+          ],
+          [
+            "DN50",
+            "–",
+            "1400–11500",
+            "4907034",
+            "9001259"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN15–DN20: flöde (l/h) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "Low 2,5 mm DN15 & DN20 – flöde (l/h)",
+          "Low 5,0 mm DN15 – flöde (l/h)",
+          "High 2,5 mm DN15 & DN20 – flöde (l/h)",
+          "High 5,0 mm DN20 – flöde (l/h)"
+        ],
+        "rader": [
+          [
+            "0,5",
+            "30",
+            "–",
+            "–",
+            "–"
+          ],
+          [
+            "0,6",
+            "35",
+            "65",
+            "100",
+            "220"
+          ],
+          [
+            "0,8",
+            "45",
+            "83",
+            "128",
+            "285"
+          ],
+          [
+            "1,0",
+            "54",
+            "101",
+            "156",
+            "351"
+          ],
+          [
+            "1,2",
+            "64",
+            "119",
+            "184",
+            "416"
+          ],
+          [
+            "1,4",
+            "74",
+            "137",
+            "212",
+            "481"
+          ],
+          [
+            "1,6",
+            "83",
+            "155",
+            "240",
+            "546"
+          ],
+          [
+            "1,8",
+            "93",
+            "173",
+            "268",
+            "612"
+          ],
+          [
+            "2,0",
+            "103",
+            "191",
+            "296",
+            "677"
+          ],
+          [
+            "2,2",
+            "113",
+            "209",
+            "324",
+            "742"
+          ],
+          [
+            "2,4",
+            "122",
+            "226",
+            "351",
+            "808"
+          ],
+          [
+            "2,6",
+            "132",
+            "244",
+            "379",
+            "873"
+          ],
+          [
+            "2,8",
+            "142",
+            "262",
+            "407",
+            "938"
+          ],
+          [
+            "3,0",
+            "151",
+            "280",
+            "435",
+            "1004"
+          ],
+          [
+            "3,2",
+            "161",
+            "298",
+            "463",
+            "1069"
+          ],
+          [
+            "3,4",
+            "171",
+            "316",
+            "491",
+            "1134"
+          ],
+          [
+            "3,6",
+            "181",
+            "334",
+            "519",
+            "1199"
+          ],
+          [
+            "3,8",
+            "190",
+            "352",
+            "547",
+            "1265"
+          ],
+          [
+            "4,0",
+            "200",
+            "370",
+            "575",
+            "1330"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN25–DN50: flöde (l/h) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN25 (5,5 mm) – flöde (l/h)",
+          "DN32 (5,5 mm) – flöde (l/h)",
+          "DN40 – flöde (l/h)",
+          "DN50 – flöde (l/h)"
+        ],
+        "rader": [
+          [
+            "0,6",
+            "600",
+            "550",
+            "1370",
+            "1400"
+          ],
+          [
+            "0,8",
+            "777",
+            "753",
+            "1681",
+            "1724"
+          ],
+          [
+            "1,0",
+            "954",
+            "956",
+            "2000",
+            "2050"
+          ],
+          [
+            "1,2",
+            "1131",
+            "1159",
+            "2333",
+            "2393"
+          ],
+          [
+            "1,4",
+            "1308",
+            "1362",
+            "2686",
+            "2766"
+          ],
+          [
+            "1,6",
+            "1485",
+            "1565",
+            "3063",
+            "3178"
+          ],
+          [
+            "1,8",
+            "1662",
+            "1768",
+            "3467",
+            "3638"
+          ],
+          [
+            "2,0",
+            "1839",
+            "1971",
+            "3900",
+            "4150"
+          ],
+          [
+            "2,2",
+            "2016",
+            "2174",
+            "4364",
+            "4717"
+          ],
+          [
+            "2,4",
+            "2193",
+            "2377",
+            "4857",
+            "5339"
+          ],
+          [
+            "2,6",
+            "2370",
+            "2580",
+            "5381",
+            "6014"
+          ],
+          [
+            "2,8",
+            "2547",
+            "2783",
+            "5928",
+            "6737"
+          ],
+          [
+            "3,0",
+            "2724",
+            "2986",
+            "6500",
+            "7500"
+          ],
+          [
+            "3,2",
+            "2901",
+            "3189",
+            "7090",
+            "8295"
+          ],
+          [
+            "3,4",
+            "3078",
+            "3392",
+            "7692",
+            "9108"
+          ],
+          [
+            "3,6",
+            "3255",
+            "3595",
+            "8300",
+            "9925"
+          ],
+          [
+            "3,8",
+            "3432",
+            "3798",
+            "8906",
+            "10729"
+          ],
+          [
+            "4,0",
+            "3609",
+            "4001",
+            "9500",
+            "11500"
+          ]
+        ]
+      }
+    ]
+  },
+  "frese-optima-compact": {
+    "granskad": true,
+    "kalla": "produktblad/frese-optima-compact.pdf (Frese, engelska, 'EN OPTIMA Compact DN10-DN50 MAY 25'), s. 6 (produktprogram), s. 7–8 (tabellerna 'Setting and Flow': pre-set, flow l/h, min. Δp kPa; l/s och gpm är utelämnade), s. 2–4 (funktion och tekniska data).",
+    "notering": "Samma ventil som MMA TOV: Frese tillverkar den, MMA/Purmo säljer den som TOV (sökord: TOV, MMA). Belägg: MMA TOV art.nr 4907014 (DN15, 2,5 mm, 30–200 l/h) har samma flödesområde som Frese 53-1302 (DN15 Low 2,5 mm, 30–200 l/h), och MMA TOV DN40 (4907033, 1370–9500 l/h) har samma flödesområde som Frese DN40 (1370–9500 l/h). Flödestabellerna i MMA-bladet (nov 2017, s. 9–10) har jämförts med denna tabell: 145 jämförda flödesvärden är identiska utom ett (DN40, förinställning 2,6: Frese 5380 l/h, MMA 5381 l/h). MMA säljer bara en delmängd av Frese-programmet (t.ex. inte DN10, DN15 High 5,0/5,5 mm eller DN25 Low); MMA:s DN25 motsvarar Frese DN25L High 5,5 mm. På TOV-kortet finns flödestabellerna men min. Δp bara som diagram – här finns den som tabell. OPTIMA Compact är en tryckoberoende ventil (PIBCV, 3-i-1: förinställning, differenstrycksregulator och reglerventil). Förinställningen (skala 0–4, steglös, externt justerbar) ger ett max-flöde i l/h som inte överskrids oavsett differenstryck upp till 800 kPa; därför visar tabellerna flöde (l/h) i stället för kv. Min. Δp (kPa) är lägsta differenstryck över ventilen för att inställt flöde ska uppnås. Förinställningsskalan går inte att nå när ställdonet är monterat (s. 2): ställ in flödet först, montera sedan ställdonet. Ställdon: M30x1,5, minst 100 N (DN10–32), 400 N för DN40–50. Mätuttag (P/T-pluggar) finns som tillval. Max differenstryck 800 kPa, PN25, -10 till 120 °C. Typbeteckningarna (Low/High, slaglängd i mm) är de som står på urtavlan, t.ex. 'Low 2,5 mm'. Bladets tabellrubriker slår ihop typer: 'Low 2.5 – DN10/DN15' och 'High 5.5 – DN15/DN20', och tabellerna här är ihopslagna två och två som i bladet. Observera att produktprogrammet s. 6 inte listar DN20 Low 2,5 mm, trots att MMA-bladet anger Low 2,5 mm för DN15 och DN20. Förinställning 0,5 finns bara för Low 2,5 mm. Art.nr i produktprogrammet är avskrivna som de står (DN20 Low 5,0 F/F: 53-1341 och F/F med P/T 53-1340 står i den ordningen i bladet).",
+    "tabeller": [
+      {
+        "rubrik": "Produktprogram (typ, flödesområde, Frese art.nr)",
+        "kolumner": [
+          "Typ",
+          "Flöde (l/h)",
+          "M/M",
+          "M/M med P/T-pluggar",
+          "F/F",
+          "F/F med P/T-pluggar"
+        ],
+        "rader": [
+          [
+            "DN10 Low 2,5 mm",
+            "30–200",
+            "53-1300",
+            "53-1320",
+            "–",
+            "–"
+          ],
+          [
+            "DN10 Low 5,0 mm",
+            "65–370",
+            "53-1309",
+            "53-1329",
+            "–",
+            "–"
+          ],
+          [
+            "DN15 Low 2,5 mm",
+            "30–200",
+            "53-1302",
+            "53-1322",
+            "53-1342",
+            "53-1362"
+          ],
+          [
+            "DN15 Low 5,0 mm",
+            "65–370",
+            "53-1310",
+            "53-1330",
+            "53-1350",
+            "53-1370"
+          ],
+          [
+            "DN15 High 2,5 mm",
+            "100–575",
+            "53-1304",
+            "53-1324",
+            "53-1344",
+            "53-1364"
+          ],
+          [
+            "DN15 High 5,0 mm",
+            "220–1330",
+            "53-1305",
+            "53-1325",
+            "53-1345",
+            "53-1365"
+          ],
+          [
+            "DN15 High 5,5 mm",
+            "300–1800",
+            "53-1306",
+            "53-1326",
+            "53-1346",
+            "53-1366"
+          ],
+          [
+            "DN20 Low 5,0 mm",
+            "65–370",
+            "53-1315",
+            "53-1335",
+            "53-1341",
+            "53-1340"
+          ],
+          [
+            "DN20 High 2,5 mm",
+            "100–575",
+            "53-1312",
+            "53-1332",
+            "53-1352",
+            "53-1372"
+          ],
+          [
+            "DN20 High 5,0 mm",
+            "220–1330",
+            "53-1308",
+            "53-1328",
+            "53-1348",
+            "53-1368"
+          ],
+          [
+            "DN20 High 5,5 mm",
+            "300–1800",
+            "53-1311",
+            "53-1331",
+            "53-1318",
+            "53-1338"
+          ],
+          [
+            "DN25 Low 5,5 mm",
+            "280–1800",
+            "53-1317",
+            "53-1337",
+            "53-1319",
+            "53-1339"
+          ],
+          [
+            "DN25L High 5,5 mm",
+            "600–3609",
+            "53-1313",
+            "53-1333",
+            "53-1353",
+            "53-1373"
+          ],
+          [
+            "DN32 5,5 mm",
+            "550–4001",
+            "53-1314",
+            "53-1334",
+            "53-1354",
+            "53-1374"
+          ],
+          [
+            "DN40 15 mm",
+            "1370–9500",
+            "–",
+            "–",
+            "–",
+            "53-1375-01"
+          ],
+          [
+            "DN50 15 mm",
+            "1400–11500",
+            "–",
+            "–",
+            "–",
+            "53-1376-01"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN10/DN15 Low 2,5 mm och DN10/DN15/DN20 Low 5,0 mm: flöde (l/h) och min. Δp (kPa) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN10/DN15 Low 2,5 mm – flöde (l/h)",
+          "DN10/DN15 Low 2,5 mm – min. Δp (kPa)",
+          "DN10/DN15/DN20 Low 5,0 mm – flöde (l/h)",
+          "DN10/DN15/DN20 Low 5,0 mm – min. Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "0,5",
+            "30",
+            "14",
+            "–",
+            "–"
+          ],
+          [
+            "0,6",
+            "35",
+            "14",
+            "65",
+            "15"
+          ],
+          [
+            "0,8",
+            "45",
+            "14",
+            "83",
+            "15"
+          ],
+          [
+            "1,0",
+            "54",
+            "14",
+            "101",
+            "15"
+          ],
+          [
+            "1,2",
+            "64",
+            "15",
+            "119",
+            "15"
+          ],
+          [
+            "1,4",
+            "74",
+            "15",
+            "137",
+            "15"
+          ],
+          [
+            "1,6",
+            "83",
+            "15",
+            "155",
+            "15"
+          ],
+          [
+            "1,8",
+            "93",
+            "15",
+            "173",
+            "16"
+          ],
+          [
+            "2,0",
+            "103",
+            "15",
+            "191",
+            "16"
+          ],
+          [
+            "2,2",
+            "113",
+            "15",
+            "209",
+            "16"
+          ],
+          [
+            "2,4",
+            "122",
+            "15",
+            "226",
+            "16"
+          ],
+          [
+            "2,6",
+            "132",
+            "15",
+            "244",
+            "16"
+          ],
+          [
+            "2,8",
+            "142",
+            "15",
+            "262",
+            "16"
+          ],
+          [
+            "3,0",
+            "151",
+            "15",
+            "280",
+            "16"
+          ],
+          [
+            "3,2",
+            "161",
+            "15",
+            "298",
+            "17"
+          ],
+          [
+            "3,4",
+            "171",
+            "16",
+            "316",
+            "17"
+          ],
+          [
+            "3,6",
+            "181",
+            "16",
+            "334",
+            "17"
+          ],
+          [
+            "3,8",
+            "190",
+            "16",
+            "352",
+            "17"
+          ],
+          [
+            "4,0",
+            "200",
+            "16",
+            "370",
+            "17"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN15/DN20 High 2,5 mm och DN15/DN20 High 5,0 mm: flöde (l/h) och min. Δp (kPa) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN15/DN20 High 2,5 mm – flöde (l/h)",
+          "DN15/DN20 High 2,5 mm – min. Δp (kPa)",
+          "DN15/DN20 High 5,0 mm – flöde (l/h)",
+          "DN15/DN20 High 5,0 mm – min. Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "0,6",
+            "100",
+            "15",
+            "220",
+            "16"
+          ],
+          [
+            "0,8",
+            "128",
+            "15",
+            "285",
+            "17"
+          ],
+          [
+            "1,0",
+            "156",
+            "15",
+            "351",
+            "17"
+          ],
+          [
+            "1,2",
+            "184",
+            "16",
+            "416",
+            "17"
+          ],
+          [
+            "1,4",
+            "212",
+            "16",
+            "481",
+            "18"
+          ],
+          [
+            "1,6",
+            "240",
+            "16",
+            "546",
+            "18"
+          ],
+          [
+            "1,8",
+            "268",
+            "16",
+            "612",
+            "19"
+          ],
+          [
+            "2,0",
+            "296",
+            "17",
+            "677",
+            "19"
+          ],
+          [
+            "2,2",
+            "324",
+            "17",
+            "742",
+            "20"
+          ],
+          [
+            "2,4",
+            "351",
+            "17",
+            "808",
+            "20"
+          ],
+          [
+            "2,6",
+            "379",
+            "17",
+            "873",
+            "20"
+          ],
+          [
+            "2,8",
+            "407",
+            "17",
+            "938",
+            "20"
+          ],
+          [
+            "3,0",
+            "435",
+            "18",
+            "1004",
+            "21"
+          ],
+          [
+            "3,2",
+            "463",
+            "18",
+            "1069",
+            "21"
+          ],
+          [
+            "3,4",
+            "491",
+            "18",
+            "1134",
+            "21"
+          ],
+          [
+            "3,6",
+            "519",
+            "18",
+            "1199",
+            "21"
+          ],
+          [
+            "3,8",
+            "547",
+            "18",
+            "1265",
+            "21"
+          ],
+          [
+            "4,0",
+            "575",
+            "19",
+            "1330",
+            "22"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN15/DN20 High 5,5 mm och DN25 Low 5,5 mm: flöde (l/h) och min. Δp (kPa) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN15/DN20 High 5,5 mm – flöde (l/h)",
+          "DN15/DN20 High 5,5 mm – min. Δp (kPa)",
+          "DN25 Low 5,5 mm – flöde (l/h)",
+          "DN25 Low 5,5 mm – min. Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "0,6",
+            "300",
+            "18",
+            "280",
+            "15"
+          ],
+          [
+            "0,8",
+            "395",
+            "21",
+            "356",
+            "16"
+          ],
+          [
+            "1,0",
+            "480",
+            "22",
+            "430",
+            "16"
+          ],
+          [
+            "1,2",
+            "558",
+            "23",
+            "502",
+            "16"
+          ],
+          [
+            "1,4",
+            "632",
+            "23",
+            "574",
+            "17"
+          ],
+          [
+            "1,6",
+            "704",
+            "23",
+            "647",
+            "17"
+          ],
+          [
+            "1,8",
+            "776",
+            "23",
+            "722",
+            "17"
+          ],
+          [
+            "2,0",
+            "850",
+            "23",
+            "800",
+            "18"
+          ],
+          [
+            "2,2",
+            "927",
+            "23",
+            "881",
+            "19"
+          ],
+          [
+            "2,4",
+            "1008",
+            "24",
+            "967",
+            "20"
+          ],
+          [
+            "2,6",
+            "1094",
+            "26",
+            "1057",
+            "21"
+          ],
+          [
+            "2,8",
+            "1185",
+            "27",
+            "1151",
+            "22"
+          ],
+          [
+            "3,0",
+            "1280",
+            "29",
+            "1250",
+            "24"
+          ],
+          [
+            "3,2",
+            "1380",
+            "32",
+            "1353",
+            "26"
+          ],
+          [
+            "3,4",
+            "1483",
+            "34",
+            "1460",
+            "29"
+          ],
+          [
+            "3,6",
+            "1589",
+            "37",
+            "1571",
+            "32"
+          ],
+          [
+            "3,8",
+            "1695",
+            "39",
+            "1685",
+            "35"
+          ],
+          [
+            "4,0",
+            "1800",
+            "40",
+            "1800",
+            "39"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN25L High 5,5 mm och DN32 5,5 mm: flöde (l/h) och min. Δp (kPa) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN25L High 5,5 mm – flöde (l/h)",
+          "DN25L High 5,5 mm – min. Δp (kPa)",
+          "DN32 5,5 mm – flöde (l/h)",
+          "DN32 5,5 mm – min. Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "0,6",
+            "600",
+            "17",
+            "550",
+            "18"
+          ],
+          [
+            "0,8",
+            "777",
+            "17",
+            "753",
+            "18"
+          ],
+          [
+            "1,0",
+            "954",
+            "17",
+            "956",
+            "18"
+          ],
+          [
+            "1,2",
+            "1131",
+            "18",
+            "1159",
+            "18"
+          ],
+          [
+            "1,4",
+            "1308",
+            "18",
+            "1362",
+            "18"
+          ],
+          [
+            "1,6",
+            "1485",
+            "18",
+            "1565",
+            "19"
+          ],
+          [
+            "1,8",
+            "1662",
+            "18",
+            "1768",
+            "19"
+          ],
+          [
+            "2,0",
+            "1839",
+            "18",
+            "1971",
+            "19"
+          ],
+          [
+            "2,2",
+            "2016",
+            "18",
+            "2174",
+            "19"
+          ],
+          [
+            "2,4",
+            "2193",
+            "18",
+            "2377",
+            "20"
+          ],
+          [
+            "2,6",
+            "2370",
+            "19",
+            "2580",
+            "20"
+          ],
+          [
+            "2,8",
+            "2547",
+            "19",
+            "2783",
+            "21"
+          ],
+          [
+            "3,0",
+            "2724",
+            "20",
+            "2986",
+            "22"
+          ],
+          [
+            "3,2",
+            "2901",
+            "20",
+            "3189",
+            "23"
+          ],
+          [
+            "3,4",
+            "3078",
+            "21",
+            "3392",
+            "24"
+          ],
+          [
+            "3,6",
+            "3255",
+            "21",
+            "3595",
+            "25"
+          ],
+          [
+            "3,8",
+            "3432",
+            "22",
+            "3798",
+            "26"
+          ],
+          [
+            "4,0",
+            "3609",
+            "23",
+            "4001",
+            "28"
+          ]
+        ]
+      },
+      {
+        "rubrik": "DN40 15 mm och DN50 15 mm: flöde (l/h) och min. Δp (kPa) per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "DN40 15 mm – flöde (l/h)",
+          "DN40 15 mm – min. Δp (kPa)",
+          "DN50 15 mm – flöde (l/h)",
+          "DN50 15 mm – min. Δp (kPa)"
+        ],
+        "rader": [
+          [
+            "0,6",
+            "1370",
+            "10",
+            "1400",
+            "10"
+          ],
+          [
+            "0,8",
+            "1681",
+            "10",
+            "1724",
+            "10"
+          ],
+          [
+            "1,0",
+            "2000",
+            "10",
+            "2050",
+            "11"
+          ],
+          [
+            "1,2",
+            "2333",
+            "10",
+            "2393",
+            "11"
+          ],
+          [
+            "1,4",
+            "2686",
+            "10",
+            "2766",
+            "11"
+          ],
+          [
+            "1,6",
+            "3063",
+            "10",
+            "3178",
+            "12"
+          ],
+          [
+            "1,8",
+            "3467",
+            "11",
+            "3638",
+            "12"
+          ],
+          [
+            "2,0",
+            "3900",
+            "11",
+            "4150",
+            "13"
+          ],
+          [
+            "2,2",
+            "4364",
+            "12",
+            "4717",
+            "14"
+          ],
+          [
+            "2,4",
+            "4857",
+            "13",
+            "5339",
+            "16"
+          ],
+          [
+            "2,6",
+            "5380",
+            "14",
+            "6014",
+            "18"
+          ],
+          [
+            "2,8",
+            "5928",
+            "15",
+            "6737",
+            "20"
+          ],
+          [
+            "3,0",
+            "6500",
+            "17",
+            "7500",
+            "22"
+          ],
+          [
+            "3,2",
+            "7090",
+            "19",
+            "8295",
+            "25"
+          ],
+          [
+            "3,4",
+            "7692",
+            "21",
+            "9108",
+            "27"
+          ],
+          [
+            "3,6",
+            "8300",
+            "22",
+            "9925",
+            "30"
+          ],
+          [
+            "3,8",
+            "8906",
+            "24",
+            "10729",
+            "33"
+          ],
+          [
+            "4,0",
+            "9500",
+            "25",
+            "11500",
+            "36"
+          ]
+        ]
+      }
+    ]
   }
 }

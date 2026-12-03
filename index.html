@@ -30,6 +30,7 @@
         <button type="button" data-kategori="alla" aria-pressed="true">Alla</button>
         <button type="button" data-kategori="radiator" aria-pressed="false">Radiatorventiler</button>
         <button type="button" data-kategori="regler" aria-pressed="false">Reglerventiler</button>
+        <button type="button" data-kategori="tryckoberoende" aria-pressed="false">Tryckoberoende</button>
       </nav>
       <nav class="flikar marken" id="marken" aria-label="Märke"></nav>
       <nav class="flikar marken" id="farger" aria-label="Hattfärg" hidden></nav>
@@ -50,6 +51,7 @@
       <section id="kv-sektion" aria-label="kv-värden"></section>
       <section id="foton" aria-label="Bilder" hidden></section>
       <section aria-label="Produktblad">
+        <div class="flikar" id="dok-valjare" role="group" aria-label="Dokument" hidden></div>
         <p id="visare-status">Laddar produktblad…</p>
         <div id="sidor"></div>
         <p class="fallback"><a id="pdf-lank" href="#" target="_blank" rel="noopener">Öppna PDF i ny flik</a></p>
