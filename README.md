@@ -75,6 +75,7 @@ kv-värdena per förinställning ligger separat i `data/kv.json`, nycklade på v
 - Alla värden är strängar (svenskt decimalkomma). En tabell kan ha fler kolumner (t.ex. flera DN-storlekar); första kolumnen hålls fast vid sidscroll.
 - `granskad: false` ger en gul varning "Ej granskad – kontrollera mot produktbladet". Sätt `true` först när värdena kontrollerats mot produktbladet.
 - `kalla` och `notering` visas som liten text under tabellerna.
+- **Flödeskolumner** (B-72/B-73): en kolumn vars rubrik har enheten l/h eller m³/h men inte ordet "kv" visas som "l/s / l/h" (t.ex. "0,058 / 210"). Omräkningen sker i appen vid visning; datan behåller bladets enhet. En kv-kolumn måste därför ha ordet "kv" i rubriken för att inte räknas om (t.ex. "kv, fullt öppen ventilkägla (m³/h)").
 
 ### Hattfärg (`data/hattfarg.json`)
 

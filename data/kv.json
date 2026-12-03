@@ -4210,7 +4210,7 @@
           "Förinställning",
           "kv, P-band 1,0 K (m³/h)",
           "kv, P-band 2,0 K (m³/h)",
-          "Fullt öppen ventilkägla (m³/h)",
+          "kv, fullt öppen ventilkägla (m³/h)",
           "Flödestolerans ± (%)"
         ],
         "rader": [
@@ -4333,7 +4333,7 @@
         "kolumner": [
           "Förinställning",
           "kv, P-band 2 K (m³/h)",
-          "Fullt öppen ventilkägla (m³/h)"
+          "kv, fullt öppen ventilkägla (m³/h)"
         ],
         "rader": [
           [
@@ -4398,7 +4398,7 @@
         "kolumner": [
           "Förinställning",
           "kv, P-band 2 K (m³/h)",
-          "Fullt öppen ventilkägla (m³/h)"
+          "kv, fullt öppen ventilkägla (m³/h)"
         ],
         "rader": [
           [
@@ -4463,7 +4463,7 @@
         "kolumner": [
           "Förinställning",
           "kv, P-band 2 K (m³/h)",
-          "Fullt öppen ventilkägla (m³/h)"
+          "kv, fullt öppen ventilkägla (m³/h)"
         ],
         "rader": [
           [
@@ -4535,7 +4535,7 @@
         "kolumner": [
           "Inställning",
           "kv, P-band 2 K (m³/h)",
-          "Fullt öppen ventilkägla (m³/h)"
+          "kv, fullt öppen ventilkägla (m³/h)"
         ],
         "rader": [
           [
@@ -10192,16 +10192,16 @@
         "kolumner": [
           "Δpr (kPa)",
           "40 % (l/h)",
-          "50 %",
-          "60 %",
-          "70 %",
-          "80 %",
-          "90 %",
-          "100 % / 0 varv (fabriksinst.)",
-          "5 varv",
-          "10 varv",
-          "15 varv",
-          "20 varv"
+          "50 % (l/h)",
+          "60 % (l/h)",
+          "70 % (l/h)",
+          "80 % (l/h)",
+          "90 % (l/h)",
+          "100 % / 0 varv, fabriksinst. (l/h)",
+          "5 varv (l/h)",
+          "10 varv (l/h)",
+          "15 varv (l/h)",
+          "20 varv (l/h)"
         ],
         "rader": [
           [
@@ -10365,16 +10365,16 @@
         "kolumner": [
           "Δpr (kPa)",
           "40 % (l/h)",
-          "50 %",
-          "60 %",
-          "70 %",
-          "80 %",
-          "90 %",
-          "100 % / 0 varv (fabriksinst.)",
-          "5 varv",
-          "10 varv",
-          "15 varv",
-          "20 varv"
+          "50 % (l/h)",
+          "60 % (l/h)",
+          "70 % (l/h)",
+          "80 % (l/h)",
+          "90 % (l/h)",
+          "100 % / 0 varv, fabriksinst. (l/h)",
+          "5 varv (l/h)",
+          "10 varv (l/h)",
+          "15 varv (l/h)",
+          "20 varv (l/h)"
         ],
         "rader": [
           [
@@ -10538,16 +10538,16 @@
         "kolumner": [
           "Δpr (kPa)",
           "40 % (l/h)",
-          "50 %",
-          "60 %",
-          "70 %",
-          "80 %",
-          "90 %",
-          "100 % / 0 varv (fabriksinst.)",
-          "10 varv",
-          "20 varv",
-          "30 varv",
-          "40 varv"
+          "50 % (l/h)",
+          "60 % (l/h)",
+          "70 % (l/h)",
+          "80 % (l/h)",
+          "90 % (l/h)",
+          "100 % / 0 varv, fabriksinst. (l/h)",
+          "10 varv (l/h)",
+          "20 varv (l/h)",
+          "30 varv (l/h)",
+          "40 varv (l/h)"
         ],
         "rader": [
           [
@@ -10711,16 +10711,16 @@
         "kolumner": [
           "Δpr (kPa)",
           "40 % (l/h)",
-          "50 %",
-          "60 %",
-          "70 %",
-          "80 %",
-          "90 %",
-          "100 % / 0 varv (fabriksinst.)",
-          "10 varv",
-          "20 varv",
-          "30 varv",
-          "40 varv"
+          "50 % (l/h)",
+          "60 % (l/h)",
+          "70 % (l/h)",
+          "80 % (l/h)",
+          "90 % (l/h)",
+          "100 % / 0 varv, fabriksinst. (l/h)",
+          "10 varv (l/h)",
+          "20 varv (l/h)",
+          "30 varv (l/h)",
+          "40 varv (l/h)"
         ],
         "rader": [
           [
@@ -10884,16 +10884,16 @@
         "kolumner": [
           "Δpr (kPa)",
           "40 % (l/h)",
-          "50 %",
-          "60 %",
-          "70 %",
-          "80 %",
-          "90 %",
-          "100 % / 0 varv (fabriksinst.)",
-          "10 varv",
-          "20 varv",
-          "30 varv",
-          "40 varv"
+          "50 % (l/h)",
+          "60 % (l/h)",
+          "70 % (l/h)",
+          "80 % (l/h)",
+          "90 % (l/h)",
+          "100 % / 0 varv, fabriksinst. (l/h)",
+          "10 varv (l/h)",
+          "20 varv (l/h)",
+          "30 varv (l/h)",
+          "40 varv (l/h)"
         ],
         "rader": [
           [
@@ -11724,10 +11724,10 @@
         "kolumner": [
           "DN",
           "kvs (m³/h)",
-          "Δpb 0,2 bar: från",
-          "Δpb 0,2 bar: till",
-          "Δpb 0,5 bar: från",
-          "Δpb 0,5 bar: till"
+          "Δpb 0,2 bar: från (m³/h)",
+          "Δpb 0,2 bar: till (m³/h)",
+          "Δpb 0,5 bar: från (m³/h)",
+          "Δpb 0,5 bar: till (m³/h)"
         ],
         "rader": [
           [
