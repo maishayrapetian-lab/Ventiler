@@ -1,0 +1,575 @@
+{
+  "calypso-trv-3": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/calypso-trv-3.pdf s. 2 ('Röd skyddsratt.'); foto bilder/calypso-trv-3.jpg visar röd hatt bredvid ventilen",
+    "kommentar": ""
+  },
+  "danfoss-ra-g": {
+    "farger": [
+      "röd",
+      "gul"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/danfoss-ra-g.pdf s. 1 ('Röd skyddshylsa för RA-N-ventil 013G0372', 'Gul skyddshylsa för RA-U-ventil 013G0373'); foton bilder/danfoss-ra-g.jpg (gul) och danfoss-ra-g-2.jpg (röd)",
+    "kommentar": "Två utföranden: RA-N-insats = röd, RA-U-insats = gul. Samma färg som inställningsringen."
+  },
+  "danfoss-ra-n": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/danfoss-ra-n.jpg (röd hatt bredvid RA-N-ventilen); stöds av produktblad/danfoss-ra-g.pdf s. 1 ('Röd skyddshylsa för RA-N-ventil')",
+    "kommentar": "RA-N-bladet självt anger ingen hattfärg (svartvita foton)."
+  },
+  "imi-eclipse": {
+    "farger": [
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-eclipse.pdf s. 2 ('Orange skyddshatt.')",
+    "kommentar": ""
+  },
+  "purmo-flamingo-fla-v2": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/purmo-flamingo-fla-v2.pdf s. 1 (foto av insats med hatt); bilder/purmo-flamingo-fla-v2.jpg och -2.jpg",
+    "kommentar": "Verklig nyans laxrosa/korall – närmaste grundfärg röd (B-54). Användarens källfil heter 'röd plast runt piggen'. Ingen färgtext i bladet."
+  },
+  "purmo-flamingo": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/purmo-flamingo.pdf s. 1 (omslagsfoto av insats med hatt)",
+    "kommentar": "Verklig nyans laxrosa/korall – närmaste grundfärg röd (B-54). Samma hatt som FLA V2; ingen färgtext i bladet."
+  },
+  "imi-heimeier-4340": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/imi-heimeier-4340.jpg (eget foto: vit hatt med '+ –' bredvid insatsen; användaren bekräftar att den satt på 4340-insatsen)",
+    "kommentar": "Bladet anger ingen hattfärg för 4340 (vit skyddshuv nämns bara för 4320-02.301 och 4322-02.300)."
+  },
+  "imi-heimeier-4360": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-4360-4361.pdf – ingen hattfärg för 4360; bilder/imi-heimeier-4360.jpg visar insats utan hatt",
+    "kommentar": "Bladen nämner 'vit skyddshuv' endast för andra artiklar (4320-02.301 och 4322-02.300), inte 4360. Fotots färgade ring på insatsen är inställningsskalan, inte hatt."
+  },
+  "imi-heimeier-4361": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-4360-4361.pdf – ingen hattfärg för 4361; bilder/imi-heimeier-4361.jpg visar insats utan hatt",
+    "kommentar": "Bladen nämner 'vit skyddshuv' endast för andra artiklar (4320-02.301 och 4322-02.300), inte 4361. Fotots färgade ring på insatsen är inställningsskalan, inte hatt."
+  },
+  "mma-fvi-hle": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/mma-fvi-hle.jpg (grå hatt bredvid insatsen)",
+    "kommentar": "Bladet (mma-fvi-hle.pdf) visar insats utan hatt och anger ingen färg."
+  },
+  "mma-fv": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-fv.pdf s. 2 ('Ventilen levereras med grå skyddsratt, vilket betyder förinställningsbar.'); foto bilder/mma-fv.jpg; B-43",
+    "kommentar": ""
+  },
+  "mma-fv-2017": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-fv-2017.pdf s. 2 ('Ventilen levereras med grå skyddsratt'); foto bilder/mma-fv-2017.jpg",
+    "kommentar": ""
+  },
+  "purmo-m30": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/purmo-m30.pdf s. 1 och bilder/purmo-m30*.jpg – ren ventilinsats utan hatt",
+    "kommentar": "Insats; ingen skyddshatt i bladet eller fotona."
+  },
+  "imi-ta-trim-a": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-trim-a.pdf och bilder/imi-ta-trim-a.jpg – ingen hatt/ratt, bara metallock",
+    "kommentar": "Returventil med metallock (AMETAL), ingen plasthatt."
+  },
+  "imi-ta-trim": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-trim.pdf och bilder/imi-ta-trim.jpg – ingen hatt/ratt, bara metallock",
+    "kommentar": "Returventil med metallock av mässing, ingen plasthatt."
+  },
+  "honeywell-v2000lx": {
+    "farger": [
+      "grön"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/honeywell-v2000lx.pdf s. 1 ('Green protection cap with embossed LX on the top'); foto bilder/honeywell-v2000lx.jpg visar grön detalj",
+    "kommentar": ""
+  },
+  "purmo-radiatorer": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/purmo-radiatorer.pdf (katalog), inga bilder",
+    "kommentar": "Katalog över radiatorer, ingen enskild ventil med hatt."
+  },
+  "danfoss-ra-u": {
+    "farger": [
+      "gul"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/danfoss-ra-u.pdf s. 1 ('RA-U og RA-UR kan kendes ... på den gule beskyttelseshætte'); foton bilder/danfoss-ra-u.jpg och -2.jpg; även danfoss-ra-g.pdf s. 1 ('Gul skyddshylsa för RA-U-ventil')",
+    "kommentar": ""
+  },
+  "danfoss-vhs-un": {
+    "farger": [
+      "gul"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/danfoss-vhs-un.jpg (gul/gulorange hatt på ventilen)",
+    "kommentar": "Tonen är gul till gulorange – närmaste grundfärg gul (B-54). Bladet nämner 'protective cap' utan färg."
+  },
+  "danfoss-ra-ncx": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/danfoss-ra-ncx.pdf s. 1 ('supplied with a protective cap') utan färg; bilder/danfoss-ra-ncx.jpg visar ventilen utan hatt",
+    "kommentar": "Hatt finns men färg anges inte och syns inte."
+  },
+  "danfoss-ra-dv": {
+    "farger": [
+      "grön"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/danfoss-ra-dv.pdf s. 1 ('the RA-DV protective cap and presetting ring are green')",
+    "kommentar": ""
+  },
+  "danfoss-ra-k-vb": {
+    "farger": [
+      "röd",
+      "gul"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/danfoss-ra-k-vb.pdf s. 2 ('Med injustering röd hatt' 013G3255; 'Med lågflöde låsbar injustering, gul hatt' 013G3255-U; VB-N 'Röd hatt'); foto bilder/danfoss-ra-k-vb.jpg (röd)",
+    "kommentar": "Röd = standard, gul = lågflödesutförande 013G3255-U."
+  },
+  "danfoss-ra-k": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/danfoss-ra-k.jpg (röd hatt bredvid ventilen)",
+    "kommentar": "Bladet (danfoss-ra-k.pdf) anger ingen hattfärg i text; röd stämmer med RA-K-VB-bladet."
+  },
+  "danfoss-ra-in": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/danfoss-ra-in.jpg (vit hatt bredvid ventilen)",
+    "kommentar": "Inget produktblad."
+  },
+  "danfoss-ravl": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/danfoss-servicehandbok.pdf och bilder/danfoss-ravl.jpg – insats utan hatt",
+    "kommentar": "Fotot visar bara en insats; handboken ger ingen hattfärg för RAVL."
+  },
+  "danfoss-ra-fn": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/danfoss-ra-fn.jpg (grå hatt bredvid ventilen)",
+    "kommentar": "Inget produktblad."
+  },
+  "mma-evoflow": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/mma-evoflow.pdf s. 1 (foto med vit hatt monterad); bilder/mma-evoflow-2.jpg; stöds av mma-evoflow-koppel.pdf s. 2 ('vit skyddsratt')",
+    "kommentar": "Bladets text anger ingen färg; bilder/mma-evoflow.jpg visar ventilen utan hatt."
+  },
+  "mma-fvre": {
+    "farger": [
+      "grön"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/mma-fvre.pdf s. 1 (foto med grön hatt monterad); bilder/mma-fvre.jpg; stöds av mma-fvre-koppel.pdf s. 2 ('grön skyddsratt') och BESLUT B-43",
+    "kommentar": "Hatten ser turkos/blågrön ut i bilder/mma-fvre.jpg och grön i bladets foto; FVRe-koppel-bladet kallar den grön (B-43, B-54)."
+  },
+  "mma-fvre-koppel": {
+    "farger": [
+      "grön"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-fvre-koppel.pdf s. 2 ('Ventilen levereras med grön skyddsratt, vilket betyder förinställning.'); foto bilder/mma-fvre-koppel.jpg (turkos/grön hatt)",
+    "kommentar": "Hatten ser turkos ut på fotot men bladet kallar den grön (B-54)."
+  },
+  "mma-fvxr": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-fvxr.pdf s. 2 ('Ventilen levereras med grå skyddsratt'); foto bilder/mma-fvxr.jpg",
+    "kommentar": ""
+  },
+  "mma-v-serien": {
+    "farger": [
+      "gul"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-v-serien.pdf s. 1-2 ('Ventilen levereras med gul skyddsratt, vilket betyder ej förinställningsbar.')",
+    "kommentar": ""
+  },
+  "mma-rvr": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/mma-rvr.pdf och bilder/mma-rvr.jpg – ingen hatt syns/anges",
+    "kommentar": "Returventil med lock, ingen skyddsratt."
+  },
+  "mma-tif": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/mma-tif.pdf och bilder/mma-tif.jpg – ingen hatt syns/anges",
+    "kommentar": "Ren insats, ingen hatt."
+  },
+  "mma-rfa": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/mma-rfa.pdf och bilder/mma-rfa.jpg – ingen hatt syns/anges",
+    "kommentar": "Bladet säger 'skruva av skyddsratten' men anger ingen färg; foton visar ingen tydlig hatt."
+  },
+  "mma-evoflow-koppel": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-evoflow-koppel.pdf s. 2 ('Ventilen levereras med en vit skyddsratt, vilket betyder förinställning.'); foto bilder/mma-evoflow-koppel.jpg",
+    "kommentar": ""
+  },
+  "mma-an": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-an.pdf s. 2 ('Ventilen levereras med blå skyddsratt, vilket betyder förinställning.')",
+    "kommentar": "Inget foto i bilder/."
+  },
+  "mma-flex": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-flex.pdf s. 2 ('Ventilen levereras med grå skyddsratt, vilket betyder förinställning.')",
+    "kommentar": ""
+  },
+  "mma-he-rvo-insats": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "bilder/mma-he-rvo-insats.jpg – ren insats, ingen hatt",
+    "kommentar": "Insats utan skyddshatt, inget produktblad."
+  },
+  "mma-hp-insats": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "bilder/mma-hp-insats.jpg – ren insats; svart plastdel är inte identifierad som skyddshatt",
+    "kommentar": "Insats, inget produktblad."
+  },
+  "imi-ta-calypso-exact": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-calypso-exact.pdf s. 2 ('White protection cap.' under Marking); foto bilder/imi-ta-calypso-exact.jpg visar vit hatt",
+    "kommentar": ""
+  },
+  "imi-ta-calypso-f-exact": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-calypso-f-exact.pdf s. 2 ('Red protection cap.' under Marking); foto bilder/imi-ta-calypso-f-exact.jpg visar röd hatt",
+    "kommentar": ""
+  },
+  "imi-ta-trv-2": {
+    "farger": [
+      "vit",
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-trv-2.pdf s. 2 (Märkning: TRV-2 'Vit skyddsratt.'; TRV-2S 'Röd skyddsratt.'); foto bilder/imi-ta-trv-2.jpg visar vit hatt",
+    "kommentar": "Vit = TRV-2, röd = TRV-2S (små flöden). Även kv.json notering bekräftar."
+  },
+  "imi-ta-retro-aga": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-retro-aga.pdf (4 s.): ingen hatt nämns; foto bilder/imi-ta-retro-aga.jpg visar termostathuvud + insats",
+    "kommentar": "Utbytesinsats med termostat, ingen skyddshatt. Ej tillämpligt."
+  },
+  "imi-ta-vekolux": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-vekolux.pdf s. 2 och 8: 'hölje' av plast (anslutningsset), ingen skyddshatt; 'Färg: grå' s. 8 gäller förinställningsnyckeln",
+    "kommentar": "Armatur med hölje/avtappning, ingen skyddshatt. Grå = nyckeln, inte hatt. Ej tillämpligt."
+  },
+  "imi-ta-raditrim": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-raditrim.pdf s. 2-3 ('Lock', skruvas av med nyckel 19 mm); foto bilder/imi-ta-raditrim.jpg visar förnicklat metallock",
+    "kommentar": "Metallock på injusteringsventil, ingen plasthatt. Ej tillämpligt."
+  },
+  "imi-ta-radiett-renovett": {
+    "farger": [
+      "vit",
+      "grå",
+      "svart"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/imi-ta-radiett-renovett.jpg (vit ratt); produktblad/imi-ta-radiett-renovett.pdf s. 13–20 (äldre rattar: grå, grå/vit, gråvit eller svart)",
+    "kommentar": "Handratt, ingen skyddshatt (B-53). Nuvarande utförande har vit ratt; äldre utföranden grå, gråvit eller svart."
+  },
+  "imi-ta-flowrett-tworett-ta-uni": {
+    "farger": [
+      "svart",
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-flowrett-tworett-ta-uni.pdf s. 2 ('Calypso TRV-3: Röd skyddshatt', 'RVT: Svart skyddsratt') och s. 10 ('svart skyddsratt' / 'röd skyddsratt'); foto bilder/imi-ta-flowrett-tworett-ta-uni.jpg visar svart resp. röd hatt",
+    "kommentar": "Svart = Flowrett (RVT-ventil), röd = Tworett (Calypso TRV-3). RVO med vit handratt har ett eget kort (imi-ta-rvo-1) och räknas inte här."
+  },
+  "imi-ta-rvo-1": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-flowrett-tworett-ta-uni.pdf s. 2 ('RVO: Vit handratt'); foto bilder/imi-ta-rvo-1.jpg",
+    "kommentar": "Handratt, ingen skyddshatt – rattens färg räknas som hattfärg (B-53)."
+  },
+  "imi-ta-rvt": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad: null; foto bilder/imi-ta-rvt.jpg är svartvit skanning av gammalt TA-blad (aug 1980) som nämner 'plastic protecting cap' utan färg",
+    "kommentar": "Inget belägg för färg. Modern RVT har 'svart skyddsratt' enligt produktblad/imi-ta-flowrett-tworett-ta-uni.pdf s. 2, men överförs inte till denna äldre ventil utan stöd."
+  },
+  "imi-ta-radifix": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad: null; foto bilder/imi-ta-radifix.jpg är svartvit skanning av gammalt TA-blad (okt 1978) som nämner 'plastic protective cap' utan färg",
+    "kommentar": "Inget belägg för färg."
+  },
+  "imi-ta-termostatoverdelar": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-ta-termostatoverdelar.pdf s. 9 ('Vit skyddshuv.' vid enstaka artiklar 4320-02.301 m.fl.)",
+    "kommentar": "Reservdelskatalog över insatser, ingen enskild ventil med hatt. 'Vit skyddshuv' gäller bara vissa artiklar. Ej tillämpligt."
+  },
+  "imi-heimeier-v-exact-ii": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-v-exact-ii.pdf s. 2 ('White protection cap.' under Marking); foto bilder/imi-heimeier-v-exact-ii.jpg visar vit hatt",
+    "kommentar": ""
+  },
+  "imi-heimeier-omvant-flode": {
+    "farger": [
+      "vit",
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-omvant-flode.pdf s. 2 (Merking: 'Med forinnstilling: Hvitt beskyttelsesratt.' 'Eclipse: Oransje beskyttelsesratt.'); foto bilder/imi-heimeier-omvant-flode.jpg visar orange och vit hatt",
+    "kommentar": "Vit = med förinställning (V-exact II), orange = Eclipse (flödesbegränsning)."
+  },
+  "imi-heimeier-standard": {
+    "farger": [
+      "svart"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-standard.pdf s. 2 ('Black protection cap. Black stuffing box.'); foto bilder/imi-heimeier-standard.jpg visar svart hatt; kv.json notering 'svart skyddsratt'",
+    "kommentar": ""
+  },
+  "imi-heimeier-retro-s-set": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-retro-s-set.pdf s. 1-2: ingen hatt; foto bilder/imi-heimeier-retro-s-set.jpg visar termostathuvud + insats",
+    "kommentar": "Utbytesinsats med termostat, ingen skyddshatt. Ej tillämpligt."
+  },
+  "imi-heimeier-multilux": {
+    "farger": [
+      "vit",
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-multilux.pdf s. 2 ('Two-pipe system: white protection cap. One-pipe system: blue protection cap') och s. 3; foto bilder/imi-heimeier-multilux.jpg visar vit och blå hatt",
+    "kommentar": "Vit = tvårör, blå = enrör."
+  },
+  "imi-heimeier-regutec": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-regutec.pdf s. 2-3 ('1. Closing cap', metall, skruvas av med nyckel SW 19); foto bilder/imi-heimeier-regutec.jpg visar förnicklat metallock",
+    "kommentar": "Regutec är returventil/injusteringsventil med metallock, ingen plasthatt. Ej tillämpligt."
+  },
+  "imi-heimeier-regutec-f": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-regutec-f.pdf s. 2-3 ('1. Closing cap', metall, skruvas av med nyckel SW 19); foto bilder/imi-heimeier-regutec-f.jpg visar förnicklat metallock",
+    "kommentar": "Regutec F är returventil/injusteringsventil med metallock, ingen plasthatt. Ej tillämpligt."
+  },
+  "imi-heimeier-regulux": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/imi-heimeier-regulux.pdf s. 2-3 ('1. Closing cap', metall, skruvas av med nyckel SW 19); foto bilder/imi-heimeier-regulux.jpg visar förnicklat metallock",
+    "kommentar": "Regulux är returventil/injusteringsventil med metallock, ingen plasthatt. Ej tillämpligt."
+  },
+  "imi-heimeier-e-z-ventil": {
+    "farger": [
+      "svart",
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-e-z-ventil.pdf s. 2 ('Zweirohrsystem: ... Bauschutzkappe schwarz. Einrohrsystem: ... Bauschutzkappe blau.') och s. 3; foto bilder/imi-heimeier-e-z-ventil.jpg visar svart och blå hatt",
+    "kommentar": "Svart = tvårör, blå = enrör."
+  },
+  "imi-heimeier-ettrorsventil-dykror": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-ettrorsventil-dykror.pdf s. 2 ('Bauschutzkappe blau.'); foto bilder/imi-heimeier-ettrorsventil-dykror.jpg visar blå hatt",
+    "kommentar": ""
+  },
+  "imi-heimeier-3-vags-bypass": {
+    "farger": [
+      "svart"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-heimeier-3-vags-bypass.pdf s. 2 ('Black protection cap.'); foto bilder/imi-heimeier-3-vags-bypass.jpg visar svart hatt",
+    "kommentar": ""
+  },
+  "honeywell-v2000vs": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/honeywell-v2000vs.pdf s. 1–2 ('Beskyttelseskappe udført i beige plastik', 'Beige beskyttelseskappe mærket V')",
+    "kommentar": "Bladet anger beige hatt märkt V – närmaste grundfärg vit (B-54)."
+  },
+  "herz-ts-90-v": {
+    "farger": [
+      "svart",
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/herz-ts-90-v.pdf s. 2 ('All models are ... supplied with a black screw cap'), men bilder/herz-ts-90-v.jpg visar röd hatt",
+    "kommentar": "Text och foto säger emot varandra – båda färgerna anges så att ventilen inte döljs i filtret (B-55)."
+  },
+  "herz-ts-98-v": {
+    "farger": [
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/herz-ts-98-v.pdf s. 2 ('supplied with an orange screw cap'); foto bilder/herz-ts-98-v.jpg visar orange hatt",
+    "kommentar": ""
+  },
+  "herz-ts-90": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/herz-ts-90.jpg (tydlig vit hatt på ventilen); produktblad/herz-ts-90.pdf s. 2 'supplied with a screw cap' utan färg",
+    "kommentar": "Bara foto, ingen text."
+  },
+  "herz-ts-90-e": {
+    "farger": [
+      "grå"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/herz-ts-90-e.jpg (tydlig grå hatt på ventil märkt E); produktblad/herz-ts-90-e.pdf nämner ingen hattfärg (bladet har linjeritningar)",
+    "kommentar": "Bara foto, ingen text."
+  },
+  "herz-ts-90-kv": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/herz-ts-90-kv.pdf s. 2 ('nickel plated with a white screw-cap'); foto bilder/herz-ts-90-kv.jpg visar vit hatt",
+    "kommentar": "Färgringar på insatserna (blå/grön/gul/vit) är inte hattar."
+  },
+  "oventrop-av9": {
+    "farger": [
+      "vit"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/oventrop-av9.jpg (tydlig vit hatt på AV 9-ventil); produktblad/oventrop-ventilunterteile.pdf anger ingen färg i text, bladets bilder är gråskala",
+    "kommentar": "Bara foto, ingen text. Gäller bara AV 9."
+  },
+  "oventrop-av6": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/oventrop-ventilunterteile.pdf (26 s., gemensamt blad): ingen hattfärg i text, bladets bilder är gråskala; inga bilder i bilder/ för denna ventil",
+    "kommentar": "Inget belägg. Bladet nämner 'Bauschutzkappe' (s. 26) utan färg."
+  },
+  "oventrop-a-rf": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/oventrop-ventilunterteile.pdf (26 s., gemensamt blad): ingen hattfärg i text, bladets bilder är gråskala; inga bilder i bilder/ för denna ventil",
+    "kommentar": "Inget belägg. Bladet nämner 'Bauschutzkappe' (s. 26) utan färg."
+  },
+  "oventrop-f": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/oventrop-ventilunterteile.pdf (26 s., gemensamt blad): ingen hattfärg i text, bladets bilder är gråskala; inga bilder i bilder/ för denna ventil",
+    "kommentar": "Inget belägg. Bladet nämner 'Bauschutzkappe' (s. 26) utan färg."
+  },
+  "divello-original-exact": {
+    "farger": [
+      "svart"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/divello-original-exact.pdf s. 1 (produktfoto, svart hatt på ventilen) och bilder/divello-original-exact.jpg",
+    "kommentar": "Bara foto, ingen färgtext i bladet."
+  },
+  "fluide-dn10": {
+    "farger": [
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/fluide-dn10.pdf s. 3 ('Demontera den orangefärgade skyddskåpan') och s. 4 ('orangefärgade skyddskåpan'); kv.json notering likaså",
+    "kommentar": "Bilderna i bilder/fluide-dn10*.jpg visar termostat/insats, ingen hatt, alltså ingen motsägelse."
+  },
+  "lindab-ttr-ttv": {
+    "farger": [
+      "orange",
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/lindab-ttr-ttv.pdf s. 1: texten 'En orange skyddshatt identifierar denna modell', men bladets färgfoton (TTR 65 °C och TTV) visar röd hatt",
+    "kommentar": "Text och foto säger emot varandra – båda färgerna anges så att ventilen inte döljs i filtret (B-55). bilder/lindab-ttr-ttv.jpg är svartvitt och visar ingen hatt."
+  },
+  "ventim-5950": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/ventim-5950.jpg (röd handratt); bladet s. 1 anger 'Ratt' i nylon utan färg",
+    "kommentar": "Handratt, ingen skyddshatt – rattens färg räknas som hattfärg (B-53)."
+  },
+  "siemens-vd": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/siemens-vd.pdf s. 1 ('Handomställningsratt / skyddskåpa medlevereras') och s. 2; ingen färg i text; blad-foto s. 1 visar ljus hatt",
+    "kommentar": "Reglerventil, ej tillämpligt. Ingen uttrycklig färg i bladet."
+  }
+}

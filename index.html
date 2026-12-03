@@ -11,15 +11,29 @@
 </head>
 <body>
   <section id="vy-galleri">
-    <header>
+    <header class="galleri-huvud">
       <h1>Ventiler</h1>
+    </header>
+    <div class="fast" id="fast">
+      <div class="sokrad" id="sokrad">
+        <div class="sokfalt">
+          <label for="sok" class="visuellt-dold">Sök ventil</label>
+          <input type="search" id="sok" placeholder="Sök märke, modell, art.nr…" aria-label="Sök ventil" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+          <button type="button" id="sok-rensa" class="sok-rensa" aria-label="Rensa sökning" hidden>&times;</button>
+        </div>
+        <button type="button" id="filterknapp" class="filterknapp" aria-expanded="false" aria-controls="filterpanel" hidden>Filter</button>
+      </div>
+      <div class="filterpanel" id="filterpanel" hidden></div>
+    </div>
+    <div class="filterblock" id="filterblock">
       <nav class="flikar" id="flikar" aria-label="Kategori">
         <button type="button" data-kategori="alla" aria-pressed="true">Alla</button>
         <button type="button" data-kategori="radiator" aria-pressed="false">Radiatorventiler</button>
         <button type="button" data-kategori="regler" aria-pressed="false">Reglerventiler</button>
       </nav>
       <nav class="flikar marken" id="marken" aria-label="Märke"></nav>
-    </header>
+      <nav class="flikar marken" id="farger" aria-label="Hattfärg" hidden></nav>
+    </div>
     <main>
       <p id="status">Laddar…</p>
       <div class="galleri" id="galleri"></div>
@@ -32,6 +46,7 @@
       <h2 id="visare-titel"></h2>
     </header>
     <main>
+      <section id="hatt-sektion" aria-label="Skyddshatt"></section>
       <section id="kv-sektion" aria-label="kv-värden"></section>
       <section id="foton" aria-label="Bilder" hidden></section>
       <section aria-label="Produktblad">

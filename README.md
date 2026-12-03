@@ -6,7 +6,9 @@ Publiceras via GitHub Pages: https://maishayrapetian-lab.github.io/Ventiler/
 
 ## Så fungerar den
 
-- Startvyn är ett bildgalleri med flikarna **Alla**, **Radiatorventiler** och **Reglerventiler**. Under varje bild står fabrikat och modell.
+- Startvyn är ett bildgalleri med flikarna **Alla**, **Radiatorventiler** och **Reglerventiler**. Under varje bild står fabrikat och modell, och om hattfärgen är känd en färgprick med färgnamnet. Under märkesraden finns en **färgrad** som filtrerar på skyddshattens färg (kombineras med kategori och märke; raden döljs om ingen ventil i urvalet har känd färg). När en färg är vald visas först ventilerna med den färgen och sedan, under rubriken "Färg okänd – kan också vara rätt", ventilerna där färgen saknas.
+- Överst finns ett **sökfält** (B-57) som söker i fabrikat, modell och id och, som noteringsträff, i källa och notering i kv-tabellerna och hattfärgsdatan (art.nr, alternativa namn m.m.). Skiftläge, mellanslag, bindestreck och punkter ignoreras ("ran" hittar RA-N, "ts90" hittar TS-90) och alla ord måste matcha. Sökningen gäller inom vald kategori, märke och färg; träffar i fabrikat/modell visas före träffar i noteringen (märkta "Träff i notering"). Ger filtren inga träffar men det finns träffar i alla, visas en knapp som nollställer filtren. Söktexten sparas som filtren tills fliken stängs.
+- Sökraden är fast överst (B-58). När man scrollat förbi flikraderna visas knappen **Filter (n)**, som fäller ut kategori-, märkes- och färgraderna under sökraden. Panelen stängs med knappen, Escape, tryck utanför, ett val i raderna eller när man scrollar tillbaka till toppen.
 - Tryck på ett kort så öppnas ventilvyn: kv-tabell överst, sedan foton (om fler än ett) och produktbladet (renderas med PDF.js, sida för sida när den kommer nära synfältet). Använd knappen **Tillbaka** eller telefonens bakåtgest för att komma tillbaka till galleriet; vald flik behålls.
 - Adressen blir `#ventil/<id>`, så en ventil kan länkas direkt.
 - PDF.js hämtas från cdnjs (version 3.11.174), så internetuppkoppling krävs för PDF-visningen.
@@ -18,6 +20,7 @@ Publiceras via GitHub Pages: https://maishayrapetian-lab.github.io/Ventiler/
 - `app.js` – logik: galleri, flikar, PDF-visare, hash-routing
 - `data/ventiler.json` – lista över alla ventiler
 - `data/kv.json` – kv-tabeller per ventil-id (valfri)
+- `data/hattfarg.json` – skyddshattens färg per ventil-id (valfri)
 - `bilder/` – ventilfoton (JPEG, max 1200 px)
 - `produktblad/` – produktblad som PDF
 - `docs/BESLUT.md` – beslutslogg
@@ -71,6 +74,24 @@ kv-värdena per förinställning ligger separat i `data/kv.json`, nycklade på v
 - Alla värden är strängar (svenskt decimalkomma). En tabell kan ha fler kolumner (t.ex. flera DN-storlekar); första kolumnen hålls fast vid sidscroll.
 - `granskad: false` ger en gul varning "Ej granskad – kontrollera mot produktbladet". Sätt `true` först när värdena kontrollerats mot produktbladet.
 - `kalla` och `notering` visas som liten text under tabellerna.
+
+### Hattfärg (`data/hattfarg.json`)
+
+Skyddshattens färg ligger separat i `data/hattfarg.json`, nycklad på ventilens `id`. Filen är valfri: saknas den, eller saknas ett id, eller är `farger` tom, är färgen **okänd** och inget visas på kortet eller i ventilvyn.
+
+```json
+{
+  "imi-eclipse": {
+    "farger": ["orange"],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-eclipse.pdf s. 1",
+    "kommentar": ""
+  }
+}
+```
+
+- `farger` är en lista med ord ur: vit, grå, svart, röd, orange, gul, grön, blå, brun (flera färger är tillåtna).
+- `sakerhet` anger hur färgen belagts (`text` eller `foto`). `kalla` och `kommentar` visas som liten text i ventilvyn.
 ## Testa lokalt
 
 Att öppna `index.html` direkt (file://) fungerar **inte**, eftersom webbläsaren blockerar `fetch()` av JSON-filen. Starta i stället en lokal server i projektmappen:

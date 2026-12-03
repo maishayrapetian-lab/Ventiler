@@ -10,8 +10,61 @@ let ventiler = [];
 let kv = {}; // { <id>: { granskad, kalla, notering, tabeller: [...] } }
 let kategori = "alla"; // vald flik, behålls när man går tillbaka från visaren
 let marke = "alla"; // vald märkesflik, behålls på samma sätt som kategori
+let farg = "alla"; // vald hattfärg, behålls på samma sätt som märke
+let hattfarg = {}; // { <id>: { farger: [...], sakerhet, kalla, kommentar } }
+let sok = ""; // söktext, sparas i sessionStorage som filtren
+let sokindex = {}; // { <id>: { prim: [...], sek: [...] } } normaliserade söktexter, byggs vid start
 let galleriScroll = 0;
 let franGalleri = false; // true om vi navigerade till visaren från galleriet inne i appen
+let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ventil-id)
+
+// ---- Sparat filter (sessionStorage – gäller bara tills fliken stängs) ----
+
+const KATEGORIER = ["alla", "radiator", "regler"];
+
+// Hattfärger: ordning = ordningen i färgraden. Namnet visas alltid bredvid pricken.
+const FARGER = {
+  vit: "#ffffff",
+  grå: "#9a9aa0",
+  svart: "#1d1d1f",
+  röd: "#d1242f",
+  orange: "#f08c00",
+  gul: "#ffd43b",
+  grön: "#2f9e44",
+  blå: "#1f6feb",
+  brun: "#8b5a2b",
+};
+
+function sparaTillstand() {
+  try {
+    sessionStorage.setItem("ventiler.kategori", kategori);
+    sessionStorage.setItem("ventiler.marke", marke);
+    sessionStorage.setItem("ventiler.farg", farg);
+    sessionStorage.setItem("ventiler.sok", sok);
+    sessionStorage.setItem("ventiler.scroll", String(Math.round(galleriScroll)));
+  } catch (err) { /* sessionStorage kan vara avstängt */ }
+}
+
+function lasTillstand() {
+  try {
+    const k = sessionStorage.getItem("ventiler.kategori");
+    if (KATEGORIER.includes(k)) kategori = k;
+    const m = sessionStorage.getItem("ventiler.marke");
+    if (m) marke = m; // ogiltigt märke faller tillbaka till "alla" i ritaMarken()
+    const f = sessionStorage.getItem("ventiler.farg");
+    if (f) farg = f; // ogiltig färg faller tillbaka till "alla" i ritaFarger()
+    const t = sessionStorage.getItem("ventiler.sok");
+    if (t) sok = t;
+    const s = Number(sessionStorage.getItem("ventiler.scroll"));
+    if (Number.isFinite(s) && s > 0) galleriScroll = s;
+  } catch (err) { /* sessionStorage kan vara avstängt */ }
+}
+
+// Spara galleriets scrollposition när sidan lämnas (bara om galleriet är synligt).
+window.addEventListener("pagehide", () => {
+  if (!vyGalleri.hidden) galleriScroll = window.scrollY;
+  sparaTillstand();
+});
 
 function el(tag, klass, text) {
   const e = document.createElement(tag);
@@ -50,56 +103,408 @@ function ritaMarken() {
   }
 }
 
-function ritaGalleri() {
-  ritaMarken();
-  const lista = ventiler.filter((v) =>
+// Kända hattfärger för en ventil (bara färgord vi har en kod för); tom lista = okänd.
+function hattfarger(v) {
+  const d = hattfarg[v.id];
+  if (!d || !Array.isArray(d.farger)) return [];
+  return d.farger.filter((f) => Object.prototype.hasOwnProperty.call(FARGER, f));
+}
+
+function versal(ord) {
+  return ord.charAt(0).toUpperCase() + ord.slice(1);
+}
+
+// Prick + namn; färgen är aldrig enda informationsbäraren.
+function fargEtikett(f) {
+  const e = el("span", "hatt-farg");
+  const prick = el("span", `prick${f === "vit" || f === "svart" ? " stark" : ""}`);
+  prick.style.background = FARGER[f];
+  prick.setAttribute("aria-hidden", "true");
+  e.append(prick, versal(f));
+  return e;
+}
+
+function urval() {
+  return ventiler.filter((v) =>
     (kategori === "alla" || v.kategori === kategori) &&
     (marke === "alla" || markesgrupp(v.fabrikat) === marke));
+}
+
+function ritaFarger() {
+  const forekommer = new Set(urval().flatMap(hattfarger));
+  if (farg !== "alla" && !forekommer.has(farg)) {
+    farg = "alla";
+    sparaTillstand();
+  }
+  const nav = $("farger");
+  nav.replaceChildren();
+  nav.hidden = forekommer.size === 0;
+  if (nav.hidden) return;
+  for (const f of ["alla", ...Object.keys(FARGER).filter((k) => forekommer.has(k))]) {
+    const knapp = el("button");
+    knapp.type = "button";
+    knapp.dataset.farg = f;
+    knapp.setAttribute("aria-pressed", String(f === farg));
+    if (f === "alla") knapp.textContent = "Alla färger";
+    else knapp.append(fargEtikett(f));
+    nav.append(knapp);
+  }
+}
+
+// ---- Sök (B-57) ----
+
+// Gemener och bara bokstäver/siffror kvar (å, ä, ö behålls): "RA-N" blir "ran", "V-exact" blir "vexact".
+function normalisera(text) {
+  return String(text === undefined || text === null ? "" : text)
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, "");
+}
+
+// Primärtext = fabrikat + modell (+ id). Sekundärtext = källa/notering/rubriker i kv.json och hattfarg.json.
+function byggSokindex() {
+  sokindex = {};
+  for (const v of ventiler) {
+    const sek = [];
+    const celler = [];
+    const k = kv[v.id];
+    if (k) {
+      sek.push(k.kalla, k.notering);
+      for (const t of Array.isArray(k.tabeller) ? k.tabeller : []) {
+        sek.push(t.rubrik);
+        if (Array.isArray(t.kolumner)) sek.push(...t.kolumner);
+        // Celler räknas bara för långa sökord (regel b, t.ex. RSK-nummer) så korta tal inte ger brus.
+        for (const r of Array.isArray(t.rader) ? t.rader : []) {
+          if (Array.isArray(r)) celler.push(...r);
+        }
+      }
+    }
+    const h = hattfarg[v.id];
+    if (h) sek.push(h.kalla, h.kommentar);
+    // Sekundärtext: ord delas på blanksteg och , ; : ( ) / ' " ” (inte på - eller .) och normaliseras;
+    // hela fälten sparas också normaliserade för långa sökord (t.ex. RSK-nummer skrivna med mellanslag).
+    const sekOrd = [];
+    const sekHela = [];
+    for (const t of sek) {
+      if (!t) continue;
+      for (const o of String(t).split(/[\s,;:()\/'"”]+/)) {
+        const n = normalisera(o);
+        if (n) sekOrd.push(n);
+      }
+      const h = normalisera(t);
+      if (h) sekHela.push(h);
+    }
+    for (const c of celler) {
+      const h = normalisera(c);
+      if (h) sekHela.push(h);
+    }
+    sokindex[v.id] = {
+      prim: [normalisera(`${v.fabrikat} ${v.modell}`), normalisera(v.id)],
+      sekOrd,
+      sekHela,
+    };
+  }
+}
+
+// Söktexten som lista av normaliserade ord; tom lista = ingen sökning.
+function sokord() {
+  return sok.split(/\s+/).map(normalisera).filter(Boolean);
+}
+
+// 0 = ingen träff, 1 = primärträff (fabrikat/modell), 2 = noteringsträff.
+function traffTyp(v, ord) {
+  const idx = sokindex[v.id];
+  if (!idx) return 0;
+  const iPrim = (o) => idx.prim.some((t) => t.includes(o));
+  if (ord.every(iPrim)) return 1;
+  const iSek = (o) => idx.sekOrd.some((w) => w.startsWith(o)) ||
+    (o.length >= 6 && idx.sekHela.some((t) => t.includes(o)));
+  const iNagon = (o) => iPrim(o) || iSek(o);
+  return ord.every(iNagon) ? 2 : 0;
+}
+
+function skapaKort(v, notering) {
+  const kort = el("button", "kort");
+  kort.type = "button";
+  const forsta = v.bilder && v.bilder[0];
+  if (forsta) {
+    const bild = el("img");
+    bild.src = forsta;
+    bild.alt = titel(v);
+    bild.loading = "lazy";
+    kort.append(bild);
+  } else {
+    kort.append(el("div", "bildplats", "Bild saknas"));
+  }
+  kort.append(el("span", "", titel(v)));
+  const farger = hattfarger(v);
+  if (farger.length) {
+    const rad = el("div", "hatt-rad");
+    for (const f of farger) rad.append(fargEtikett(f));
+    kort.append(rad);
+  }
+  if (notering) kort.append(el("div", "liten traff", "Träff i notering"));
+  kort.addEventListener("click", () => {
+    galleriScroll = window.scrollY;
+    franGalleri = true;
+    meddelande = "";
+    sparaTillstand();
+    location.hash = `#ventil/${encodeURIComponent(v.id)}`;
+  });
+  return kort;
+}
+
+function ritaGalleri() {
+  ritaMarken();
+  ritaFarger();
+  const ord = sokord();
+  const traff = {};
+  let lista = urval();
+  if (ord.length) {
+    lista = lista.filter((v) => {
+      traff[v.id] = traffTyp(v, ord);
+      return traff[v.id] > 0;
+    });
+  }
+  // Primärträffar före noteringsträffar; övrig ordning = ventiler.json.
+  const sortera = (arr) => (ord.length
+    ? arr.filter((v) => traff[v.id] === 1).concat(arr.filter((v) => traff[v.id] === 2))
+    : arr);
+  let kanda = lista;
+  let okanda = [];
+  if (farg !== "alla") {
+    kanda = lista.filter((v) => hattfarger(v).includes(farg));
+    okanda = lista.filter((v) => hattfarger(v).length === 0);
+  }
+  kanda = sortera(kanda);
+  okanda = sortera(okanda);
   const galleri = $("galleri");
   galleri.replaceChildren();
-  for (const v of lista) {
-    const kort = el("button", "kort");
-    kort.type = "button";
-    const forsta = v.bilder && v.bilder[0];
-    if (forsta) {
-      const bild = el("img");
-      bild.src = forsta;
-      bild.alt = titel(v);
-      bild.loading = "lazy";
-      kort.append(bild);
-    } else {
-      kort.append(el("div", "bildplats", "Bild saknas"));
-    }
-    kort.append(el("span", "", titel(v)));
-    kort.addEventListener("click", () => {
-      galleriScroll = window.scrollY;
-      franGalleri = true;
-      location.hash = `#ventil/${encodeURIComponent(v.id)}`;
-    });
-    galleri.append(kort);
+  for (const v of kanda) galleri.append(skapaKort(v, traff[v.id] === 2));
+  if (okanda.length) {
+    galleri.append(el("h2", "galleri-rubrik", "Färg okänd – kan också vara rätt"));
+    for (const v of okanda) galleri.append(skapaKort(v, traff[v.id] === 2));
   }
-  $("status").hidden = lista.length > 0;
-  if (!lista.length) $("status").textContent = "Inga ventiler i den här kategorin.";
+  const antal = kanda.length + okanda.length;
+  const status = $("status");
+  status.hidden = !meddelande && antal > 0;
+  if (meddelande) status.textContent = meddelande;
+  else if (!antal && ord.length) {
+    const iAlla = ventiler.filter((v) => traffTyp(v, ord) > 0).length;
+    if (iAlla) {
+      status.textContent = "Inga träffar med valda filter.";
+      const knapp = el("button", "", `Visa ${iAlla} ${iAlla === 1 ? "träff" : "träffar"} i alla`);
+      knapp.type = "button";
+      knapp.addEventListener("click", () => {
+        kategori = "alla";
+        marke = "alla";
+        farg = "alla";
+        galleriScroll = 0;
+        sparaTillstand();
+        ritaGalleri();
+        skrollaTillGalleri();
+      });
+      status.append(knapp);
+    } else {
+      status.textContent = `Inga ventiler matchar ”${sok.trim()}”.`;
+    }
+  } else if (!antal) status.textContent = "Inga ventiler i den här kategorin.";
   for (const knapp of document.querySelectorAll("#flikar button")) {
     knapp.setAttribute("aria-pressed", String(knapp.dataset.kategori === kategori));
   }
+  uppdateraFilterknapp();
 }
+
+// ---- Sökfält och fast huvud (B-58) ----
+
+const sokFalt = $("sok");
+const filterKnapp = $("filterknapp");
+const filterPanel = $("filterpanel");
+const filterBlock = $("filterblock");
+let panelOppen = false;
+
+// Antal filter (kategori/märke/färg) som inte är "alla".
+function uppdateraFilterknapp() {
+  const n = [kategori, marke, farg].filter((x) => x !== "alla").length;
+  filterKnapp.textContent = n ? `Filter (${n})` : "Filter";
+  $("sok-rensa").hidden = sok === "";
+}
+
+// Flyttar de tre flikraderna mellan sin vanliga plats och panelen; sidscrollen i raderna bevaras.
+function flyttaRader(till) {
+  const rader = [$("flikar"), $("marken"), $("farger")];
+  const scroll = rader.map((r) => r.scrollLeft);
+  till.append(...rader);
+  rader.forEach((r, i) => { r.scrollLeft = scroll[i]; });
+}
+
+function oppnaPanel() {
+  if (panelOppen) return;
+  panelOppen = true;
+  filterBlock.style.minHeight = `${filterBlock.offsetHeight}px`; // håller platsen så att sidan inte hoppar
+  flyttaRader(filterPanel);
+  filterPanel.hidden = false;
+  filterKnapp.setAttribute("aria-expanded", "true");
+}
+
+function stangPanel() {
+  if (!panelOppen) return;
+  panelOppen = false;
+  flyttaRader(filterBlock);
+  filterBlock.style.minHeight = "";
+  filterPanel.hidden = true;
+  filterKnapp.setAttribute("aria-expanded", "false");
+}
+
+filterKnapp.addEventListener("click", () => {
+  if (panelOppen) stangPanel();
+  else oppnaPanel();
+});
+
+document.addEventListener("click", (e) => {
+  if (!panelOppen) return;
+  if (e.target.closest && e.target.closest("#filterpanel, #filterknapp")) return;
+  stangPanel();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && panelOppen) {
+    stangPanel();
+    filterKnapp.focus();
+  }
+});
+
+// Visa knappen "Filter" först när flikraderna har scrollat ut under den fasta raden.
+let filterObs = null;
+function observeraFilterblock() {
+  if (!("IntersectionObserver" in window)) {
+    filterKnapp.hidden = false; // utan IntersectionObserver: knappen alltid synlig
+    return;
+  }
+  if (filterObs) filterObs.disconnect();
+  const hojd = $("sokrad").offsetHeight;
+  filterObs = new IntersectionObserver((poster) => {
+    const synlig = poster[poster.length - 1].isIntersecting;
+    filterKnapp.hidden = synlig;
+    if (synlig) stangPanel(); // tillbaka vid toppen: raderna visas på sin vanliga plats
+  }, { rootMargin: `-${hojd}px 0px 0px 0px` });
+  filterObs.observe(filterBlock);
+}
+window.addEventListener("resize", observeraFilterblock);
+
+// Lätt skugga/kantlinje när den fasta raden har "fastnat".
+window.addEventListener("scroll", () => {
+  $("fast").classList.toggle("fastnat", !vyGalleri.hidden && $("fast").getBoundingClientRect().top < 1);
+}, { passive: true });
+
+// Om galleriet är nedscrollat förbi sin början: scrolla så att träfflistan börjar precis under fasta raden.
+function skrollaTillGalleri() {
+  const mal = document.querySelector("#vy-galleri main").getBoundingClientRect().top + window.scrollY - $("sokrad").offsetHeight;
+  if (window.scrollY > mal) window.scrollTo(0, Math.max(0, mal));
+}
+
+function andraSok(text) {
+  sok = text;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  ritaGalleri();
+  skrollaTillGalleri();
+}
+
+sokFalt.addEventListener("input", () => {
+  stangPanel();
+  andraSok(sokFalt.value);
+});
+sokFalt.addEventListener("focus", stangPanel);
+sokFalt.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && sokFalt.value) {
+    sokFalt.value = "";
+    andraSok("");
+  } else if (e.key === "Enter") {
+    sokFalt.blur(); // stänger tangentbordet
+  }
+});
+$("sok-rensa").addEventListener("click", () => {
+  sokFalt.value = "";
+  andraSok("");
+  sokFalt.focus();
+});
 
 $("flikar").addEventListener("click", (e) => {
   const knapp = e.target.closest("button[data-kategori]");
   if (!knapp) return;
   kategori = knapp.dataset.kategori;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  stangPanel();
   ritaGalleri();
+  window.scrollTo(0, 0);
 });
 
 $("marken").addEventListener("click", (e) => {
   const knapp = e.target.closest("button[data-marke]");
   if (!knapp) return;
   marke = knapp.dataset.marke;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  const radScroll = $("marken").scrollLeft; // märkesraden behåller sin sidscroll
+  const fargScroll = $("farger").scrollLeft;
+  stangPanel();
   ritaGalleri();
+  $("marken").scrollLeft = radScroll;
+  $("farger").scrollLeft = fargScroll;
+  window.scrollTo(0, 0);
 });
 
+$("farger").addEventListener("click", (e) => {
+  const knapp = e.target.closest("button[data-farg]");
+  if (!knapp) return;
+  farg = knapp.dataset.farg;
+  meddelande = "";
+  galleriScroll = 0;
+  sparaTillstand();
+  const radScroll = $("marken").scrollLeft;
+  const fargScroll = $("farger").scrollLeft; // färgraden behåller sin sidscroll
+  stangPanel();
+  ritaGalleri();
+  $("marken").scrollLeft = radScroll;
+  $("farger").scrollLeft = fargScroll;
+  window.scrollTo(0, 0);
+});
+
+// ---- Hattfärg i ventilvyn ----
+
+function ritaHatt(v) {
+  const sek = $("hatt-sektion");
+  sek.replaceChildren();
+  const farger = hattfarger(v);
+  if (!farger.length) return;
+  const rad = el("p", "hatt-vy", "Skyddshatt: ");
+  for (const f of farger) rad.append(fargEtikett(f));
+  sek.append(rad);
+  const d = hattfarg[v.id];
+  if (d.kalla) sek.append(el("p", "liten", `Källa: ${d.kalla}`));
+  if (d.kommentar) sek.append(el("p", "liten", d.kommentar));
+}
+
 // ---- kv-sektion ----
+
+// Textkolumn: kolumn (utom första) där minst hälften av de ifyllda cellerna är längre än 14 tecken.
+const TEXT_MINLANGD = 14;
+function arTextkolumn(rader, i) {
+  const celler = rader.map((r) => r[i]).filter((c) => typeof c === "string" && c.trim() !== "");
+  if (!celler.length) return false;
+  return celler.filter((c) => c.length > TEXT_MINLANGD).length * 2 >= celler.length;
+}
+
+function vaxlaRad(tr) {
+  const tbody = tr.parentElement;
+  const redanVald = tr.classList.contains("vald");
+  for (const r of tbody.querySelectorAll("tr.vald")) r.classList.remove("vald");
+  if (!redanVald) tr.classList.add("vald");
+}
 
 function ritaKv(v) {
   const sek = $("kv-sektion");
@@ -120,31 +525,45 @@ function ritaKv(v) {
     if (t.rubrik) block.append(el("h3", "", t.rubrik));
     const ram = el("div", "tabell-ram");
     const tabell = el("table", "kv-tabell");
+    const rader = Array.isArray(t.rader) ? t.rader.filter(Array.isArray) : [];
+    const textkol = new Set();
+    const antalKol = Math.max(0, ...rader.map((r) => r.length), Array.isArray(t.kolumner) ? t.kolumner.length : 0);
+    for (let i = 1; i < antalKol; i++) if (arTextkolumn(rader, i)) textkol.add(i);
     if (Array.isArray(t.kolumner) && t.kolumner.length) {
       const thead = el("thead");
       const tr = el("tr");
-      for (const k of t.kolumner) {
-        const th = el("th", "", k);
+      t.kolumner.forEach((k, i) => {
+        const th = el("th", textkol.has(i) ? "text" : "", k);
         th.scope = "col";
         tr.append(th);
-      }
+      });
       thead.append(tr);
       tabell.append(thead);
     }
     const tbody = el("tbody");
-    for (const rad of Array.isArray(t.rader) ? t.rader : []) {
+    for (const rad of rader) {
       const tr = el("tr");
+      tr.tabIndex = 0;
       rad.forEach((cell, i) => {
         if (i === 0) {
           const th = el("th", "", cell);
           th.scope = "row";
           tr.append(th);
         } else {
-          tr.append(el("td", "", cell));
+          tr.append(el("td", textkol.has(i) ? "text" : "", cell));
         }
       });
       tbody.append(tr);
     }
+    tbody.addEventListener("click", (e) => {
+      const tr = e.target.closest("tr");
+      if (tr && tbody.contains(tr)) vaxlaRad(tr);
+    });
+    tbody.addEventListener("keydown", (e) => {
+      if ((e.key !== "Enter" && e.key !== " ") || e.target.tagName !== "TR") return;
+      e.preventDefault();
+      vaxlaRad(e.target);
+    });
     tabell.append(tbody);
     ram.append(tabell);
     block.append(ram);
@@ -306,6 +725,7 @@ async function visaPdf(v) {
 
 function visaVentil(v) {
   $("visare-titel").textContent = titel(v);
+  ritaHatt(v);
   ritaKv(v);
   ritaFoton(v);
   visaPdf(v);
@@ -317,6 +737,8 @@ function route() {
   const m = location.hash.match(/^#ventil\/(.+)$/);
   const v = m && ventiler.find((x) => x.id === decodeURIComponent(m[1]));
   if (v) {
+    meddelande = "";
+    stangPanel();
     vyGalleri.hidden = true;
     vyVisare.hidden = false;
     window.scrollTo(0, 0);
@@ -324,6 +746,12 @@ function route() {
   } else {
     stoppPdf();
     franGalleri = false;
+    if (m) {
+      // Okänt ventil-id: visa galleriet med förklaring och ta bort den ogiltiga hashen.
+      meddelande = "Ventilen hittades inte.";
+      history.replaceState(null, "", location.pathname + location.search);
+      ritaGalleri();
+    }
     vyVisare.hidden = true;
     vyGalleri.hidden = false;
     window.scrollTo(0, galleriScroll);
@@ -331,9 +759,13 @@ function route() {
 }
 
 $("tillbaka").addEventListener("click", () => {
-  // Bara om vi kom från galleriet inne i appen går vi bak i historiken; annars (direktlänk) töm hashen.
+  // Bara om vi kom från galleriet inne i appen går vi bak i historiken; annars (direktlänk/omladdning)
+  // ersätter vi historikposten så att bakåtgesten inte hamnar på ventilen igen.
   if (franGalleri) history.back();
-  else location.hash = "";
+  else {
+    history.replaceState(null, "", location.pathname + location.search);
+    route(); // replaceState utlöser inte hashchange
+  }
 });
 
 window.addEventListener("hashchange", route);
@@ -352,19 +784,25 @@ async function hamtaJson(url, krav) {
 
 async function start() {
   try {
-    const [lista, kvData] = await Promise.all([
+    const [lista, kvData, hattData] = await Promise.all([
       hamtaJson("data/ventiler.json", true),
       hamtaJson("data/kv.json", false),
+      hamtaJson("data/hattfarg.json", false),
     ]);
     ventiler = lista;
     kv = kvData && typeof kvData === "object" ? kvData : {};
+    hattfarg = hattData && typeof hattData === "object" ? hattData : {};
   } catch (err) {
     console.error(err);
     $("status").className = "fel";
     $("status").textContent = "Kunde inte läsa in ventillistan.";
     return;
   }
+  lasTillstand();
+  byggSokindex();
+  sokFalt.value = sok;
   ritaGalleri();
+  observeraFilterblock();
   route();
 }
 

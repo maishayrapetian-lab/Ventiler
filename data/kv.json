@@ -7799,5 +7799,123 @@
         ]
       }
     ]
+  },
+  "fluide-dn10": {
+    "granskad": true,
+    "kalla": "produktblad/fluide-dn10.pdf (Epecon, november 2024), s. 3 (förinställningsområde och kvs), s. 4 (inställningsvärden), s. 5 (förinställningsdiagram)",
+    "notering": "P-band 2 °C (2 K). Lös ventil = ventil monterad med böj eller nippel i radiatorn (diagrammet s. 5); i koppel = ventil i koppel. Förinställning: ta av den orange skyddskåpan, sätt förinställningsverktyget (art 529014) över packboxen/kranshjulet med ursparingen (A) över den vita indikeringen (B) och vrid tills inställningsvärdet på ratten (C) står mot jacket (D) på ventilhuset. Kontrollera att den vita markeringen (B) står mot inställningsvärdet (E). Max differenstryck 0,6 bar; för att undvika ljud högst 0,2 bar (20 kPa). Max drifttryck 10 bar, max 120 °C. Fluide har utgått ur Epecons sortiment men reservdelar finns: packbox 529015 (byts utan avtappning, verktyg 529027), ventilinsats 3/8\" 529016 (kräver avtappning) och termostat 520029 (gänga M28 × 1,5), som ersätter äldre termostater med Epecon-logga. Obs: även IMI Eclipse har orange skyddshatt.",
+    "tabeller": [
+      {
+        "rubrik": "DN10: inställningsvärde → kv (m³/h vid 1 bar), P-band 2 K",
+        "kolumner": [
+          "Inst.värde",
+          "I koppel DN10",
+          "Lös ventil DN10"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,025",
+            "0,025"
+          ],
+          [
+            "1,25",
+            "0,032",
+            "0,032"
+          ],
+          [
+            "1,5",
+            "0,04",
+            "0,042"
+          ],
+          [
+            "1,75",
+            "0,053",
+            "0,055"
+          ],
+          [
+            "2",
+            "0,068",
+            "0,07"
+          ],
+          [
+            "2,5",
+            "0,09",
+            "0,095"
+          ],
+          [
+            "3",
+            "0,12",
+            "0,12"
+          ],
+          [
+            "3,5",
+            "0,15",
+            "0,15"
+          ],
+          [
+            "4",
+            "0,18",
+            "0,185"
+          ],
+          [
+            "5",
+            "0,23",
+            "0,26"
+          ],
+          [
+            "6",
+            "0,29",
+            "0,3"
+          ],
+          [
+            "7",
+            "0,35",
+            "0,36"
+          ],
+          [
+            "8",
+            "0,38",
+            "0,4"
+          ],
+          [
+            "9",
+            "0,42",
+            "0,455"
+          ],
+          [
+            "10",
+            "0,45",
+            "0,5"
+          ],
+          [
+            "kvs (fullt öppen)",
+            "0,72",
+            "0,78"
+          ]
+        ]
+      },
+      {
+        "rubrik": "Inställningsverktyg",
+        "kolumner": [
+          "",
+          "Värde"
+        ],
+        "rader": [
+          [
+            "Skyddskåpa",
+            "Orange – tas av före inställning"
+          ],
+          [
+            "Verktyg",
+            "Förinställningsverktyg Fluide, art 529014 (två utföranden, passar samma ventiler)"
+          ],
+          [
+            "Avläsning",
+            "Inställningsvärde 1–10 på verktygets ratt mot jacket på ventilhuset; kv enligt tabellen ovan"
+          ]
+        ]
+      }
+    ]
   }
 }

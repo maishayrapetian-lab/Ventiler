@@ -56,6 +56,70 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-60 (2026-12-03):** Sessionen avslutas här. **Offline-läge** ligger kvar som framtida förslag. Det innebär en service worker, PDF.js som lokal fil (ändrar B-10) och cache av produktblad som redan har öppnats. Öppen fråga till användaren: bekräfta att ventilen på Fluide-kortets huvudbild (äldre Epecon-termostat) är en Fluide-ventil. *Användarens val.*
+
+**B-59 (2026-12-03):** Sökfältet och det kompakta fasta huvudet är byggda och testade i mobilvy. Claude skärpte matchningen i noteringarna, eftersom delsträngar gav brus ("ran" gav 55 kort, nu 7).
+- **Fabrikat och modell:** matchar som delsträng, som förut.
+- **Noteringar och källor:** sökordet måste vara början av ett ord. Orden delas på blanksteg och skiljetecken men inte på bindestreck eller punkt, så "RA-N" blir ett ord.
+- **Sökord på minst 6 tecken:** matchar även som delsträng i hela noteringen och i tabellcellerna. Därför hittar "4806103" RSK 480 61 03.
+- **Exempel:** "ts90" ger 4 Herz-kort, "529014" ger Fluide, "henrad" ger 4360/4361 och "fv5" ger MMA FV-korten.
+
+**B-58 (2026-12-03):** Överst i galleriet ligger en **kompakt fast rad med sökfältet och knappen "Filter (n)"**, där n är antalet valda filter. När man är högst upp syns flikraderna som förut. När man har scrollat ned fäller knappen ut kategori-, märkes- och färgraderna under den fasta raden. *Användarens val (alternativ 1).*
+
+Claude har valt följande detaljer:
+- **Sökningen och filtren:** sökningen gäller inom valda filter. Ger den inga träffar där men träffar utan filter, visas en knapp som visar dem och nollställer filtren.
+- **Matchning:**
+  - Skiftläge, mellanslag, bindestreck och punkter ignoreras, så "ran" hittar "RA-N" och "ts90" hittar "TS-90".
+  - Flera ord måste alla matcha.
+- **Sortering och märkning:**
+  - Med färgfilter gäller först färggrupperingen (B-51) och därefter träfftypen (B-57).
+  - Kort som bara träffas via noteringen märks "Träff i notering".
+- **Sparat tillstånd:** söktexten sparas i `sessionStorage` som filtren (B-47).
+
+**B-57 (2026-12-03):** Sökfältet söker i fabrikat och modell, och dessutom i källa och notering från kv-tabellen och hattfärgen. Där står bland annat art.nr, RSK-nummer och alternativa namn. Träffar i fabrikat och modell visas före träffar i noteringarna. *Användarens val.*
+
+**B-56 (2026-12-03):** Nästa förslag är **sökfält och fäst flikrad**. Utformningen bestäms genom intervju. Offline-läget ligger kvar som framtida förslag. *Användarens val.*
+
+**B-55 (2026-12-03):** Hattfärgerna är granskade och inlagda i `data/hattfarg.json`. 50 av 77 ventiler har en belagd färg, 33 ur bladens text och 17 ur foton. 27 är okända.
+- **Granskning:** en oberoende agent kontrollerade alla 44 färger i utkastet. 40 bekräftades, ingen var fel och 4 var tolkningsfall. Dessutom gjordes stickprov på 18 okända.
+- **Konflikt mellan text och foto ger båda färgerna**, så att ventilen aldrig döljs i filtret. Det är användarens val för Lindab TTR/TTV (text orange, bladets foton röda). Claude har tillämpat samma princip på Herz TS-90-V (text "black screw cap", foto röd hatt), som därför får svart och röd.
+- **IMI Heimeier 4340** blir vit. Användaren bekräftar att den vita hatten på det egna fotot satt på 4340-insatsen.
+- **Handrattar (B-53):** RVO-1 blir vit, Ventim 5950 röd och Radiett/Renovett vit, grå och svart (äldre rattar enligt bladet s. 13–20).
+- **Nyanser (B-54):** Flamingo (laxrosa) blir röd, Honeywell V2000VS (beige) vit, FVRe (turkos på foto) grön och VHS-UN (gulorange) gul.
+- **Flowrett/Tworett/TA-UNI** behåller svart och röd. RVO med vit handratt har ett eget kort och räknas inte där.
+- **Danfoss RA-U** har fått textkälla: bladet s. 1, "den gule beskyttelseshætte".
+
+**B-54 (2026-12-03):** En hatt i en nyans utanför färgorden får **närmaste grundfärg**, och den verkliga nyansen står i kommentaren: laxrosa/korall blir röd, beige blir vit, turkos blir grön och gulorange blir gul. Det håller färgraden kort. *Användarens val.*
+
+**B-53 (2026-12-03):** Ventiler som har en fast **handratt** (vred) i stället för skyddshatt får rattens färg som hattfärg. Det gäller t.ex. IMI TA RVO-1, Radiett/Renovett och Ventim 5950. Kommentaren anger att det är en handratt. Finns flera utföranden med olika rattfärg listas alla belagda färger. *Användarens val.*
+
+**B-52 (2026-12-03):** Hattfärgen visas också **överst i ventilvyn**, som "Skyddshatt: Orange" med prick, och med källan i liten text. *Användarens val.* Datamodellen är Claudes val och följer B-25: färgerna ligger i en egen fil, `data/hattfarg.json`. Nyckeln är ventil-id och värdet har `farger` (lista av vit/grå/svart/röd/orange/gul/grön/blå/brun), `sakerhet` (text/foto), `kalla` och `kommentar`. Saknas id eller är listan tom räknas färgen som okänd. Filen är valfri, precis som kv.json. Det valda färgfiltret sparas i `sessionStorage` som de andra flikarna (B-47).
+
+**B-51 (2026-12-03):** När galleriet filtreras på en hattfärg visas först ventilerna med den färgen. Därefter, under rubriken "Färg okänd – kan också vara rätt", visas ventiler utan belagd färg. Ventiler med en annan, känd färg döljs. Så missar man aldrig rätt ventil bara för att dess färg saknas. *Användarens val.*
+
+**B-50 (2026-12-03):** Hattfärgerna tas fram på samma sätt som kv-granskningen i B-27/B-37. Agenter läser ut färgen ur produktblad och foton och anger en källa per ventil. En annan agent kontrollerar sedan oberoende. Bara färger som går att belägga i en källa sätts; övriga blir "okänd". Avvikelser och tolkningsfrågor tas upp med användaren en i taget. *Användarens val.*
+
+**B-49 (2026-12-03):** Hattfärgen visas på två sätt. Varje kort får en **färgprick med färgnamnet**. En **rad med färgknappar filtrerar galleriet**, i kombination med kategori- och märkesflikarna. *Användarens val (alternativ 1).*
+
+**B-48 (2026-12-03):** Efter navigeringsbuggarna tas **hattfärg på korten** fram. Det bygger vidare på B-43. Utformningen bestäms genom intervju. *Användarens val* framför sökfält och offline-läge, som ligger kvar som framtida förslag.
+
+**B-47 (2026-12-03):** Efter kv-vyn rättas **navigeringsbuggarna**. Det är användarens val.
+- **Tillbaka efter direktlänk eller omladdning:** knappen ersätter historikposten i stället för att lägga till en ny, så att telefonens bakåtgest inte hamnar på ventilen igen.
+- **Vald flik och vald märkesflik:** sparas i `sessionStorage` och finns kvar efter omladdning, även när mobilwebbläsaren har kastat sidan. De nollställs när en ny flik öppnas. Valet av `sessionStorage` framför `localStorage` är Claudes: appen ska inte öppna med ett gammalt märkesfilter nästa dag.
+- **Okänt ventil-id:** ger galleriet med texten "Ventilen hittades inte".
+- **Byte av flik:** listan börjar överst.
+
+**B-46 (2026-12-03):** Den läsbarare kv-vyn får två ändringar. Användaren valde bort fast kolumnrubrik, ihopfällda noteringar och snabblänkar.
+1. **Markera rad vid tryck.** Ett tryck på en rad i en kv-tabell färgar hela raden, inklusive den fasta första kolumnen. Ett tryck på samma rad avmarkerar den, och ett tryck på en annan rad flyttar markeringen. Varje tabell har högst en markerad rad.
+2. **Textceller radbryts.** Långa textvärden, t.ex. i verktygstabellerna, radbryts och vänsterjusteras i stället för att klippas av. Sifferceller ser ut som förut.
+
+**B-45 (2026-12-03):** En sajtgranskning i mobilvy gav fem förslag: läsbarare kv-vy, sökfält med fäst flikrad, offline-läge, hattfärg på korten och små navigeringsbuggar. Användaren valde att **börja med läsbarare kv-vy**. De andra förslagen tas upp en i taget efteråt. Granskningen fann också att textceller i kv-tabellerna inte radbryts, så att värdet klipps av i mobilen (t.ex. verktygstabellerna för MMA FV och Fluide). Det felet ingår i detta förslag.
+
+**B-44 (2026-12-03):** Ny ventil **Fluide DN10 (Epecon)** läggs in under Radiatorventiler, med id `fluide-dn10` och en egen märkesflik "Fluide". Underlaget är Epecons blad "Reservdelar och tillbehör till ventiler av fabrikat Fluide" (nov 2024). Användaren bad om det.
+- **Ett kort med en kv-tabell:** tabellen har två kolumner, *I koppel DN10* och *Lös ventil DN10* (lös ventil = monterad med böj eller nippel i radiatorn). Inställningsvärdena är 1–10 och kvs är 0,72 respektive 0,78, vid P-band 2 K. Under tabellen finns verktygstabellen: orange skyddskåpa, förinställningsverktyg art 529014.
+- **Bilder:** bladet har inget foto av själva ventilen. Huvudbilden är därför en äldre Epecon-termostat monterad på ventilen. Därefter kommer den andra äldre termostaten, linjeteckningen med verktyget (s. 3), verktyget 529014 och ventilinsatsen 529016. Texten "UTGÅTT" (som gällde termostaterna) är bortretuscherad. *Antagande att bekräfta:* ventilen på huvudbilden är en Fluide-ventil.
+- **Granskning:** tabellen är kontrollerad siffra för siffra mot tabellen på s. 4 (text och bild), mot båda diagrammen på s. 5 och av en oberoende agent. Alla värden stämmer exakt, så tabellen är satt till `granskad: true` enligt förfarandet i B-27/B-37.
+
 **B-43 (2026-11-05):** På MMA FV-korten ska galleribilden visa ventilen tillsammans med skyddsratten ("hatten") i rätt färg, eftersom färgen visar vilken serie och vilket verktyg som gäller. Det är användarens önskemål. Grå hatt = FV/FVXR (förinställningsbar), grön = FVRe.
 - **Bilder:** FV äldre och FVXR har fått en grå hatt monterad i bilden. Hatten är urklippt ur FV-bladets foto och tonen neutraliserad till grå, eftersom bladen bekräftar att den är grå.
 - **Tabeller:** verktygstabellerna har fått raden "Skyddsratt (hatt)".

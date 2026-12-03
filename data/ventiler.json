@@ -72,6 +72,7 @@
   {"id":"oventrop-a-rf","kategori":"radiator","fabrikat":"Oventrop","modell":"A / RF + Combi","bilder":[],"produktblad":"produktblad/oventrop-ventilunterteile.pdf"},
   {"id":"oventrop-f","kategori":"radiator","fabrikat":"Oventrop","modell":"F (fjärrvärme)","bilder":[],"produktblad":"produktblad/oventrop-ventilunterteile.pdf"},
   {"id":"divello-original-exact","kategori":"radiator","fabrikat":"Divello","modell":"Original Exact","bilder":["bilder/divello-original-exact.jpg"],"produktblad":"produktblad/divello-original-exact.pdf"},
+  {"id":"fluide-dn10","kategori":"radiator","fabrikat":"Fluide","modell":"DN10 koppel / lös ventil (Epecon)","bilder":["bilder/fluide-dn10.jpg","bilder/fluide-dn10-2.jpg","bilder/fluide-dn10-3.jpg","bilder/fluide-dn10-4.jpg","bilder/fluide-dn10-5.jpg"],"produktblad":"produktblad/fluide-dn10.pdf"},
   {"id":"lindab-ttr-ttv","kategori":"regler","fabrikat":"Lindab","modell":"TTR/TTV","bilder":["bilder/lindab-ttr-ttv.jpg"],"produktblad":"produktblad/lindab-ttr-ttv.pdf"},
   {"id":"ventim-5950","kategori":"regler","fabrikat":"Ventim","modell":"5950","bilder":["bilder/ventim-5950.jpg"],"produktblad":"produktblad/ventim-5950.pdf"},
   {"id":"siemens-vd","kategori":"regler","fabrikat":"Siemens","modell":"VD1..CLC","bilder":[],"produktblad":"produktblad/siemens-vd.pdf"}
