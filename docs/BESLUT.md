@@ -56,6 +56,11 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-44 (2026-12-03):** Ny ventil **Fluide DN10 (Epecon)** läggs in under Radiatorventiler, med id `fluide-dn10` och en egen märkesflik "Fluide". Underlaget är Epecons blad "Reservdelar och tillbehör till ventiler av fabrikat Fluide" (nov 2024). Användaren bad om det.
+- **Ett kort med en kv-tabell:** tabellen har två kolumner, *I koppel DN10* och *Lös ventil DN10* (lös ventil = monterad med böj eller nippel i radiatorn). Inställningsvärdena är 1–10 och kvs är 0,72 respektive 0,78, vid P-band 2 K. Under tabellen finns verktygstabellen: orange skyddskåpa, förinställningsverktyg art 529014.
+- **Bilder:** bladet har inget foto av själva ventilen. Huvudbilden är därför en äldre Epecon-termostat monterad på ventilen. Därefter kommer den andra äldre termostaten, linjeteckningen med verktyget (s. 3), verktyget 529014 och ventilinsatsen 529016. Texten "UTGÅTT" (som gällde termostaterna) är bortretuscherad. *Antagande att bekräfta:* ventilen på huvudbilden är en Fluide-ventil.
+- **Granskning:** tabellen är kontrollerad siffra för siffra mot tabellen på s. 4 (text och bild), mot båda diagrammen på s. 5 och av en oberoende agent. Alla värden stämmer exakt, så tabellen är satt till `granskad: true` enligt förfarandet i B-27/B-37.
+
 **B-43 (2026-11-05):** På MMA FV-korten ska galleribilden visa ventilen tillsammans med skyddsratten ("hatten") i rätt färg, eftersom färgen visar vilken serie och vilket verktyg som gäller. Det är användarens önskemål. Grå hatt = FV/FVXR (förinställningsbar), grön = FVRe.
 - **Bilder:** FV äldre och FVXR har fått en grå hatt monterad i bilden. Hatten är urklippt ur FV-bladets foto och tonen neutraliserad till grå, eftersom bladen bekräftar att den är grå.
 - **Tabeller:** verktygstabellerna har fått raden "Skyddsratt (hatt)".
