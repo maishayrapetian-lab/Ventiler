@@ -79,6 +79,15 @@ h1 {
   border-color: var(--accent-bg);
 }
 
+/* Kategorirad: radbryts på smal skärm så att alla fyra flikar syns */
+#flikar {
+  flex-wrap: wrap;
+}
+
+#flikar button {
+  flex: 1 1 auto;
+}
+
 /* Märkesrad: en rad, sidledes scrollbar */
 .flikar.marken {
   margin-top: 0.5rem;

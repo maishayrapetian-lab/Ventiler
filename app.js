@@ -20,7 +20,7 @@ let meddelande = ""; // engångsmeddelande överst i galleriet (t.ex. okänt ven
 
 // ---- Sparat filter (sessionStorage – gäller bara tills fliken stängs) ----
 
-const KATEGORIER = ["alla", "radiator", "regler"];
+const KATEGORIER = ["alla", "radiator", "regler", "tryckoberoende"];
 
 // Hattfärger: ordning = ordningen i färgraden. Namnet visas alltid bredvid pricken.
 const FARGER = {

@@ -11,7 +11,7 @@ Varje beslut får ett nummer, datum, vad som bestämdes och varför. Ändras ett
 | B-05 | 2026-11-01 | Kärnfunktion: **visuell identifiering**. Användaren står vid en ventil, bläddrar bland bilder, trycker på den som ser likadan ut och får upp ventilens produktblad. | Svar på fråga 2. Innebär bildgalleri som startvy och mobilanpassning i första hand (används på plats). |
 | B-06 | 2026-11-01 | Användaren har redan **produktblad som PDF och bilder** på ventilerna. Appen bygger på dessa egna filer. | Svar på fråga 3. |
 | B-07 | 2026-11-01 | Omfång **20–100 ventiler**: ett galleri med enkel indelning i kategorier (t.ex. ventiltyp). Ingen databas behövs; data kan ligga i en JSON-fil. | Svar på fråga 4. |
-| B-08 | 2026-11-01 | Två kategorier: **Radiatorventiler** och **Reglerventiler**. | Svar på fråga 5: det finns bara dessa två typer. |
+| B-08 | 2026-11-01 | Två kategorier: **Radiatorventiler** och **Reglerventiler**. *(Kompletteras av B-61: tredje kategorin Tryckoberoende.)* | Svar på fråga 5: det finns bara dessa två typer. |
 | B-09 | 2026-11-01 | Publiceras via **GitHub Pages** (publik webbadress, nås från mobilen). Bilder och PDF:er läggs i repot och blir därmed publika. | Svar på fråga 6. |
 | B-10 | 2026-11-01 | Tryck på bild → **produktbladet visas inbäddat i appen** med tillbaka-knapp. Rendreras med **PDF.js** (via CDN). | Svar på fråga 7. Mobilwebbläsare (särskilt Android Chrome) visar inte PDF i `<iframe>`, därav PDF.js. |
 | B-11 | 2026-11-01 | Under varje bild visas **fabrikat + modell** (t.ex. "TA – TBV-C"). | Svar på fråga 8. Hjälper att skilja snarlika ventiler åt. |
@@ -55,6 +55,20 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | siemens-vd | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 4). Radetiketten "0 (andra varvet, fullt öppen)" ändras till "0 (slutet av första varvet, 1,5 mm)". |
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
+
+**B-64 (2026-12-03):** Agenterna har kontrollerat användarens lista: **alla produkter finns**, även TA-Nano (lanserad 2025), TA-Smart Dp och TA-Smart Fail-safe (egna produkter) och Danfoss ASV-PV, AVPQ och AFPQ. Rättelser av listan: AB-QM 4.0 har 200–5000 l/h enligt bladet (inte 20–6000). **Optima Compact och MMA TOV är samma ventil:** den tillverkas av Frese (numera Vexve) och säljs som TOV via MMA/Purmo. Användaren avböjde frågan om gränsfall, så Claude valde att ta med **allt i listan**. Uppdelningen blir 21 nya kort:
+- **Tryckoberoende, IMI TA:** TA-Modulator, KTM 512, TA-Compact-P, TA-Nano, TA-Smart, TA-Smart Dp, TA-Smart Fail-safe, STAP DN15–50, STAP DN65–100 och TA-PILOT-R.
+- **Tryckoberoende, Danfoss:** AB-QM 4.0 DN15–32, AB-QM DN40–250, AB-PM, ASV-PV DN15–50, ASV-PV DN50–100, AVPQ och AFPQ.
+- **Tryckoberoende, övriga:** MMA TOV (fabrikat MMA) och Optima Compact (fabrikat Frese, eget kort med det engelska bladet).
+- **Reglerventiler:** TBV-C och TBV-CM (B-62).
+
+Svenska blad används där de finns, annars engelska. Tabellerna visar det bladet anger (inställning → flöde l/h, Δp-inställning, flödesområden, kvs). Precis som för Eclipse är det alltså inte alltid kv. Alla tabeller märks ej granskade tills en oberoende kontroll stämmer exakt (B-27). TA-Smart-familjens ställdon sitter fast i ventilen, så kåpans färg räknas där, till skillnad från lösa ställdon (B-63). *Claudes val, användaren kan ändra.*
+
+**B-63 (2026-12-03):** Färgfiltret räknar **alla synliga färgdetaljer** på ventilen: skyddshatt, handratt, inställningsratt och färgad ring (t.ex. vit eller svart ring på TBV-C/TBV-CM). Kommentaren i `data/hattfarg.json` säger vilken del som har vilken färg. **Ställdon räknas inte**, eftersom de byts. Utvidgar B-53. *Användarens val.*
+
+**B-62 (2026-12-03):** **TBV-C och TBV-CM** (IMI TA) läggs också in, med bild, inställningstabell och ringfärg, under **Reglerventiler** eftersom de är injusterings- och styrventiler och inte tryckoberoende. *Användarens val.*
+
+**B-61 (2026-12-03):** Användaren vill lägga till "smarta" ventiler: tryckoberoende injusterings- och styrventiler (PIBCV) och differenstrycksregulatorer från IMI TA, Danfoss och MMA/Purmo, med bild, kategorisering och färgmärkning (hattar, ringar, rattar; t.ex. TBV-C/TBV-CM med vit eller svart ring). De får en **ny, tredje kategori: Tryckoberoende** (PIBCV och Δp-regulatorer), bredvid Radiatorventiler och Reglerventiler. Ändrar B-08. Listan kom delvis från en AI-sökning, så Claude låter agenter kontrollera att varje produkt finns innan något byggs. *Användarens val.*
 
 **B-60 (2026-12-03):** Sessionen avslutas här. **Offline-läge** ligger kvar som framtida förslag. Det innebär en service worker, PDF.js som lokal fil (ändrar B-10) och cache av produktblad som redan har öppnats. Öppen fråga till användaren: bekräfta att ventilen på Fluide-kortets huvudbild (äldre Epecon-termostat) är en Fluide-ventil. *Användarens val.*
 

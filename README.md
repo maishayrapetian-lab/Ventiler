@@ -6,7 +6,7 @@ Publiceras via GitHub Pages: https://maishayrapetian-lab.github.io/Ventiler/
 
 ## Så fungerar den
 
-- Startvyn är ett bildgalleri med flikarna **Alla**, **Radiatorventiler** och **Reglerventiler**. Under varje bild står fabrikat och modell, och om hattfärgen är känd en färgprick med färgnamnet. Under märkesraden finns en **färgrad** som filtrerar på skyddshattens färg (kombineras med kategori och märke; raden döljs om ingen ventil i urvalet har känd färg). När en färg är vald visas först ventilerna med den färgen och sedan, under rubriken "Färg okänd – kan också vara rätt", ventilerna där färgen saknas.
+- Startvyn är ett bildgalleri med flikarna **Alla**, **Radiatorventiler**, **Reglerventiler** och **Tryckoberoende**. Under varje bild står fabrikat och modell, och om hattfärgen är känd en färgprick med färgnamnet. Under märkesraden finns en **färgrad** som filtrerar på skyddshattens färg (kombineras med kategori och märke; raden döljs om ingen ventil i urvalet har känd färg). När en färg är vald visas först ventilerna med den färgen och sedan, under rubriken "Färg okänd – kan också vara rätt", ventilerna där färgen saknas.
 - Överst finns ett **sökfält** (B-57) som söker i fabrikat, modell och id och, som noteringsträff, i källa och notering i kv-tabellerna och hattfärgsdatan (art.nr, alternativa namn m.m.). Skiftläge, mellanslag, bindestreck och punkter ignoreras ("ran" hittar RA-N, "ts90" hittar TS-90) och alla ord måste matcha. Sökningen gäller inom vald kategori, märke och färg; träffar i fabrikat/modell visas före träffar i noteringen (märkta "Träff i notering"). Ger filtren inga träffar men det finns träffar i alla, visas en knapp som nollställer filtren. Söktexten sparas som filtren tills fliken stängs.
 - Sökraden är fast överst (B-58). När man scrollat förbi flikraderna visas knappen **Filter (n)**, som fäller ut kategori-, märkes- och färgraderna under sökraden. Panelen stängs med knappen, Escape, tryck utanför, ett val i raderna eller när man scrollar tillbaka till toppen.
 - Tryck på ett kort så öppnas ventilvyn: kv-tabell överst, sedan foton (om fler än ett) och produktbladet (renderas med PDF.js, sida för sida när den kommer nära synfältet). Använd knappen **Tillbaka** eller telefonens bakåtgest för att komma tillbaka till galleriet; vald flik behålls.
@@ -45,7 +45,7 @@ Alla sökvägar är relativa, så appen fungerar under underkatalogen `/Ventiler
 ```
 
 - `id` ska vara unikt och helst bara innehålla små bokstäver, siffror och bindestreck.
-- `kategori` är antingen `radiator` eller `regler`.
+- `kategori` är `radiator`, `regler` eller `tryckoberoende`.
 - `bilder` är en lista och får vara tom (`[]`); då visas en platshållare "Bild saknas".
 - `produktblad` får vara `null`; då visas "Produktblad saknas" i ventilvyn.
 - Tänk på att allt i repot blir publikt via GitHub Pages.
