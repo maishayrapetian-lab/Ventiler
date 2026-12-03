@@ -571,5 +571,188 @@
     "sakerhet": "okänd",
     "kalla": "produktblad/siemens-vd.pdf s. 1 ('Handomställningsratt / skyddskåpa medlevereras') och s. 2; ingen färg i text; blad-foto s. 1 visar ljus hatt",
     "kommentar": "Reglerventil, ej tillämpligt. Ingen uttrycklig färg i bladet."
+  },
+  "imi-ta-tbv-c": {
+    "farger": [
+      "röd",
+      "vit",
+      "svart"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-tbv-c.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 7 ('levereras med röd skyddsratt, Artikelnr 52 143-100'); bilder/imi-ta-tbv-c.jpg visar röd skyddsratt",
+    "kommentar": "Röd skyddsratt (levereras med ventilen). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
+  },
+  "imi-ta-tbv-cm": {
+    "farger": [
+      "röd",
+      "vit",
+      "svart"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 3 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt",
+    "kommentar": "Röd skyddsratt (levereras med ventilen; mörkröd på fotot). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
+  },
+  "imi-ta-modulator": {
+    "farger": [
+      "grå",
+      "svart",
+      "röd",
+      "orange"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/imi-ta-modulator.jpg (bladets s. 2). Ingen färg anges i texten; tillbehör orange handgrepp 52 164-950 och röd skyddsratt 52 143-100 (s. 8) är inte standardfärg",
+    "kommentar": "Foto: DN10–32 har mörkgrå inställningsratt, DN40–50 röd ratt/ring kring insatsen, flänsad DN65–200 har orange ratt/lock på insatsen (ställdon ej monterat). Färgerna gäller olika storlekar. Röda/blå mätuttag räknas inte. Den mörka ratten på DN10–32 kan uppfattas som grå eller svart – båda anges (B-55)."
+  },
+  "imi-ta-compact-p": {
+    "farger": [
+      "grå",
+      "svart"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-compact-p.pdf s. 2 ('Grå handratt: TA-COMPACT-P och DN'); bilder/imi-ta-compact-p.jpg",
+    "kommentar": "Grå (mörkgrå, nästan svart i fotot) handratt/inställningsratt. Text och foto bedöms vara samma färg. Röda/blå mätuttag räknas inte; röd skyddsratt och orange handgrepp är tillbehör. Bladet säger grå handratt, men på fotot ser ratten svart/mörkgrå ut – båda färgerna anges så att ventilen inte döljs i filtret (B-55)."
+  },
+  "imi-ta-nano": {
+    "farger": [
+      "röd",
+      "vit",
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-nano.pdf s. 3 ('Marking': LF: Red insert. NF: White insert. HF: Grey insert.); bilder/imi-ta-nano-2.jpg visar inställningsskivor i rött, vitt och grått med röd manöverdel",
+    "kommentar": "Färgad insats/inställningsskiva anger flödesutförande: röd = LF, vit = NF, grå = HF. Fotot visar dessutom röd manöverdel (inställningshjul) i mitten på alla tre. Skyddskåpa art. 52 143-100 är röd (tillbehör)."
+  },
+  "imi-ta-ktm-512": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "bilder/imi-ta-ktm-512.jpg (bladets s. 2); ingen färg anges i texten ('Elektroforetisk färg' avser ventilhuset)",
+    "kommentar": "Inga färgade detaljer syns förutom ventilhusets svarta/mörkblå ytbehandling, mässingsinsats och röda/blå mätuttag (räknas inte)."
+  },
+  "imi-ta-smart": {
+    "farger": [
+      "röd",
+      "vit",
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-smart.pdf s. 3 (teknisk beskrivning): 'Kåpa: PC/ABS, röd' (SmartBox), 'Kåpa: PC/ABS GF8, vit RAL 9016, grå RAL 7047' (DN15–50), 'Kåpa: PBT, orange RAL 2011, grå RAL 7043' (DN65–125); bilder/imi-ta-smart.jpg stämmer",
+    "kommentar": "Ställdonet sitter fast i ventilen, så kåpan räknas. SmartBox röd. Ställdonskåpa DN15–50 vit (RAL 9016), DN65–125 orange (RAL 2011); ställdonet har även grå delar (RAL 7047/7043) som inte tas med som egen färg."
+  },
+  "imi-ta-smart-dp": {
+    "farger": [
+      "röd",
+      "vit",
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-smart-dp.pdf s. 3 (teknisk beskrivning): 'Kåpa: PC/ABS, röd' (SmartBox), 'Kåpa: PC/ABS GF8, vit RAL 9016, grå RAL 7047' (DN15–50), 'Kåpa: PBT, orange RAL 2011, grå RAL 7043' (DN65–125); bilder/imi-ta-smart-dp.jpg stämmer",
+    "kommentar": "Ställdonet sitter fast i ventilen, så kåpan räknas. SmartBox röd. Ställdonskåpa DN15–50 vit (RAL 9016), DN65–125 orange (RAL 2011); ställdonet har även grå delar (RAL 7047/7043) som inte tas med som egen färg."
+  },
+  "imi-ta-smart-fail-safe": {
+    "farger": [
+      "röd",
+      "vit",
+      "orange"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-smart-fail-safe.pdf s. 3 (teknisk beskrivning): 'Kåpa: PC/ABS, röd' (SmartBox), 'Kåpa: PC/ABS GF8, vit RAL 9016, grå RAL 7047' (DN15–50), 'Kåpa: PBT, orange RAL 2011, grå RAL 7043' (DN65–125); bilder/imi-ta-smart-fail-safe.jpg stämmer",
+    "kommentar": "Ställdonet sitter fast i ventilen, så kåpan räknas. SmartBox röd. Ställdonskåpa DN15–50 vit (RAL 9016), DN65–125 orange (RAL 2011); ställdonet har även grå delar (RAL 7047/7043) som inte tas med som egen färg."
+  },
+  "imi-ta-stap": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/imi-ta-stap.jpg (bladets s. 1–2): mörkröd ratt nederst; text s. 2 anger endast 'Ratt: Polyamid'",
+    "kommentar": "Mörkröd ratt (nederst på ventilen). Överstycket är mässingsfärgat (ingen annan färg); svart avtappningsanslutning (tillbehör) räknas inte."
+  },
+  "imi-ta-stap-dn65-100": {
+    "farger": [
+      "röd"
+    ],
+    "sakerhet": "foto",
+    "kalla": "bilder/imi-ta-stap-dn65-100.jpg: mörkröd ratt nederst; text s. 2 anger endast 'Ratt: Polyamid'",
+    "kommentar": "Mörkröd ratt nederst. Överstycket är mässingsfärgat, ventilhuset grått (epoxilack) – inga andra färgdetaljer."
+  },
+  "imi-ta-pilot-r": {
+    "farger": [
+      "blå",
+      "orange",
+      "grå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/imi-ta-pilot-r.pdf s. 2 ('Färgkodning på toppen av piloten: 10-50 kPa: Blå, 30-150 kPa: Orange, 80-400 kPa: Grå'); bilder/imi-ta-pilot-r.jpg visar blå topp (10–50 kPa)",
+    "kommentar": "Toppen på piloten är färgkodad efter pilotområde: blå = 10–50 kPa, orange = 30–150 kPa, grå = 80–400 kPa. Fotot visar den blå varianten."
+  },
+  "danfoss-ab-qm-4": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "s. 10, Presetting DN 15–32, steg 1: 'Remove the blue protective cap or the mounted actuator'; foto: AB-QM 4.0 med blå hatt i bild på omslaget till produktblad/danfoss-ab-qm-4-flexo_en.pdf (som även används som bild 2).",
+    "kommentar": "Blå skyddshatt över inställningspekaren (tas av vid injustering). Huvudbilden (119×145 px, ur bladet) visar ventilen utan hatt med vit/grå skalring; hatten syns på bild 2. Ställdon räknas inte."
+  },
+  "danfoss-ab-qm": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "foto",
+    "kalla": "Bild 1 (omslag s. 1): gängad AB-QM DN40–50 med blå hatt/ratt undersida. Text s. 10 nämner 'blue protective cap' men gäller DN15–32 (4.0).",
+    "kommentar": "Gängade DN40–50 har en blå skyddshatt/ratt på undersidan (inställning). Flänsade DN50–250 har ingen färgad hatt synlig (svartgrå gjutjärn); de röda/blå mätpluggarna räknas inte. Kortet täcker flera utföranden – blå hatt gäller endast DN40–50."
+  },
+  "danfoss-ab-pm": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "foto",
+    "kalla": "Omslagsfoto s. 1 (bild 1): blå inställningsratt överst, mässingshylsa, svartgrå gjutjärnskropp, svart skalring nere",
+    "kommentar": "Blå ratt överst på spindeln (Δp-inställning). Texten anger ingen färg (bara blå och röd mätplugg, som inte räknas)."
+  },
+  "danfoss-asv-pv": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "s. 27 (Installation heights): 'Valve is turned to max setting and blue knob can be removed.' Omslagsfoto s. 1 är svartvitt (gråskala) och visar en mörkgrå ratt.",
+    "kommentar": "Texten talar om en blå ratt/knopp överst (kan tas bort för lägre bygghöjd). Fotot i bladet är i gråskala, så färgen kan inte avgöras ur bilden – ratten ser grå ut i svartvitt men är troligen den blå. Svart ring under skalan (låsring) syns också i fotot men färgen är osäker och räknas inte. Osäker – bör kontrolleras mot färgfoto."
+  },
+  "danfoss-asv-pv-dn50-100": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "Omslagsfoton s. 1 är svartvita (gråskala); texten anger ingen färg.",
+    "kommentar": "Ratt/knopp överst och svart-/mörkgrå gjutjärnskropp syns bara i gråskala – färgen på ratten kan inte avgöras. (Ratten ser mellangrå ut i fotot men det kan vara blå som hos 4:e generationen.) Bör kontrolleras mot färgfoto."
+  },
+  "danfoss-avpq": {
+    "farger": [
+      "svart"
+    ],
+    "sakerhet": "foto",
+    "kalla": "Omslagsfoto s. 1 (bild 1): svart hatt/kåpa överst (flödesbegränsare) och svart handtag/hylsa med vit skala nedtill (Δp-inställning). Text s. 7: fjäderfärg grå (0,1–0,5 bar) / svart (0,2–1,0 bar).",
+    "kommentar": "Svart hatt överst på flödesbegränsaren och svart Δp-handtag nedtill (regulatordelar, inga lösa ställdon). Fjäderfärgen (grå/svart per Δp-område) sitter inuti ställdonet och syns inte utifrån – den räknas inte."
+  },
+  "danfoss-afpq": {
+    "farger": [
+      "blå",
+      "gul",
+      "orange",
+      "röd"
+    ],
+    "sakerhet": "text",
+    "kalla": "s. 8: 'spring colours blue, yellow, orange, red' (blå 0,2–1 bar och gul 0,5–1,5 bar för 160 cm²; orange 0,2–1 bar och röd 0,5–1,5 bar för 320 cm²). Omslagsfoto s. 1: gul fjäder.",
+    "kommentar": "Synlig färgkodad fjäder under ställdonet: blå = Δp-område 0,2–1 bar (ställdon 160 cm²), gul = 0,5–1,5 bar (160 cm²), orange = 0,2–1 bar (320 cm²), röd = 0,5–1,5 bar (320 cm²). Fotot visar gul fjäder. Svart ventilhus och silverfärgad ställdonskåpa räknas inte."
+  },
+  "mma-tov": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "text",
+    "kalla": "produktblad/mma-tov.pdf s. 2: \"TOV är försedd med blå skyddshuv för avstängning och skydd av spindel och förinställning\"; foto s. 1 (bilder/mma-tov.jpg) visar blå hatt med MMA-logga.",
+    "kommentar": "Blå skyddshuv (avstängning, skydd av spindel och förinställning). Märkningen LOW/HIGH (slaglängd/flödesområde) är text på ventilen, inte färg, och skiljer inte hattens färg mellan varianterna. Mätuttagens vanliga röda/blå ringar räknas inte. Ställdonet för DN40–50 ingår men är löst och bladet anger ingen färg på det."
+  },
+  "frese-optima-compact": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/frese-optima-compact.pdf s. 1–2 (foton, bilder/frese-optima-compact*.jpg). Bladet nämner en isoleringshatt ('isolation cap', DN10–32, s. 2) men anger ingen färg; den visas bara som linjeteckning.",
+    "kommentar": "Ingen färgad skyddshatt eller ratt: inställningsratten/urtavlan (graverad 'Low 2,5 mm', skala 0–4) är mässing med silvergrå skalring och räknas inte som färg. Det grå termoställdonet med blå ring (och motorställdonet DN40–50) är löst och räknas inte. Rödmarkerade/blå mätuttag (P/T-pluggar) räknas inte. Ingen färgkodning av Low/High i bladet."
   }
 }

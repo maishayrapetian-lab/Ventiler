@@ -56,6 +56,18 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-65 (2026-12-03):** De 21 korten är inlagda med bilder, produktblad, tabeller och färger. Samtliga tabeller är ej granskade. Fynd vid inläggningen:
+- **TBV-C/TBV-CM** har kv-tabeller per position 1–10 under diagrammen, så inga kurvor behövde läsas av.
+- **TOV-bladet** har flödestabeller (s. 9–10). Av 146 flödesvärden är 145 identiska med Frese-bladets. Det skiljer bara vid DN40 inställning 2,6, där TOV anger 5381 l/h och Frese 5380 l/h.
+- **AB-QM:** det engelska bladet 2026.01 används, eftersom det svenska 2025-04 har andra Qnom-värden. DN15 har till exempel 650 l/h i det svenska och 700 l/h i det engelska.
+- **Blå skyddshatt:** enligt bladet sitter den på AB-QM 4.0 (DN15–32). På DN40–50 syns den bara på foto.
+- **ASV-PV:** färgen "blå ratt" bygger på en textrad i bladet, eftersom omslagsfotot är svartvitt.
+- **TA-COMPACT-P och TA-Modulator** har både grå och svart, eftersom texten säger grå medan fotot ser svart ut (B-55).
+- Huvudbilden för AB-QM 4.0 är ett utsnitt ur Flexo-bladet, eftersom bladets egen bild bara är 119×145 px.
+- IMI-bilderna är små (bladens omslagsbilder). Något skarpare blad hittades inte.
+
+En oberoende granskning av tabeller och färger pågår (B-27/B-50). *Claudes genomförande.*
+
 **B-64 (2026-12-03):** Agenterna har kontrollerat användarens lista: **alla produkter finns**, även TA-Nano (lanserad 2025), TA-Smart Dp och TA-Smart Fail-safe (egna produkter) och Danfoss ASV-PV, AVPQ och AFPQ. Rättelser av listan: AB-QM 4.0 har 200–5000 l/h enligt bladet (inte 20–6000). **Optima Compact och MMA TOV är samma ventil:** den tillverkas av Frese (numera Vexve) och säljs som TOV via MMA/Purmo. Användaren avböjde frågan om gränsfall, så Claude valde att ta med **allt i listan**. Uppdelningen blir 21 nya kort:
 - **Tryckoberoende, IMI TA:** TA-Modulator, KTM 512, TA-Compact-P, TA-Nano, TA-Smart, TA-Smart Dp, TA-Smart Fail-safe, STAP DN15–50, STAP DN65–100 och TA-PILOT-R.
 - **Tryckoberoende, Danfoss:** AB-QM 4.0 DN15–32, AB-QM DN40–250, AB-PM, ASV-PV DN15–50, ASV-PV DN50–100, AVPQ och AFPQ.
