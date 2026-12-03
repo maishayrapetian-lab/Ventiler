@@ -56,6 +56,12 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-69 (2026-12-03):** Användaren skickade två Danfoss-dokument för ASV-PV:
+- ett nytt datablad för ASV-PV DN50–100 (3:e gen.), 553559171883en-010103, utgåva 2026.03, 21 s.;
+- en monteringsanvisning för ASV-PV DN65–100 (VI.A6.A3.1T, flerspråkig med svenskt avsnitt).
+
+Ett kort kan nu ha **fler dokument än produktbladet**. Ventilvyn får knappar för att växla mellan "Produktblad" och t.ex. "Monteringsanvisning". Det nya fältet `dokument` i `data/ventiler.json` är valfritt, så att funktionen kan användas för fler ventiler. Inget av dokumenten anger rattens färg, och även det nya bladets omslagsfoto är svartvitt. *Användarens val.*
+
 **B-68 (2026-12-03):** **ASV-PV DN50–100** har blå ratt, precis som ASV-PV DN15–50. Bladets foton är svartvita, så färgen bygger på användarens egen iakttagelse i fält. Ett nytt värde för `sakerhet` införs för detta: `fält`, som betyder användarens egen iakttagelse på plats. Det är dokumenterat i README, och appen påverkas inte. *Användarens val.*
 
 **B-67 (2026-12-03):** Användaren har sett ventilerna i fält och bekräftar att färgerna i appen stämmer, även de som bara bygger på bladens foton. *Användarens bekräftelse.*
