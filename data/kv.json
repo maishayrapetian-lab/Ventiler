@@ -6171,6 +6171,81 @@
       }
     ]
   },
+  "imi-heimeier-retro-s-set": {
+    "granskad": true,
+    "kalla": "Heimeier-katalog 'Thermostat-Ventilunterteile' (DV1200-01-483-06-0110, 01.2010), s. 32 (V-exakt, tabell Technische Daten) och s. 27 (Retro S-set: 'Durchflusswerte entspr. V-exakt; Diagramme siehe Seite 32'); produktblad/imi-heimeier-retro-s-set.pdf s. 2",
+    "notering": "Retro S-setets flöden motsvarar gamla V-exakt (före 2012) enligt Heimeier i två dokument: katalogen 2010 ('Durchflusswerte entspr. V-exakt; Diagramme siehe Seite 32') och Retro S-bladet ed.5 08.2019 s. 2 ('The Retro S flow rates correspond to the flow rates of V-exakt valves to late 2011'). V-exact II-tabellen (8 steg, från 2012) används INTE. kv-värden i m³/h (fotnot s. 32). Stegen ligger tätt intill varandra ('6 lückenlos aneinandergrenzende Durchflussbereiche', s. 8); '>' betyder 'större än'. kv-intervallet per steg beror på dimensionerat P-band (Xp). Tabellen gäller ventilhusen DN 10/15 (3/8\"/1/2\") ET, DT, AT, WET och DN 20 (3/4\") ET, DT enligt tabellens vänsterkolumn. Raderna skiljer sig i dimensionerat P-band (Xp max 1,0 K respektive 2,0 K), inte i DN. Beräkningsexemplet på s. 32 använder båda P-banden för samma ventil. Retro S-set finns i DN 15 (3500-12.800) och DN 20 (3500-13.800).",
+    "tabeller": [
+      {
+        "rubrik": "V-exakt (före 2012) = Retro S – kv per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "kv min, P-band 0,4–1,0 K (m³/h)",
+          "kv max, P-band 0,4–1,0 K (m³/h)",
+          "kv min, P-band 0,5–2,0 K (m³/h)",
+          "kv max, P-band 0,5–2,0 K (m³/h)",
+          "kvs (m³/h)",
+          "Flödestolerans ± (%)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,019",
+            "0,038",
+            "0,025",
+            "0,047",
+            "0,054",
+            "20"
+          ],
+          [
+            "2",
+            ">0,038",
+            "0,076",
+            ">0,047",
+            "0,098",
+            "0,104",
+            "15"
+          ],
+          [
+            "3",
+            ">0,076",
+            "0,126",
+            ">0,098",
+            "0,161",
+            "0,174",
+            "10"
+          ],
+          [
+            "4",
+            ">0,126",
+            "0,180",
+            ">0,161",
+            "0,234",
+            "0,247",
+            "8"
+          ],
+          [
+            "5",
+            ">0,180",
+            "0,234",
+            ">0,234",
+            "0,364",
+            "0,459",
+            "7"
+          ],
+          [
+            "6",
+            ">0,234",
+            "0,262",
+            ">0,364",
+            "0,468",
+            "0,730",
+            "6"
+          ]
+        ]
+      }
+    ]
+  },
   "imi-heimeier-multilux": {
     "granskad": true,
     "kalla": "imi-heimeier-multilux.pdf (IMI Heimeier Multilux), s. 5 (tvårör, tabell 'Valve body with thermostatic head') och s. 6 (enrör)",
