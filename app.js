@@ -499,6 +499,48 @@ function arTextkolumn(rader, i) {
   return celler.filter((c) => c.length > TEXT_MINLANGD).length * 2 >= celler.length;
 }
 
+// Flödeskolumner (B-72/B-73): rubrik med l/h eller m³/h men utan "kv" visas som "l/s / l/h".
+// Datan behåller bladets enhet; omräkningen sker bara vid visning.
+function flodeEnhet(rubrik) {
+  if (typeof rubrik !== "string" || /kv/i.test(rubrik)) return null;
+  if (/\(l\/h\)/.test(rubrik)) return "l/h";
+  if (/\(m(³|3)\/h\)/.test(rubrik)) return "m3/h";
+  if (/l\/h|m(³|3)\/h/.test(rubrik)) return rubrik.includes("l/h") ? "l/h" : "m3/h";
+  return null;
+}
+
+function flodeRubrik(rubrik, enhet) {
+  const re = enhet === "l/h" ? /l\/h/ : /m(³|3)\/h/;
+  return rubrik.replace(re, "l/s / l/h");
+}
+
+function fmtLs(lh) {
+  const tusen = Math.round((lh * 1000) / 3600);
+  return `${Math.floor(tusen / 1000)},${String(tusen % 1000).padStart(3, "0")}`;
+}
+
+function fmtLh(lh) {
+  const tiondel = Math.round(lh * 10);
+  const heltal = Math.floor(tiondel / 10);
+  return tiondel % 10 === 0 ? String(heltal) : `${heltal},${tiondel % 10}`;
+}
+
+// Returnerar den omvandlade cellen, eller cellen oförändrad om den inte säkert kan tolkas.
+function omvandlaFlodescell(cell, enhet) {
+  if (typeof cell !== "string") return cell;
+  const m = /^([±<>≈~]?)\s*(\d+(?:,\d+)?)(?:\s*[–-]\s*(\d+(?:,\d+)?))?$/.exec(cell.trim());
+  if (!m) return cell;
+  const delar = [m[2], m[3]].filter((x) => x !== undefined);
+  const lh = delar.map((x) => {
+    const v = Number(x.replace(",", "."));
+    return enhet === "m3/h" ? Math.round(v * 1000 * 1000) / 1000 : v;
+  });
+  const sep = m[3] !== undefined ? "–" : "";
+  const ls = lh.map(fmtLs).join(sep);
+  const lhTxt = enhet === "l/h" ? delar.join(sep) : lh.map(fmtLh).join(sep);
+  return `${m[1]}${ls} / ${m[1]}${lhTxt}`;
+}
+
 function vaxlaRad(tr) {
   const tbody = tr.parentElement;
   const redanVald = tr.classList.contains("vald");
@@ -528,12 +570,19 @@ function ritaKv(v) {
     const rader = Array.isArray(t.rader) ? t.rader.filter(Array.isArray) : [];
     const textkol = new Set();
     const antalKol = Math.max(0, ...rader.map((r) => r.length), Array.isArray(t.kolumner) ? t.kolumner.length : 0);
-    for (let i = 1; i < antalKol; i++) if (arTextkolumn(rader, i)) textkol.add(i);
+    const flode = new Map();
+    if (Array.isArray(t.kolumner)) {
+      t.kolumner.forEach((k, i) => {
+        const e = flodeEnhet(k);
+        if (e) flode.set(i, e);
+      });
+    }
+    for (let i = 1; i < antalKol; i++) if (!flode.has(i) && arTextkolumn(rader, i)) textkol.add(i);
     if (Array.isArray(t.kolumner) && t.kolumner.length) {
       const thead = el("thead");
       const tr = el("tr");
       t.kolumner.forEach((k, i) => {
-        const th = el("th", textkol.has(i) ? "text" : "", k);
+        const th = el("th", textkol.has(i) ? "text" : "", flode.has(i) ? flodeRubrik(k, flode.get(i)) : k);
         th.scope = "col";
         tr.append(th);
       });
@@ -546,11 +595,11 @@ function ritaKv(v) {
       tr.tabIndex = 0;
       rad.forEach((cell, i) => {
         if (i === 0) {
-          const th = el("th", "", cell);
+          const th = el("th", "", flode.has(0) ? omvandlaFlodescell(cell, flode.get(0)) : cell);
           th.scope = "row";
           tr.append(th);
         } else {
-          tr.append(el("td", textkol.has(i) ? "text" : "", cell));
+          tr.append(el("td", textkol.has(i) ? "text" : "", flode.has(i) ? omvandlaFlodescell(cell, flode.get(i)) : cell));
         }
       });
       tbody.append(tr);

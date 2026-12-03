@@ -56,6 +56,17 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-74 (2026-12-03):** Visningen "l/s / l/h" är byggd och testad i mobilvy. Totalt räknas 86 kolumner om, och alla kv-kolumner är orörda.
+- **Kolumner utan enhet i rubriken:** några flödeskolumner saknade enhet och fick den tillagd. Det gäller AB-PM:s flödestabeller (50 %–100 % och varv) och AFPQ:s maxflöde per Δpb (m³/h). Bara rubrikerna ändrades, inga celler.
+- **Första kolumnen:** den räknas också om när den är ett flöde. Ett exempel är Eclipse "qdesign".
+- **Kontroll mot bladen:** TOV- och Frese-bladen har egna l/s-kolumner. Av 274 jämförda värden skiljer sig 9 med ±0,001, eftersom tillverkarna avrundar olika (45 l/h ger till exempel 0,012 i bladet och 0,013 i appen; exakt värde 0,0125). Appen avrundar matematiskt korrekt.
+
+*Claudes genomförande.*
+
+**B-73 (2026-12-03):** Flödet visas med **l/s först**, sedan l/h, med snedstreck emellan. Ett exempel är rubriken "qmax DN15 (l/s / l/h)" med cellen "0,058 / 210". l/s anges med tre decimaler, precis som i tillverkarnas tabeller (TOV/Frese: 30 l/h = 0,008 l/s). Kolumner i m³/h-flöde visas på samma sätt: STAP qmax 0,5 m³/h blir "0,139 / 500". *Användarens val.*
+
+**B-72 (2026-12-03):** **Bara flödeskolumner** visas med både l/s och l/h. kv-kolumnerna lämnas som de är, eftersom kv är flödet vid exakt 1 bar och inte det verkliga flödet genom ventilen. Omräkningen görs i appen när tabellen visas. Datan i `data/kv.json` behåller bladets enhet, så de granskade värdena ändras inte. Appen känner igen en flödeskolumn på att rubriken har enheten l/h eller m³/h men inte ordet kv. Därför får fem rubriker som är kv men saknar ordet kv ("Fullt öppen ventilkägla (m³/h)" i Calypso F-exact, TRV-2 och Retro AGA) prefixet "kv, ". *Användarens val.*
+
 **B-71 (2026-12-03):** Två beslut:
 - **AB-PM:** bladets tabell över min. Δp per varvinställning läggs inte in. *Användarens val.*
 - **TBV-C/TBV-CM:** användaren bekräftar från fält att ringen på mätuttaget är **vit vid lågflöde (LF)** och **svart vid normalflöde (NF)**. Det stämmer med bladens text. Ringen syns inte på bladens foton, men nu finns belägg både i text och i fält. Det förs in i `kalla`/`kommentar` för båda korten.
