@@ -56,6 +56,8 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-60 (2026-12-03):** Sessionen avslutas här. **Offline-läge** ligger kvar som framtida förslag. Det innebär en service worker, PDF.js som lokal fil (ändrar B-10) och cache av produktblad som redan har öppnats. Öppen fråga till användaren: bekräfta att ventilen på Fluide-kortets huvudbild (äldre Epecon-termostat) är en Fluide-ventil. *Användarens val.*
+
 **B-59 (2026-12-03):** Sökfältet och det kompakta fasta huvudet är byggda och testade i mobilvy. Claude skärpte matchningen i noteringarna, eftersom delsträngar gav brus ("ran" gav 55 kort, nu 7).
 - **Fabrikat och modell:** matchar som delsträng, som förut.
 - **Noteringar och källor:** sökordet måste vara början av ett ord. Orden delas på blanksteg och skiljetecken men inte på bindestreck eller punkt, så "RA-N" blir ett ord.
