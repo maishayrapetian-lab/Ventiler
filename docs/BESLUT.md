@@ -56,6 +56,29 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-81 (2026-12-03):** **Retro S-set** får gamla V-exakts kv-tabell (förinställning 1–6) ur Heimeiers katalog "Thermostat-Ventilunterteile" från januari 2010 (DV1200-01-483-06-0110, s. 32). Det är tillverkarens egen koppling i två dokument. Katalogen s. 27 skriver under Retro S-set 3500-12.800/13.800: "Durchflusswerte entspr. V-exakt; Diagramme siehe Seite 32". Retro S-bladet (ed.5 08.2019, s. 2) skriver: "The Retro S flow rates correspond to the flow rates of V-exakt valves to late 2011." Tabellen skrivs av exakt som den står, med kv min/max per steg vid båda P-banden, kvs och tolerans, inklusive tecknet ">". Katalogen läggs på kortet som extra dokument (B-69). Tabellen läggs in som **en** tabell för alla DN, vilket är en tolkning av sidans uppställning. Fyra skäl: den grå vänstercellen "DN 10/15 ET, DT, AT, WET / DN 20 ET, DT" täcker alla rader, diagrammen är uppdelade efter P-band och inte efter DN, beräkningsexemplet på s. 32 använder båda P-banden för samma ventil, och s. 9 anger värdena vid 2 K för DN 10, 15 och 20. Tabellen granskas oberoende innan `granskad` sätts till true. Katalogen hittades av en sökagent på en grossists filarkiv, men dokumentet är Heimeiers eget (B-77). *Användarens val; tabellens uppställning är Claudes val.*
+
+**B-80 (2026-12-03):** **B-76 upphävs.** RVT-kortets bild visar Tour & Anderssons RVT från 1980, som är för 2-rörssystem och finns som rak, vinkel och omvänd vinkel. TA-UNI-värdet gäller däremot RVT vinkel DN10 från 2022, som enligt bladet inte passar för 2-rörsanläggningar. Det är troligen en annan generation med ett annat användningsområde, så kortet får **ingen kv-tabell**. Det är samma försiktighet som för färgen, där bladets "svart skyddsratt" inte förs över till 1980 års ventil. Granskningen hade visat att siffrorna i sig stämde med TA-UNI-bladet (s. 12). Frågan till användaren i B-76 nämnde inte bildens årgång, och när det kom fram ändrade användaren sig. *Användarens val.*
+
+**B-79 (2026-12-03):** **MMA 21F HP-insatsen** får inte MMA:s anvisning "21 B Utbytesinsats – HP, gängat hus" (4 8210 01 rev 5). Det är okänt om 21F och 21B är samma insats, så kortet lämnas som det är. Obs: anvisningen visar ett separat säte med en kant som ska stå mellan kl. 9 och kl. 12. Det kan vara den svarta plastdelen på kortets bild, men det är inte bekräftat. *Användarens val.*
+
+**B-78 (2026-12-03):** **MMA HE-RVO-insatsen** får MMA:s monteringsanvisning "10 A 15 Utbytesinsats" (1 sida, 4 8203 01 rev 4, 2020-08-17, från RSK) som dokumentet **Monteringsanvisning**. Där står att insatsen passar TA-RVO/DMA från 1974, 1/2", vilket underlättar identifieringen i fält. `produktblad` förblir `null`, så knappen Produktblad visar "saknas". Anvisningen anger inget kv, så kortet får ingen kv-tabell. *Användarens val.*
+
+**B-77 (2026-12-03):** kv hämtas **bara ur tillverkarens egna dokument**, inte från grossisters webbsidor. Ahlsells intervall för MMA RVR och MMA TIF läggs alltså inte in, och korten visar fortfarande "kv-tabell saknas". Skälen är att ett intervall utan inställningssteg inte räcker för att välja förinställning vid injustering, och att en grossistsida inte går att spåra till en version. *Användarens val.*
+
+**B-76 (2026-12-03):** **RVT-kortet** får kv 0,65 (P-band 2 K) och kvs 1,00 ur TA-UNI-bladet (`produktblad/imi-ta-flowrett-tworett-ta-uni.pdf`, s. 12, "Ventildelar utan förinställning – RVT vinkel", DN10). Det är samma komponent från samma tillverkare. Noteringen på kortet säger att värdet gäller RVT vinkel DN10, att det kommer från TA-UNI-bladet och att rak och omvänd variant saknas där. Ventilen har ingen förinställning, så kortet visar ett enda värde och ingen tabell per inställning. Värdet granskas oberoende innan `granskad` sätts till true. *Användarens val.*
+
+**B-75 (2026-12-03):** Sökningen efter kv till de åtta korten utan tabell är klar. Två agenter letade i tillverkarblad, RSK-databasen, grossistsidor och repots egna blad. Resultatet blev att bara **imi-ta-rvt** hade ett värde (se B-76, upphävd i B-80). Ett senare riktat sök hittade underlaget för Retro S (B-81). För de övriga sju finns inget kv per inställning i någon källa som hittades:
+- **mma-rvr:** bladet har bara ett diagram utan siffror. Ahlsells webbsida anger intervallet Kv 0,45–1,3.
+- **mma-tif:** bladet saknar kv. Ahlsells webbsida anger Kv 0,02–0,82, Kvs 0,82 och Kv 0,4 vid 2 K.
+- **mma-he-rvo-insats:** RSK har bara en monteringsanvisning ("10 A 15") utan kv. Den hålls utanför repot tills användaren har bestämt sig.
+- **mma-hp-insats:** inget blad hittades. RSK-dokumentet gäller den gängade varianten 21B.
+- **imi-ta-radifix:** ingen källa alls.
+- **imi-heimeier-retro-s-set:** bladet (ed.5 08.2019, s. 2) säger att flödena motsvarar V-exakt före slutet av 2011. Inget sådant äldre blad med tabell hittades. V-exact II (2012 och senare) har en annan insats och används inte.
+- **divello-original-exact:** varken bladet, RSK eller Ahlsell anger kv.
+
+Hur källor utanför tillverkarbladet ska användas avgörs med användaren, en fråga i taget. *Claudes genomförande.*
+
 **B-74 (2026-12-03):** Visningen "l/s / l/h" är byggd och testad i mobilvy. Totalt räknas 86 kolumner om, och alla kv-kolumner är orörda.
 - **Kolumner utan enhet i rubriken:** några flödeskolumner saknade enhet och fick den tillagd. Det gäller AB-PM:s flödestabeller (50 %–100 % och varv) och AFPQ:s maxflöde per Δpb (m³/h). Bara rubrikerna ändrades, inga celler.
 - **Första kolumnen:** den räknas också om när den är ett flöde. Ett exempel är Eclipse "qdesign".
