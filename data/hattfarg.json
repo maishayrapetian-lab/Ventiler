@@ -579,8 +579,8 @@
       "svart"
     ],
     "sakerhet": "text",
-    "kalla": "produktblad/imi-ta-tbv-c.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 3 ('levereras med röd skyddsratt, Artikelnr 52 143-100'); bilder/imi-ta-tbv-c.jpg visar röd skyddsratt",
-    "kommentar": "Röd skyddsratt (levereras med ventilen). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
+    "kalla": "produktblad/imi-ta-tbv-c.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 3 ('levereras med röd skyddsratt, Artikelnr 52 143-100'); bilder/imi-ta-tbv-c.jpg visar röd skyddsratt; användaren har bekräftat i fält att ringen är vit vid LF och svart vid NF (B-71)",
+    "kommentar": "Röd skyddsratt (levereras med ventilen). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto, men användaren har bekräftat färgerna i fält (B-71)."
   },
   "imi-ta-tbv-cm": {
     "farger": [
@@ -589,8 +589,8 @@
       "svart"
     ],
     "sakerhet": "text",
-    "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 4 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt",
-    "kommentar": "Röd skyddsratt (levereras med ventilen; mörkröd på fotot). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto."
+    "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 4 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt; användaren har bekräftat i fält att ringen är vit vid LF och svart vid NF (B-71)",
+    "kommentar": "Röd skyddsratt (levereras med ventilen; mörkröd på fotot). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto, men användaren har bekräftat färgerna i fält (B-71)."
   },
   "imi-ta-modulator": {
     "farger": [
