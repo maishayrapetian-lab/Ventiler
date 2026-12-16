@@ -56,6 +56,18 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-87 (2026-12-16):** Genomförandet av B-85 och B-86 bestäms så här:
+- **Kategori:** alla fyra hamnar under **Reglerventiler**, eftersom de är injusterings- och styrventiler och inte tryckoberoende. Korten läggs efter RA-HC i ordningen RA-C, ASV-BD, MSV-BD, MSV-F2.
+- **Blad:** svenskt blad används där det finns (B-65). Agenten jämför det svenska bladets tabell med det senaste engelska bladet, och skiljer de sig används det engelska och avvikelsen rapporteras.
+- **Färg:** färg från foto sätts bara om fotot är i färg. Röda och blå hattar på mätuttag räknas inte (B-64), och inte heller färgen i öppen/stängd-indikatorn, eftersom den visar ett läge och inte identifierar ventilen.
+- **Tabeller:** alla tabeller granskas oberoende innan `granskad` sätts till true.
+
+*Claudes val.*
+
+**B-86 (2026-12-16):** På ASV-BD och MSV-BD märks tabellen **"kv-signal"**, t.ex. "kv-signal DN 15 (m³/h)", och inte som vanligt kv. Noteringen citerar Danfoss: kv-signalvärden är till för mätinstrument som inte är Danfoss egna, och Δp över mätuttagen (kv-sig) skiljer sig från Δp över ventilen (kv-val) på grund av turbulens, så att ∆Pval = ∆Psig · (kv-sig/kv-val)². *Användarens val.*
+
+**B-85 (2026-12-16):** Kontrollen av missade ventiler (B-83) hittade sju Danfoss-ventiler som saknar kort. Fyra av dem har kv-tabell i bladet och **läggs in**: **ASV-BD** (DN15LF–50), **LENO MSV-BD** (DN15LF–50), **MSV-F2** (DN15–400) och **RA-C 15/20** (fläktkonvektorventil, troligen RA-HC:s föregångare, men bladet säger det inte). Tre saknar kv-tabell och läggs **inte** in nu: ASV-I (äldre partnerventil), ASV-M (avstängning) och ASV-P (Δp-regulator med fast börvärde). Bladen nämner också RLV-CX, ASV-D, MSV-S och 3-vägsventilerna VMV/VRB/VRG, men de är inte utredda. *Användarens val.*
+
 **B-84 (2026-12-16):** RA-HC-kortet (B-83) är inlagt och oberoende granskat mot bladet. **Alla 60 celler är exakta** (15 rader × 4 kolumner, där N och kvs har samma värden enligt bladet). Källa, notering och bilder stämmer också. Noteringen preciserades: förinställningen döljs när *givaren* ("sensor element") är monterad, så ordet ställdon togs bort eftersom det inte står i bladet. Därefter sattes `granskad` till true. Röktest i mobilvy: tabellen visas utan varning och utan l/s-omräkning, den blå hatten och två foton syns, produktbladet renderas och kortet finns under Reglerventiler. Konsolen var fri från fel. *Claudes genomförande.*
 
 **B-83 (2026-12-16):** Användaren skickade Danfoss datablad för **RA-HC** (AI175386404642en-010503, 2023.09, 4 s.), en styrventil för fläktkonvektorer och liknande terminalenheter. Ventilen har förinställning 1–7 i halva steg samt N och finns i DN 15/20/25, med eller utan mätuttag. Den läggs in som eget kort med bladets foton, användarens PDF som produktblad och kv-tabellen från s. 1. **Hatten är blå** enligt användarens iakttagelse i fält (`sakerhet: fält`, B-68), eftersom bladets foton är svartvita och visar ventilen utan hatt. *Användarens val.* Kortet läggs under **Reglerventiler**, bredvid TBV-C/TBV-CM, som är IMI:s motsvarighet för terminalenheter (B-62). *Claudes val.* Användaren bad också om en kontroll av vilka ventiler som saknas. En agent går igenom partnerventilerna i RA-HC-bladet (ASV-I, ASV-BD, ASV-M, MSV-F2), ventiler som nämns i repots Danfoss-blad och RA-HC:s föregångare.
