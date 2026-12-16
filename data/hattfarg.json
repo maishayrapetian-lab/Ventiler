@@ -592,6 +592,14 @@
     "kalla": "produktblad/imi-ta-tbv-cm.pdf s. 2 ('Identifieringsring på mätuttag: Vit = Lågflöde (LF), Svart = Normalflöde (NF)') och s. 4 ('levereras med röd skyddsratt, 52 143-100'); bilder/imi-ta-tbv-cm.jpg visar mörkröd skyddsratt; användaren har bekräftat i fält att ringen är vit vid LF och svart vid NF (B-71)",
     "kommentar": "Röd skyddsratt (levereras med ventilen; mörkröd på fotot). Ring på mätuttaget: vit = lågflöde (LF, DN15), svart = normalflöde (NF, DN15–25). Ringen syns inte tydligt på bladets foto, men användaren har bekräftat färgerna i fält (B-71)."
   },
+  "danfoss-ra-hc": {
+    "farger": [
+      "blå"
+    ],
+    "sakerhet": "fält",
+    "kalla": "Användarens iakttagelse i fält (2026-12-16); produktblad/danfoss-ra-hc.pdf s. 2 (Design, pos. 2 'Protection cap')",
+    "kommentar": "Skyddshatten är blå enligt användaren. Bladets foton är svartvita och visar ventilen utan hatt."
+  },
   "imi-ta-modulator": {
     "farger": [
       "grå",

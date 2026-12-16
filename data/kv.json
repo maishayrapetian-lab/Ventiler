@@ -8399,6 +8399,114 @@
     ],
     "granskad": true
   },
+  "danfoss-ra-hc": {
+    "kalla": "produktblad/danfoss-ra-hc.pdf (Danfoss RA-HC, AI175386404642en-010503, 2023.09), s. 1, tabell 'Presettings, kv values'",
+    "notering": "kv = flöde i m³/h vid differenstryck Δp 1 bar genom ventilen (fotnot 1, s. 1). Förinställning 1–7 i halva steg samt N. N = helt öppen ventil och ventilens fabriksinställning (s. 4). Inställningar i de skuggade områdena bör undvikas (s. 4). När givaren (sensor element) är monterad döljs förinställningen och skyddas mot ändring (s. 4). kvs = kv vid inställning N.",
+    "tabeller": [
+      {
+        "rubrik": "RA-HC DN 15/20/25 – kv per förinställning",
+        "kolumner": [
+          "Förinställning",
+          "kv DN 15 (m³/h)",
+          "kv DN 20 (m³/h)",
+          "kv DN 25 (m³/h)"
+        ],
+        "rader": [
+          [
+            "1",
+            "0,11",
+            "0,29",
+            "0,35"
+          ],
+          [
+            "1,5",
+            "0,16",
+            "0,34",
+            "0,41"
+          ],
+          [
+            "2",
+            "0,22",
+            "0,43",
+            "0,58"
+          ],
+          [
+            "2,5",
+            "0,28",
+            "0,68",
+            "0,79"
+          ],
+          [
+            "3",
+            "0,41",
+            "0,88",
+            "1,0"
+          ],
+          [
+            "3,5",
+            "0,62",
+            "1,1",
+            "1,3"
+          ],
+          [
+            "4",
+            "0,82",
+            "1,3",
+            "1,5"
+          ],
+          [
+            "4,5",
+            "1,0",
+            "1,4",
+            "1,7"
+          ],
+          [
+            "5",
+            "1,2",
+            "1,7",
+            "2,2"
+          ],
+          [
+            "5,5",
+            "1,3",
+            "2,2",
+            "2,9"
+          ],
+          [
+            "6",
+            "1,5",
+            "2,8",
+            "3,7"
+          ],
+          [
+            "6,5",
+            "1,7",
+            "3,1",
+            "3,9"
+          ],
+          [
+            "7",
+            "2,0",
+            "3,3",
+            "4,0"
+          ],
+          [
+            "N",
+            "2,8",
+            "4,3",
+            "5,5"
+          ],
+          [
+            "kvs",
+            "2,8",
+            "4,3",
+            "5,5"
+          ]
+        ]
+      }
+    ],
+    "granskad": true
+  },
   "imi-ta-modulator": {
     "kalla": "produktblad/imi-ta-modulator.pdf (IMI, SE ed.14 04.2025), s. 6 (tabell 'qmax-värden')",
     "notering": "Tryckoberoende injusterings- och styrventil (EQM; DN65–200 HF linjär). Tabellen visar max flöde qmax (l/h) vid respektive position på inställningsratten och fullt öppen ventilkägla; den inbyggda Δp-regulatorn håller flödet oberoende av Δp inom arbetsområdet. Min. Δp (ΔpVmin, vid max inställning): DN10–20 15 kPa, DN25–32 23 kPa, DN40–200 30 kPa, DN65–80 HF 45 kPa, DN100–125 HF 55 kPa, DN150–200 HF 60 kPa; max ΔpV 400–800 kPa beroende på DN. Ställ in rattens position enligt tabellen; max position 10 för DN10–32 (rattläget får vara högst 10 för korrekt ställdonskalibrering). Positioner större än 10 gäller DN150/200. '–' = värde saknas i bladet.",
