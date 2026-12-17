@@ -600,6 +600,35 @@
     "kalla": "Användarens iakttagelse i fält (2026-12-16); produktblad/danfoss-ra-hc.pdf s. 2 (Design, pos. 2 'Protection cap')",
     "kommentar": "Skyddshatten är blå enligt användaren. Bladets foton är svartvita och visar ventilen utan hatt."
   },
+  "danfoss-ra-c": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "produktblad/danfoss-ra-c.pdf s. 1",
+    "kommentar": "Fotona i bladet är svartvita och ingen färg anges i texten."
+  },
+  "danfoss-asv-bd": {
+    "farger": [],
+    "sakerhet": "okänd",
+    "kalla": "Inget i bladen; fotot i bladet (omslag, s. 1) är svartvitt",
+    "kommentar": "Ingen belagd färg på ratt/hatt: bladens foto av ASV-BD är gråskala och texten anger ingen rattfärg (röd/blå testplugg och färgindikator för öppen/stängd räknas inte)."
+  },
+  "danfoss-msv-bd": {
+    "farger": [
+      "svart",
+      "grön"
+    ],
+    "sakerhet": "foto",
+    "kalla": "Foto (färg) i svenska bladet s. 1 / engelska bladet s. 1; text i svenska bladet s. 4: ”Frigör inställningslåset (grönt)”, s. 5: ”den gröna spaken”",
+    "kommentar": "Ratten är svart (endast foto, färgbild). Inställningslåset/spaken är grönt (belagt i svensk text, s. 4–5; syns även i fotot). Röda/blå testpluggar och röd/vit indikator räknas inte."
+  },
+  "danfoss-msv-f2": {
+    "farger": [
+      "svart"
+    ],
+    "sakerhet": "foto",
+    "kalla": "produktblad/danfoss-msv-f2.pdf s. 1 (foto i färg), samt foto i svenska bladet VD.B1.G9.07 s. 1",
+    "kommentar": "Handratten (plast, DN 15–150) är svart på fotot. Mässingslocket och de röda/blå mätuttagen räknas inte."
+  },
   "imi-ta-modulator": {
     "farger": [
       "grå",

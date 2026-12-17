@@ -56,6 +56,28 @@ Användaren går igenom en ventil i taget mot produktbladet. Godkända ventiler 
 | imi-ta-ventim-5950 | 2026-11-02 | Godkänd enligt B-27 (exakt, alla 86 rader, s. 4–5). |
 | purmo-radiatorer | 2026-11-02 | Godkänd enligt B-27 (exakt, s. 9). Katalogen är Altech/SGDS, inte Purmo – användaren valde att **behålla namnet Purmo**. |
 
+**B-90 (2026-12-17):** De fyra nya korten (B-85) är inlagda, oberoende granskade och markerade som granskade (`granskad: true`):
+- **RA-C 15/20:** 1 tabell, 10 celler, exakt.
+- **MSV-F2:** 16 tabeller, en per DN 15–400, 336 celler, exakt mot det engelska bladet från 2026.11.
+- **ASV-BD:** kv-signal, 67 rader × 7 DN, exakt efter att raden 6,5 lagts till (B-89).
+- **LENO MSV-BD:** kv (ventil), 67 rader × 7 DN, och kv-signal, 67 rader × 7 DN, båda exakta mot det svenska bladet.
+
+Det engelska MSV-BD-bladet skiljer sig i sex celler i ventil-kv-tabellerna och saknar en rad för DN 40. Skillnaderna står i noteringen, och svenska värden används (B-88). Röktest i mobilvy: inga varningar, ingen l/s-omräkning, färgerna visas rätt, produktbladen renderas och alla fem Danfoss-kort syns under Reglerventiler. Konsolen var fri från fel. Kort med bara en bild visar ingen fotosektion i ventilvyn, men det är appens vanliga beteende. *Claudes genomförande.*
+
+**B-89 (2026-12-17):** Granskningen av ASV-BD och MSV-BD gav två resultat:
+- **Raden 6,5 saknades** i båda kv-signaltabellerna. Bladen har den med DN 50 = 31,47 och "–" för övriga DN, så raden läggs till. Övriga celler var exakta.
+- **MSV-BD-bladet har också ventilens eget kv per inställning**, en tabell per DN vid flödesdiagrammen (sv s. 10–16, en s. 9–15). För DN 50 vid 6,6 är kv 40,00, vilket är ventilens kvs, medan kv-signal är 31,61. Frågan i B-86 utgick från att bladen bara hade kv-signal, och det stämde alltså inte för MSV-BD. Kortet visar därför **båda tabellerna**: "kv (ventil)", för tryckfall och val av förinställning, först, och "kv-signal", för mätning med instrument över mätuttagen, efter. *Användarens val.*
+
+Det svenska ASV-bladet har ingen sådan tabell för ASV-BD, bara kv-signal. MSV-BD:s ventil-kv förs inte över till ASV-BD, trots att kv-signaltabellerna är identiska (samma försiktighet som i B-80). *Claudes val.*
+
+**B-88 (2026-12-17):** Det här kom fram när bladen jämfördes (B-87):
+- **ASV-BD och MSV-BD:** de engelska bladen från 2026 har tre värden som bryter serien. Det är ASV-BD DN 40 vid inställning 2,5 (6,30 mellan 6,99 och 7,63), och MSV-BD DN 15LF vid 5,8 och 5,9 (2,4 och 2,9 mellan 1,99 och 2,14). De svenska bladen anger 7,30, 2,04 och 2,09, och engelska MSV-BD-bladet har själv 7,30 i den första cellen. kv kan inte sjunka när ventilen öppnas mer, så det är tryckfel. Korten bygger därför på **de svenska bladen**: ASV DN 15–50 AI195886472340sv-000502 (2024.03) och LENO MSV-BD AI144986479776sv (sidfot 001303, 2023.09). Noteringen nämner de tre avvikande cellerna. *Användarens val.*
+- **ASV-BD och MSV-BD har identiska kv-signaltabeller** i alla sju DN. ASV-bladet förklarar inte vad kv-signal är, så ASV-BD-kortet återger MSV-BD-bladets förklaring (s. 6) med källa (B-86). *Claudes val.*
+- **MSV-F2:** det svenska bladet från 10/2014 stämmer med det engelska från 2026.11 för DN 15–150. För DN 200–400 skiljer sig både kvs och antalet inställningar, så kortet bygger på **det engelska bladet** (B-87). Inne i det engelska bladet stämmer tabellens högsta värde inte med kvs på s. 3 för DN 250–400 (1211/1207, 1643/1636, 2305/2300, 3359/3500). Båda återges som bladet anger dem.
+- **Färg:** ASV-BD:s och RA-C:s foton är svartvita, så färgen är okänd. MSV-F2 har svart ratt (foto). MSV-BD har svart ratt (foto) och grönt inställningslås (text).
+
+*Claudes genomförande.*
+
 **B-87 (2026-12-16):** Genomförandet av B-85 och B-86 bestäms så här:
 - **Kategori:** alla fyra hamnar under **Reglerventiler**, eftersom de är injusterings- och styrventiler och inte tryckoberoende. Korten läggs efter RA-HC i ordningen RA-C, ASV-BD, MSV-BD, MSV-F2.
 - **Blad:** svenskt blad används där det finns (B-65). Agenten jämför det svenska bladets tabell med det senaste engelska bladet, och skiljer de sig används det engelska och avvikelsen rapporteras.
